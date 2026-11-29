@@ -1,0 +1,33 @@
+/* Portado de plataforma/metodo.html (con alcance .pg-metodo) */
+.pg-metodo header.prose > h1 { margin-bottom: 12px; }
+.pg-metodo .layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 40px; align-items: start; }
+.pg-metodo .toc { position: sticky; top: 72px; font-size: 13.5px; }
+.pg-metodo .toc ol { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 2px; }
+.pg-metodo .toc a { color: var(--ink); text-decoration: none; display: block; padding: 4px 8px; border-radius: 6px; }
+.pg-metodo .toc a:hover { background: var(--accent-soft); }
+.pg-metodo .doc { display: grid; gap: 40px; min-width: 0; }
+.pg-metodo .doc section { display: grid; gap: 12px; scroll-margin-top: 80px; }
+.pg-metodo .doc h2 { margin-bottom: 2px; }
+.pg-metodo .doc h4 { font: 700 15.5px var(--f-display); margin: 8px 0 0; }
+.pg-metodo .doc ul, .pg-metodo .doc ol { margin: 0 0 6px; padding-left: 20px; }
+.pg-metodo .doc li { margin-bottom: 4px; }
+.pg-metodo .doc p { margin: 0; }
+.pg-metodo .doc .prose > * + * { margin-top: 10px; }
+.pg-metodo .kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.pg-metodo .kv .card { padding: 12px 14px; }
+.pg-metodo .kv b { display: block; font: 800 24px var(--f-display); }
+.pg-metodo .kv span { font-size: 12.5px; color: var(--muted); }
+.pg-metodo .flag { border-left: 3px solid var(--warn); padding: 8px 12px; background: color-mix(in srgb, var(--warn) 8%, transparent); border-radius: 0 6px 6px 0; max-width: 72ch; }
+.pg-metodo .credit { border-left: 3px solid var(--ok); padding: 8px 12px; background: color-mix(in srgb, var(--ok) 8%, transparent); border-radius: 0 6px 6px 0; max-width: 72ch; }
+.pg-metodo .prereg { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 18px 20px; max-width: 80ch; }
+.pg-metodo .prereg h3 { margin: 14px 0 6px; }
+.pg-metodo .prereg h3:first-of-type { margin-top: 6px; }
+.pg-metodo .prereg p, .pg-metodo .prereg li { font-size: 14px; }
+.pg-metodo table caption { text-align: left; font-size: 12.5px; color: var(--muted); padding-bottom: 6px; }
+@media (max-width: 860px) {
+.pg-metodo .layout { grid-template-columns: 1fr; gap: 20px; }
+.pg-metodo .toc { position: static; }
+.pg-metodo .toc ol { display: flex; flex-wrap: wrap; gap: 4px; }
+.pg-metodo .toc a { border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
+  }
+

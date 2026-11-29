@@ -67,6 +67,21 @@ def model_color_relations():
     return pairs, np.array([dom[a] == dom[b] for a, b in pairs])
 
 
+COLOR_LIFT = 0.30  # v3.1: cuánto más (o menos) espera Huánuco coincidir en color que el fondo
+
+
+def p_h_color(H, pb, mrel):
+    """P_H(mismo color dominante) relativo al fondo (v3.1).
+
+    v3 usaba P_H = 0,65 fijo, pero el fondo comparte color el ~73 % de las veces:
+    coincidir con una relación «mismo» del modelo restaba. Ahora Huánuco siempre
+    espera algo más (si el modelo dice «mismo») o algo menos (si dice «distinto")
+    que el fondo; COLOR_LIFT es la amplitud y queda baja porque el testimonio de
+    1549 no registra colores."""
+    lift = getattr(H, "color_lift", COLOR_LIFT)
+    return pb + (1 - pb) * lift if mrel else pb * (1 - lift)
+
+
 def model_pair_counts():
     eq = tot = 0
     for g in ROLES:
@@ -387,8 +402,8 @@ def score_direction(groups, H, B, rng, K=8, want_best=False):
             for (i, j), mrel in zip(H.pair_idx, H.rel):
                 valid = (dom[:, i] >= 0) & (dom[:, j] >= 0)
                 same = dom[:, i] == dom[:, j]
-                ph = H.p_color if mrel else 1 - H.p_color
                 pb = B.p_samecolor
+                ph = p_h_color(H, pb, mrel) if getattr(H, "v31", True) else (H.p_color if mrel else 1 - H.p_color)
                 t_color += np.where(valid, np.where(same, math.log(ph / pb), math.log((1 - ph) / (1 - pb))), 0.0)
         shared = t_size + t_pair + t_close + t_color + t_len
         # proporciones, por imputación

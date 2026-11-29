@@ -130,13 +130,19 @@ def main():
         type=Path,
         default=ROOT / "data" / "quipus.sqlite",
     )
+    parser.add_argument(
+        "--out",
+        type=Path,
+        default=ROOT / "public" / "quipus.json",
+        help="Destino (el backend lee plataforma/datos/quipus_medium.json)",
+    )
 
     args = parser.parse_args()
 
     try:
         quipus = read_quipus(args.db)
 
-        output = ROOT / "public" / "quipus.json"
+        output = args.out
         output.parent.mkdir(exist_ok=True)
 
         output.write_text(

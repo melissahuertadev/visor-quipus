@@ -20,6 +20,7 @@ from collections import defaultdict
 from quipu import align, colors, huanuco, load, null, signature
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "results")  # --out lo cambia (variantes de sensibilidad)
 MIN_EVAL_REPS = 20
 
 
@@ -31,9 +32,16 @@ def main():
     ap.add_argument("--top", type=int, default=5)
     ap.add_argument("--controls", type=int, default=20, help="modelos de control (sumas permutadas)")
     ap.add_argument("--reps-control", type=int, default=50)
+    ap.add_argument("--sin-nudos-cero", action="store_true",
+                    help="sensibilidad declarada: una cuerda sin nudos vale 0 (por defecto es un vacío)")
+    ap.add_argument("--out", help="carpeta de salida; con ella no se escribe viewer/data.json")
     args = ap.parse_args()
+    global OUT
+    if args.out:
+        OUT = os.path.abspath(args.out)
 
-    records, n_quipus = load.load(os.path.join(args.data, "medium/quipus.sqlite"))
+    records, n_quipus = load.load(os.path.join(args.data, "medium/quipus.sqlite"), sin_nudos_cero=args.sin_nudos_cero)
+    load_extras(args.data)
     print(f"{n_quipus} fichas de inventario, {len(records)} registros con cuerdas de nivel 1")
 
     # 1. Firma de dos bloques (canal principal)
@@ -82,6 +90,10 @@ def main():
     excluded = [k for k in raw[: raw.index(ranked[args.top]) + 1] if p.get(k, 1.0) >= 0.05]
 
     # 4. Coincidencias reales vs mezcladas (por umbral)
+    #    Ojo: aquí una mezcla no evaluable cuenta como «no alcanza», lo que baja la media de las mezclas e infla
+    #    el exceso. El conteo condicionado a las mezclas evaluables (misma regla que el p por registro) está en
+    #    explore/umbral_condicionado.py → results/umbral_condicionado.md. Se deja así para no cambiar las salidas
+    #    oficiales ya publicadas.
     thresholds = [0.55, 0.6, 0.65, 0.7]
     validation = {"reps": args.reps, "min_mezclas_evaluables": MIN_EVAL_REPS, "umbral": {}, "registros_evaluados": len(evaluable),
                   "registros_total": len(records), "no_evaluados": defaultdict(int)}
@@ -131,11 +143,14 @@ def main():
     for k in ranked[:20]:
         by_prov[records[k]["provenance"] or "sin procedencia"]["top20"] += 1
 
-    os.makedirs(os.path.join(HERE, "results"), exist_ok=True)
+    os.makedirs(OUT, exist_ok=True)
     write_ranking(records, real, p, qv, seq, p_seq, status, ranked)
     write_top(records, real, p, qv, seq, p_seq, ranked, args.top, validation, by_prov)
-    with open(os.path.join(HERE, "results/validacion.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(OUT, "validacion.json"), "w", encoding="utf-8") as f:
         json.dump(validation, f, ensure_ascii=False, indent=1)
+    if args.out:
+        print(f"listo: {OUT} (sin tocar viewer/data.json)")
+        return
     write_viewer(records, real, p, qv, seq, ranked, validation, status)
     print("listo: results/ y viewer/data.json")
 
@@ -185,7 +200,7 @@ def controls(records, evaluable, n_rep, real, reps):
 
 def write_ranking(records, real, p, qv, seq, p_seq, status, ranked):
     pos = {k: i + 1 for i, k in enumerate(ranked)}
-    path = os.path.join(HERE, "results/ranking.csv")
+    path = os.path.join(OUT, "ranking.csv")
     with open(path, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["puesto", "registro", "quipu_id", "kh", "procedencia", "cuerdas_nivel1", "estado",
@@ -280,12 +295,99 @@ def write_top(records, real, p, qv, seq, p_seq, ranked, top, validation, by_prov
         if d["evaluados"] == 0:
             continue
         L.append(f"| {pv} | {d['registros']} | {d['evaluados']} | {statistics.mean(d['puntajes']):.3f} | {d['top20']} |")
-    with open(os.path.join(HERE, "results/top.md"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(OUT, "top.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(L) + "\n")
 
 
+EXTRAS = {"tw": {}, "kn": {}, "ph": {}, "pc": {}}
+
+
+def _num(x):
+    try:
+        v = float(x)
+    except (TypeError, ValueError):
+        return None
+    return v if v > 0 else None
+
+
+def _code(x):
+    x = (x or "").strip().strip("'").upper()
+    return x if x and x not in ("U", "NULL", "X") else None
+
+
+def load_extras(data_dir):
+    """Torsión (S/Z), nudos aceptados y datos físicos (largo, fibra, terminación, posición de cada nudo en cm,
+    cuerda principal) por cuerda, desde la edición Large de Open Quipu. Solo para el visor: el análisis no los usa."""
+    base = os.path.join(data_dir, "large/csv")
+    for ns in ("okr", "as1_as9"):
+        with open(os.path.join(base, f"{ns}_cord.csv"), encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                key = f"{ns}:cord:{r['CORD_ID']}"
+                t = (r.get("TWIST") or "").strip().upper()
+                if t in ("S", "Z"):
+                    EXTRAS["tw"][key] = t
+                ph = {"ln": _num(r.get("CORD_LENGTH")), "th": _num(r.get("THICKNESS")), "fb": _code(r.get("FIBER")),
+                      "te": _code(r.get("TERMINATION")), "at": _code(r.get("ATTACHMENT_TYPE")),
+                      "ap": _num(r.get("ATTACH_POS")), "_pf": (r.get("PENDANT_FROM") or "").strip(),
+                      "_lv": (r.get("CORD_LEVEL") or "").strip()}
+                EXTRAS["ph"][key] = ph
+        with open(os.path.join(base, f"{ns}_primary_cord.csv"), encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                tw = (r.get("TWIST") or "").strip().upper()
+                pc = {"ln": _num(r.get("PCORD_LENGTH")), "th": _num(r.get("THICKNESS")), "fb": _code(r.get("FIBER")),
+                      "tw": tw if tw in ("S", "Z") else None, "be": _code(r.get("BEGINNING")), "te": _code(r.get("TERMINATION"))}
+                EXTRAS["pc"][(ns, r["PCORD_ID"].strip())] = {k: v for k, v in pc.items() if v is not None}
+    clusters = {}
+    for ns in ("okr", "as1_as9"):
+        with open(os.path.join(base, f"{ns}_knot_cluster.csv"), encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                clusters[(ns, r["CLUSTER_ID"])] = _num(r.get("START_POS"))
+    knots = {}
+    for ns in ("okr", "as1_as9"):
+        with open(os.path.join(base, f"{ns}_knot.csv"), encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                knots[(ns, r["KNOT_ID"])] = r
+    with open(os.path.join(base, "accepted_knot.csv"), encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            ns = r["cord_id"].split(":")[0]
+            k = knots.get((ns, r["okr_knot_id"]))
+            if not k:
+                continue
+            try:
+                vt = int(float(k["knot_value_type"] or 0))
+                turns = int(float(k["NUM_TURNS"] or 0))
+                order = float(k["CLUSTER_ORDINAL"] or 0) * 100 + float(k["KNOT_ORDINAL"] or 0)
+            except ValueError:
+                continue
+            pos = clusters.get((ns, k.get("CLUSTER_ID")))
+            EXTRAS["kn"].setdefault(r["cord_id"], []).append(
+                (order, (k["TYPE_CODE"] or "").strip("'"), (k["DIRECTION"] or "").strip().upper(), vt, turns,
+                 round(pos, 1) if pos is not None else None))
+
+
+def primary_of(cords):
+    """Cuerda principal del registro: la PENDANT_FROM de sus colgantes de nivel 1."""
+    for c in cords:
+        cid = c.get("cord_id") or ""
+        ph = EXTRAS["ph"].get(cid)
+        if ph and ph["_lv"] == "1" and ph["_pf"]:
+            pc = EXTRAS["pc"].get((cid.split(":")[0], ph["_pf"]))
+            if pc:
+                return pc
+    return None
+
+
 def compact_cord(c):
-    return {"o": c.get("order"), "v": c.get("value"), "c": colors.components(c.get("color")),
+    kn = EXTRAS["kn"].get(c.get("cord_id"))
+    extra = {}
+    if c.get("cord_id") in EXTRAS["tw"]:
+        extra["tw"] = EXTRAS["tw"][c["cord_id"]]
+    if kn:
+        extra["kn"] = [[t, d, vt, n, ps] for _, t, d, vt, n, ps in sorted(kn)][:40]
+    ph = EXTRAS["ph"].get(c.get("cord_id"))
+    if ph:
+        extra.update({k: (round(v, 1) if isinstance(v, float) else v) for k, v in ph.items() if v is not None and not k.startswith("_")})
+    return {**extra, "o": c.get("order"), "v": c.get("value"), "c": colors.components(c.get("color")),
             "cp": c.get("color"), "g": c.get("group"), "sp": c.get("spacing"), "cl": c.get("classification"),
             "s": [compact_cord(s) for s in c.get("subs", [])]}
 
@@ -299,6 +401,9 @@ def write_viewer(records, real, p, qv, seq, ranked, validation, status):
         b = mb if k == "QU1001" else real[k]
         item = {"k": k, "qu": r["quipu_id"], "kh": r["kh"], "prov": r["provenance"], "mus": r["museum"],
                 "alias": r["alias"], "rank": pos.get(k), "st": status.get(k, "modelo"), "cords": [compact_cord(c) for c in r["cords"]]}
+        pc = primary_of(r["cords"])
+        if pc:
+            item["pc"] = pc
         if b:
             groups = b["groups"]
             roles = {}

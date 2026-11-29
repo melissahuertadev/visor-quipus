@@ -538,8 +538,6 @@ def main():
             L.append(f"| {k} | {v['real']} | {num(v['null_media'])} | {num(v['null_p95'])} | {fmt_p(v['p'])} |")
     L += ["", f"Registros con jerarquía significativa (BH q < 0,1 sobre p_jerarquía): **{len(sig_h)}**. "
           f"Con más relaciones que sus mezclas (q_R < 0,1): **{len(sig_r)}**.", ""]
-    L += ["| KH | Procedencia | Colgantes | R (mezclas) | D (mezclas) | Grupo completo | p_jer | q_jer | p_R | q_R | R ±2 % (mezclas) |",
-          "|---|---|---|---|---|---|---|---|---|---|---|"]
     n_eval = len(p1)
     n05h = sum(v["p_jerarquia"] <= 0.05 for v in p1.values())
     n05r = sum(v["p_R"] <= 0.05 for v in p1.values())
@@ -551,6 +549,8 @@ def main():
     shown = sorted({v["kh"]: v for v in sig_h + sig_r}.values(), key=lambda v: (v["p_jerarquia"], v["p_R"]))
     if not shown:
         shown = sorted(p1.values(), key=lambda v: (v["p_jerarquia"], v["p_R"]))[:15]
+    L += ["| KH | Procedencia | Colgantes | R (mezclas) | D (mezclas) | Grupo completo | p_jer | q_jer | p_R | q_R | R ±2 % (mezclas) |",
+          "|---|---|---|---|---|---|---|---|---|---|---|"]
     for v in shown[:40]:
         L.append(f"| {v['kh']} | {v['procedencia'] or '—'} | {v['n_colgantes']} | {v['R']} ({num(v['R_null_media'])}) | "
                  f"{v['D']} ({num(v['D_null_media'])}) | {v['rel_grupo_completo']} | {fmt_p(v['p_jerarquia'])} | "
@@ -597,7 +597,9 @@ def main():
           f"- En algún conjunto vinculado: {', '.join(overlap['top10_en_conjuntos_vinculados']) or 'ninguno'}.",
           f"- En algún conjunto que encaja: {', '.join(overlap['top10_en_conjuntos_que_encajan']) or 'ninguno'}.", ""]
     best_lr = sorted([x for x in sets if x["lr_conjunto"] is not None], key=lambda x: -x["lr_conjunto"])[:5]
-    L += ["Conjuntos con mayor LR combinado (concatenado):", "",
+    L += ["Conjuntos con mayor LR combinado (concatenado). Ojo: el orden de concatenación (KH) es arbitrario y la "
+          "alineación puede cruzar la unión entre quipus; un LR combinado alto con miembros bajos indica una ventana "
+          "que cruza la unión, no un encaje de totales.", "",
           "| Miembros | LR conjunto | LR máx. de un miembro | Encaja |", "|---|---|---|---|"]
     for x in best_lr:
         mx = max([v for v in x["lr_miembros"].values() if v is not None], default=None)

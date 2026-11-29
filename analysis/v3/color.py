@@ -404,13 +404,13 @@ def window_sums(groups, H, B, rng, K=8, color_models=("familia",), CB=None, Hlab
                 for (i, j), mrel in zip(H.pair_idx, H.rel):
                     valid = (dom[:, i] >= 0) & (dom[:, j] >= 0)
                     same = dom[:, i] == dom[:, j]
-                    ph = H.p_color if mrel else 1 - H.p_color
+                    ph = firma.p_h_color(H, pb, mrel) if getattr(H, "v31", True) else (H.p_color if mrel else 1 - H.p_color)
                     t_color += np.where(valid, np.where(same, math.log(ph / pb), math.log((1 - ph) / (1 - pb))), 0.0)
             elif cmod == "perceptual":
                 pb = CB.p_same
                 for (i, j), mrel in zip(Hlab["pair_idx"], Hlab["rel"]):
                     rel = seg_same[seg_id[:, i], seg_id[:, j]]  # 1 mismo, 0 distinto, -1 sin dato
-                    ph = H.p_color if mrel else 1 - H.p_color
+                    ph = firma.p_h_color(H, pb, mrel) if getattr(H, "v31", True) else (H.p_color if mrel else 1 - H.p_color)
                     t_color += np.where(rel >= 0, np.where(rel == 1, math.log(ph / pb), math.log((1 - ph) / (1 - pb))), 0.0)
             sc = X + (shared + t_color)[None, :] + lpri[None, :]
             out.add(c, bins, np.where(allowed, sc, -np.inf))

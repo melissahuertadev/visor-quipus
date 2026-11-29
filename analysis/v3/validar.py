@@ -75,9 +75,16 @@ def make_H(kappa, color, closers, extra=None):
 
 def lr_of(cords, H, fold, seed, K, want_best=False):
     r = firma.score_record(cords, H, G["B"][fold], random.Random(seed), K=K, want_best=want_best)
-    if r is None or not np.isfinite(r["lr"][0]):
-        return None
-    return r
+    if r is not None and np.isfinite(r["lr"][0]):
+        return r
+    if G.get("splits"):
+        # v3.1: divisiones de grupos solo si el registro no es evaluable sin dividir
+        from v3 import division
+        d = division.score_record(cords, H, G["B"][fold], random.Random(seed), K=K, seed=seed)
+        lr = d["lr"][0]
+        if lr is not None and np.isfinite(lr[0]):
+            return {"lr": lr, "groups": None, "dividido": True}
+    return None
 
 
 # ---------------------------------------------------------------- tareas (procesos hijos)
@@ -290,9 +297,16 @@ def main():
     ap.add_argument("--data", required=True)
     ap.add_argument("--procs", type=int, default=4)
     ap.add_argument("--rapido", action="store_true", help="prueba de humo: pocas mezclas y plantados")
+    ap.add_argument("--splits", action="store_true", help="v3.1: divisiones de grupos si el registro no es evaluable")
+    ap.add_argument("--out", default=None, help="carpeta de salida (por defecto v3/resultados)")
     args = ap.parse_args()
+    global OUT_DIR
+    G["splits"] = args.splits
+    G["etiqueta"] = "v3.1 (color corregido + divisiones; corrección posterior al preregistro)" if args.splits else "v3"
+    if args.out:
+        OUT_DIR = args.out
     if args.rapido:
-        global N_SHUF, N_SHUF_PLANT, N_SYNTH, N_PLANT, OUT_DIR
+        global N_SHUF, N_SHUF_PLANT, N_SYNTH, N_PLANT
         N_SHUF, N_SHUF_PLANT, N_SYNTH, N_PLANT = 25, 25, 30, 30
         OUT_DIR = OUT_DIR + "_rapido"
     t0 = time.time()
@@ -306,7 +320,11 @@ def main():
     G["H"] = {cb: make_H(*cb) for cb in combos}
     var_list = firma.variants()
     assert var_list[0]["original"]
-    G["Hperm"] = make_H(*PRINCIPAL, extra=firma.permuted_sums(var_list[0]["sums"]))
+    base = var_list[0]["sums"]
+    # permuted_sums deja pasar una copia de la original (cambiar 800 por 800): se quita, quedan 179.
+    perms = [x for x in firma.permuted_sums(base) if not np.array_equal(x, base)]
+    assert len(perms) == 179, len(perms)
+    G["Hperm"] = make_H(*PRINCIPAL, extra=perms)
     n_perm = len(G["Hperm"].vars) and (G["Hperm"].a.shape[0] - G["Hperm"].n_true)
     print(f"registros {len(recs)}; fondo listo en {time.time() - t0:.1f} s", flush=True)
 
@@ -532,7 +550,7 @@ def write_md(o, recs, top10):
     ok = lambda b: "**Cumple**" if b else "**No cumple**"
     pl = o["plantados"]
     ns = o["nulo_sintetico"]
-    L = ["# Criterios preregistrados · firma v3", "",
+    L = ["# Criterios preregistrados · firma " + G.get("etiqueta", "v3"), "",
          f"Corrida del {o['fecha']} con `python3 v3/validar.py` (semilla {o['semilla']}, {fmt(o['tiempo_s'] / 60, 1)} min). "
          "Universo principal: κ = 150, cierres 0,9 / 0,8, con color, 24 variantes; el puesto sale de la variante original. "
          "El fondo de cada registro se ajusta con los museos del otro pliegue.", "",

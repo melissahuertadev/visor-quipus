@@ -2,7 +2,10 @@
 
 Valores y códigos de color Ascher copiados de la tabla `cord` publicada en
 hackatonquipu.com/bases#modelo. Los grupos siguen `model_group_spacing`.
-Las categorías de servicio siguen la presentación de Alejo Rojas.
+Las categorías de servicio siguen la presentación de Alejo Rojas: los rótulos (yanaconas y mitmas,
+estatal/local, una cuerda por entrada del testimonio) son su lectura, no del documento, que nombra
+«indios e indias» y servicios al Inca. El total de 4.000 (cuatro waranqas = hogares) no está en el
+testimonio, pero fija el oro: 120 es el 3 % de 4.000.
 Fuente documental: visita de 1549 de Juan de Mori y Hernando Alonso Malpartida (Helmer,
 Travaux de l'IFEA 5, 1955-56; reimpresa en Ortiz de Zúñiga, Visita 1562, t. I, ed. Murra 1967).
 Elecciones del modelo: plata «60 y 60» -> 60; oro «3 de cada 100» -> 120; sal «60, 40 o 50» -> 40.
@@ -25,14 +28,14 @@ PENDANTS = [
 # subsidiarias: (cuerda padre, valor, color)
 SUBSIDIARIES = [(3, 10, "BL"), (4, 20, "BL")]
 
-# Grupo del modelo -> (bloque, categoría de servicio)
+# Grupo del modelo -> (bloque, categoría de servicio). Rótulos del autor del modelo.
 GROUPS = {
     1: ("estatal", "Albañiles y agricultores del Cuzco (400 + 400)"),
-    2: ("estatal", "Yanaconas y mitmas (150 + 150 + 200 + 200)"),
+    2: ("estatal", "Yanaconas y mitmas, rótulo del modelo (150 + 150 + 200 + 200)"),
     3: ("local", "Extractores y tejedores (oro, plata, plumas, miel, cumbi, tintes)"),
     4: ("local", "Pastores, productores, cazadores y artesanos"),
-    5: ("otros", "Otros servicios (tambo, cargadores, vírgenes): fuera de las sumas"),
-    6: ("estatal", "Guerra y hamacas (500)"),
+    5: ("otros", "Otros servicios (tambo 68; cargadores 80 en dos cuerdas de 40; vírgenes sin cuerda): fuera de las sumas"),
+    6: ("estatal", "Guerra y andas o hamacas (500)"),
     7: ("local", "Agricultura en sus tierras (500)"),
 }
 

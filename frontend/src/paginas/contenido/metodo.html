@@ -1,0 +1,325 @@
+<!-- Portado de plataforma/metodo.html -->
+<main class="page">
+  <header class="prose">
+    <h1>Método y datos</h1>
+    <p class="lead">Qué modelo usamos, qué datos entraron, cómo medimos el parecido en cada versión y con qué pruebas intentamos romper cada resultado.</p>
+  </header>
+
+  <div class="layout">
+    <nav class="toc" aria-label="En esta página">
+      <h3>En esta página</h3>
+      <ol>
+        <li><a href="#modelo">El modelo QU1001</a></li>
+        <li><a href="#datos">Datos</a></li>
+        <li><a href="#v2">Firma v2</a></li>
+        <li><a href="#v3">Firma v3</a></li>
+        <li><a href="#v31">v3.1</a></li>
+        <li><a href="#cuerda-a-cuerda">Cuerda a cuerda</a></li>
+        <li><a href="#sin-nudos">Sin nudos = 0</a></li>
+        <li><a href="#sin-clustering">Por qué no clustering</a></li>
+        <li><a href="#categorias">Grupos y categorías</a></li>
+        <li><a href="#pruebas">Pruebas</a></li>
+        <li><a href="#limites">Límites</a></li>
+        <li><a href="#v4">Siguiente paso: v4</a></li>
+        <li><a href="#ia">Uso de IA</a></li>
+        <li><a href="#preregistro">Texto del preregistro</a></li>
+      </ol>
+    </nav>
+
+    <div class="doc">
+      <section id="modelo">
+        <h2>El modelo QU1001</h2>
+        <div class="prose">
+          <p>QU1001 es la ficha de referencia del reto: la reconstrucción moderna, hecha por Alejo Rojas, del quipu cuyo contenido los señores chupaychu de Huánuco declararon ante los visitadores en 1549, con escribano e intérprete. La visita la hicieron Juan de Mori y Hernando Alonso Malpartida; el texto lo publicó Marie Helmer (<i>Travaux de l'IFEA</i> 5, 1955–56). No es un quipu arqueológico ni tiene código KH. No hay que confundirla con la visita de Íñigo Ortiz de Zúñiga de 1562, que fue casa por casa.</p>
+          <p>Tiene 26 cuerdas colgantes y 2 subsidiarias en 7 grupos:</p>
+          <ul>
+            <li><b>Servicios estatales:</b> (800 + 700) + 500 = 2.000, en los grupos 1, 2 y 6.</li>
+            <li class="note">La división entre estatal y local es del autor del modelo: en el testimonio, todos son servicios que se daban al Inca.</li>
+            <li><b>Servicios locales:</b> (800 + 580) + 500 = 1.880, en los grupos 3, 4 y 7.</li>
+            <li>El grupo 5 (68, 40, 40) queda fuera de las sumas.</li>
+          </ul>
+          <h4>Elecciones de la reconstrucción</h4>
+          <p>Varias cifras son decisiones del autor, no lecturas directas del testimonio:</p>
+          <ul>
+            <li>la plata, «60 y 60», queda en una cuerda de 60;</li>
+            <li>el oro, «3 de cada 100», queda en 120, que es el 3 % de un total de 4.000: una tasa que la ficha suma como si fuera un contingente;</li>
+            <li>la sal, «60, 40 o 50», queda en 40;</li>
+            <li>las subsidiarias 10 y 20 y el grupo 5 no están entre las 23 entradas del testimonio. El protocolo del modelo lista para ese grupo guardas de tambo (68), cargadores (80) y guardas de las vírgenes del Inca (40), que suman 188; la ficha tiene 68, 40 y 40, que suman 148. Según la organización, las dos cuerdas de 40 son los 80 cargadores y las vírgenes no tienen cuerda;</li>
+            <li>el total de 4.000 (las cuatro waranqas de los chupaychu, es decir, cuatro mil hogares) no aparece en el testimonio, aunque la reconstrucción lo usa para fijar el oro.</li>
+          </ul>
+          <h4>Rótulos de la reconstrucción</h4>
+          <ul>
+            <li>«Una cuerda por cada entrada del testimonio» es la lectura del autor del modelo: el documento transcribe una declaración, no describe el quipu.</li>
+            <li>«Yanaconas y mitmas» (grupo 2) es su rótulo: el testimonio nombra yanaconas solo en los 150 de Guaynacaba; los otros son la guardia del cuerpo de Topa Inca y las guardias de Chachapoyas y de Quito.</li>
+            <li>El testimonio dice «indios e indias» en varios servicios (las paredes del Cuzco, la plata): rótulos como «albañiles» o «mineros» no deben borrar a las mujeres.</li>
+            <li>Otros rótulos son aproximados: «zapateros» es hacer suelas; «hamacas» probablemente son andas; la sal, el ají y la coca son «hacer» y «sembrar», no «guardar».</li>
+          </ul>
+          <p>Según las bases, el espaciado de la ficha es ilustrativo. Los colores son elecciones de la reconstrucción: el testimonio de 1549 no registra colores. Esto pesa en los resultados, porque la poca especificidad que encontramos depende del color.</p>
+          <h4>Lo que confirma el material del evento</h4>
+          <ul>
+            <li><b>El bootcamp «Algoritmo Alejo Rojas»</b> arma el quipu desde el testimonio, cuerda por cuerda, con los mismos valores y colores de la ficha. Allí aparece también una lectura simétrica, 2.000 + 2.000 = 4.000 (las cuatro waranqas). Seguimos la ficha (2.000 y 1.880) porque las bases aclaran que el 4.000 es una referencia administrativa y no la división entre lo estatal y lo local.</li>
+            <li><b>La visita de Canta, también de 1549</b> (Pärssinen y Kiviharju, <i>Textos Andinos</i>, doc. 36; AGI, Patronato 95B), registra un censo y un tributo cuyas cifras exactas, según los editores, «deriva[n] de los khipus locales». Es contexto: muestra que las visitas de ese año se apoyaban en registros de quipus locales. No prueba que esos quipus fueran del género del modelo, y no usamos sus cifras como datos. La cita viene del material del evento (fotografías del libro) y no la cotejamos con el original.</li>
+            <li><b>Las biparticiones</b> que Alejo Rojas señala en los quipus (presentadas en el evento) son la base de nuestra regla: dos bloques contiguos con una subdivisión comparable.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="datos">
+        <h2>Datos</h2>
+        <div class="kv">
+          <div class="card"><b>600</b><span>fichas de Open Quipu, edición Medium</span></div>
+          <div class="card"><b>584</b><span>registros KH con cuerdas (de 580 fichas QU)</span></div>
+          <div class="card"><b>1.028</b><span>cuerdas no colgantes excluidas</span></div>
+          <div class="card"><b>103</b><span>cuerdas con grupo 0 excluidas</span></div>
+        </div>
+        <div class="prose">
+          <p><b>Fuente.</b> Solo el corpus oficial: <a href="https://github.com/open-quipu/quipus">open-quipu/quipus</a>, edición Medium (<code>medium/quipus.sqlite</code>), basada en el OKR 2.1.0 (licencia MIT), para la estructura. De la edición Large tomamos la tabla de colores Ascher (<code>okr_ascher_color_dc.csv</code>). Además, la ficha QU1001 y los materiales que publicó la organización. Ningún quipu, transcripción ni etiqueta de fuera, como piden las bases (§8). La literatura sirve para explicar, nunca como dato.</p>
+          <p><b>Unidad.</b> Trabajamos por ficha KH, porque un código QU puede reunir varias. Se respeta el orden registrado (<code>recorded_order</code>); el orden invertido se reporta como sensibilidad.</p>
+          <p><b>Filtros.</b></p>
+          <ul>
+            <li>Cuerdas colgantes de nivel 1. Se excluyen las que no son colgantes: <code>T</code>, <code>TPA</code>, <code>M</code>, <code>K</code>, <code>PA</code>, <code>X</code> y <code>A</code> a <code>F</code>. Las cuerdas superiores (T) repetían la suma del grupo vecino e inflaban el puntaje (hallazgo F2).</li>
+            <li>Se excluye el grupo 0 (<code>okr_group_id = 0</code>).</li>
+            <li>Las subsidiarias se leen por <code>parent_cord_id</code>.</li>
+          </ul>
+          <p><b>Un vacío no es cero.</b> Solo cuenta como número un valor con <code>value_status = available</code>. Las cuerdas sin nudos, con nudos omitidos o con aportes inválidos son vacíos: puede ser un dato perdido o una cuerda que no llevaba número. En v2, un grupo de suma con un vacío no se evalúa; en v3, el vacío se imputa desde el fondo.</p>
+        </div>
+      </section>
+
+      <section id="v2">
+        <h2>Firma v2: puntaje con pesos</h2>
+        <div class="prose">
+          <p>La regla se fijó antes de recorrer el corpus. Se prueban todas las ventanas de grupos contiguos en dos disposiciones: la de la ficha, <code>[1 2][3 4](otros)[6][7]</code>, y dos bloques contiguos, <code>[1 2 6][3 4 7]</code>. Cada ventana recibe un puntaje entre 0 y 1:</p>
+        </div>
+        <div class="tbl">
+          <table>
+            <thead><tr><th>Componente</th><th>Peso</th><th>Qué mide</th></tr></thead>
+            <tbody>
+              <tr><td>Estructura</td><td class="n">0,50</td><td>Proporciones de las sumas de grupo frente a 800 : 700 : 800 : 580 : 500 : 500; tamaño de los grupos; cierres de una cuerda con el mismo valor; sumas exactas.</td></tr>
+              <tr><td>Patrones</td><td class="n">0,25</td><td>Pares iguales, series de tres colores, alternancia a-b-a-b, números redondos, subsidiarias pequeñas, cuerdas de color mezclado en los extremos.</td></tr>
+              <tr><td>Color</td><td class="n">0,25</td><td>Qué grupos comparten color dominante y cuáles contrastan. Es relacional: no supone que un color sea un servicio.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="prose">
+          <p>Una categoría coincide si la proporción de su grupo queda a ±5 puntos de la del modelo. Un canal secundario alinea la secuencia de valores y colores con Smith-Waterman en escalas 1, 1/10 y 10.</p>
+          <p><b>Resultado.</b> 103 registros evaluables de 584; p calculable en 90; 13 superan a sus propias mezclas; con 500 mezclas, 3 tienen q &lt; 0,1. El loop de 9 iteraciones agregó ataques y dejó cuatro finalistas: KH0494 (Incahuasi), KH0008 (sin procedencia), KH0480 (Pachacamac) y KH0131 (Ica), con KH0408 quinto. Ninguno resiste los 8 ataques. Tras la revisión arqueológica, KH0008 pasó a curiosidad de color (sin procedencia; sus grupos no vienen del espaciado; lo sostiene solo el color) y entró KH0321, el sexto: el top 5 condicional queda KH0494, KH0480, KH0131, KH0408 y KH0321.</p>
+          <p class="flag">Los pesos 50 / 25 / 25 son una decisión del equipo. Cambiarlos cambia el orden: KH0494 está en el top 5 en el 0 % de las combinaciones de pesos y en el top 10 en el 94 %. Por eso publicamos los componentes por separado.</p>
+        </div>
+      </section>
+
+      <section id="v3">
+        <h2>Firma v3: razón de verosimilitud, preregistrada</h2>
+        <div class="prose">
+          <p>La v3 responde a los problemas de la v2: pesos a mano, un solo modelo, alineación rígida, un vacío que anula la ventana y rasgos comunes premiados igual que los raros. El plan y los criterios se escribieron el 28 de noviembre <a href="#preregistro">antes de correr sobre el corpus</a>.</p>
+          <h4>Modelo de fondo</h4>
+          <p>Describe cómo es un quipu típico del propio corpus: distribución de valores, tamaños de grupo, razón entre sumas vecinas, repetición de color y tasa de vacíos. Se ajusta con validación cruzada por museo en dos pliegues: el fondo de un registro nunca incluye su propio museo.</p>
+          <h4>24 variantes documentales</h4>
+          <p>El modelo se escribe como una gramática (dos bloques, cada uno con dos subtotales y un cierre de una cuerda), con las variantes que permiten el extracto de 1549 y la presentación de Rojas: plata 60 o 120 × sal 40, 60 o 50 × oro 120 o 116 dan 12; con el grupo 5 presente o ausente, 24. La variante original de QU1001 es una más.</p>
+          <h4>Alineación flexible</h4>
+          <p>Cada segmento del modelo puede caer en 1, 2 o 3 grupos registrados contiguos (prior 0,7 / 0,2 / 0,1), en las dos disposiciones y en los dos sentidos de lectura. Los vacíos se imputan por Monte Carlo desde el fondo (K = 8). Una alineación con más del 30 % de cuerdas vacías no se evalúa.</p>
+          <h4>Puntaje</h4>
+          <p><code>LR = log P(quipu | Huánuco) − log P(quipu | fondo)</code>, con cinco términos: proporciones de las sumas (Dirichlet con concentración κ), proporciones de tamaños, cierres de valores iguales, pares iguales y relación de color entre segmentos. Cada rasgo aporta según lo raro que es en el fondo, sin pesos a mano. El puntaje del registro es la media log-exp sobre todas las alineaciones permitidas.</p>
+          <p><b>Resultado.</b> No cumplió ninguno de los cinco criterios preregistrados: 242 evaluables (pedíamos 300), estabilidad 13,5 % (pedíamos 80 %), sensibilidad 45,6 % (pedíamos 80 %), especificidad 4 de 5 y color 3 de 5. Ningún registro tiene q &lt; 0,10.</p>
+        </div>
+      </section>
+
+      <section id="v31">
+        <h2>v3.1: corrección posterior al preregistro</h2>
+        <p class="flag">Los cambios de v3.1 se hicieron después de ver los resultados de v3. Son correcciones post hoc y así se presentan: no reemplazan al preregistro.</p>
+        <div class="prose">
+          <p>Se corrigió el término de color y se permitieron divisiones de grupos además de fusiones. Mismo universo principal (κ = 150, cierres 0,9 / 0,8, con color, 24 variantes) y misma semilla (1549).</p>
+        </div>
+        <div class="tbl">
+          <table>
+            <caption>Criterios preregistrados en v3 y en v3.1</caption>
+            <thead><tr><th>Criterio</th><th>Umbral</th><th>v3</th><th>v3.1</th></tr></thead>
+            <tbody>
+              <tr><td>Cobertura</td><td>≥ 300 evaluables</td><td class="n">242 <span class="pill no">no</span></td><td class="n">328 <span class="pill ok">cumple</span></td></tr>
+              <tr><td>Estabilidad</td><td>top 5 comparte ≥ 4 en ≥ 80 % de universos</td><td class="n">13,5 % <span class="pill no">no</span></td><td class="n">30,6 % <span class="pill no">no</span></td></tr>
+              <tr><td>Sensibilidad</td><td>≥ 80 % de plantados recuperados</td><td class="n">45,6 % <span class="pill no">no</span></td><td class="n">53,4 % <span class="pill no">no</span></td></tr>
+              <tr><td>Especificidad</td><td>top 5 supera la mediana de permutadas</td><td class="n">4 de 5 <span class="pill no">no</span></td><td class="n">4 de 5 <span class="pill no">no</span></td></tr>
+              <tr><td>Color</td><td>top 5 sigue en el top 10 sin color</td><td class="n">3 de 5 <span class="pill no">no</span></td><td class="n">5 de 5 <span class="pill ok">cumple</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="prose">
+          <p>En v3.1 el top 5 es KH0246 (Leymebamba), KH0104, KH0583, KH0501 (Incahuasi) y KH0433 (Huacho). Ninguno tiene q &lt; 0,10. KH0583 tiene la mejor especificidad (p_esp 0,006), pero su registrador anota que los nudos no se leen en decimal, así que su puntaje no es interpretable.</p>
+        </div>
+      </section>
+
+      <section id="cuerda-a-cuerda">
+        <h2>Los métodos cuerda a cuerda</h2>
+        <div class="prose">
+          <p>Los tres métodos comparan las 26 colgantes del modelo con las del registro, con el mismo costo por pareja de cuerdas: color distinto cuesta 1 (código idéntico); la diferencia de valor cuesta |a − b| / max(|a|, |b|, 1); un vacío no cuenta como cero y esa dimensión se salta.</p>
+        </div>
+        <div class="tbl">
+          <table>
+            <thead><tr><th>Método</th><th>Qué hace</th><th>Puntaje</th></tr></thead>
+            <tbody>
+              <tr><td>Global</td><td>Alinea las dos secuencias en orden (Needleman-Wunsch); un hueco cuesta 0,65.</td><td>Costo total / largo mayor. Menor es mejor.</td></tr>
+              <tr><td>Atributos</td><td>Empareja cuerdas una a una, de la pareja más barata a la más cara, sin importar el orden; acepta parejas con costo ≤ 0,65.</td><td>2 × parejas / (26 + cuerdas del registro). Mayor es mejor.</td></tr>
+              <tr><td>Posicional</td><td>Compara la cuerda i del modelo con la cuerda i del registro.</td><td>1 − costo medio por posición (el adaptador cambia la cobertura original, que solo medía el largo). Mayor es mejor.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="prose">
+          <p>Los métodos miran el quipu de otra forma que nuestras firmas: comparan valores absolutos cuerda a cuerda, no proporciones de sumas por grupo. Por eso son un contraste útil. Corren sobre 577 fichas evaluables.</p>
+          <p><b>Resultado.</b> El método global no supera a sus mezclas más de lo que daría el azar (25 con p &lt; 0,05, unos 29 esperados). En el de atributos la prueba no aplica: no mira el orden, así que casi todas las mezclas dan el mismo puntaje. El posicional tiene un exceso leve (56 frente a unos 29), pero el q mínimo es 0,39. Frente a 179 modelos permutados, para casi todo el top un modelo con las mismas cantidades en otro orden funciona igual o mejor. Los métodos premian valores redondos repetidos, colores frecuentes y tener cerca de 26 cuerdas.</p>
+          <p><b>Correlación.</b> Los métodos cuerda a cuerda casi no se correlacionan con v2 y v3 (Spearman entre −0,23 y 0,14); v2 y v3 entre sí, 0,38.</p>
+          <h4>Consenso de cuatro familias</h4>
+          <p>Regla: top 10 en al menos 3 de 4 familias (alineamiento global, por atributos, v2 y v3). Ningún registro cumple. Tres quedan en dos familias: KH0250 (los dos métodos cuerda a cuerda, sin pasar sus mezclas ni los permutados), KH0480 y KH0168 (v2 y v3, fuera de los primeros 150 cuerda a cuerda).</p>
+        </div>
+      </section>
+
+      <section id="sin-nudos">
+        <h2>Sensibilidad: una cuerda sin nudos vale 0</h2>
+        <div class="prose">
+          <p>Las bases piden no contar una cuerda vacía como cero, y así está el resultado oficial: una cuerda sin nudos es un dato que falta. La organización respondió en el evento que «sin nudos = 0». Corrimos la misma regla (firma v2, 500 mezclas, 20 modelos falsos) con las dos lecturas, como variante declarada:</p>
+          <ul>
+            <li><b>Sin nudos = vacío (oficial):</b> 103 registros evaluados; 9 coincidencias frente a 4,3 de las mezclas (p 0,008, contando solo las mezclas que se pueden puntuar); Huánuco queda 12.º entre 21 modelos.</li>
+            <li><b>Sin nudos = 0:</b> 294 registros evaluados; 15 frente a 10,6 (p 0,086); con umbral fijo ya no hay exceso; Huánuco queda 1.º entre 21 modelos.</li>
+          </ul>
+          <p>Los cinco candidatos (KH0494, KH0480, KH0131, KH0408 y KH0321) superan a sus propias mezclas con las dos lecturas (KH0321: p 0,0045 y 0,038); también KH0008, hoy curiosidad de color. Con la segunda, el primero pasa a ser KH0246, de Leymebamba. Detalle y cómo correrlo en <code>results/sensibilidad_sin_nudos_cero.md</code>.</p>
+        </div>
+      </section>
+
+      <section id="sin-clustering">
+        <h2>Por qué una plantilla y no clustering</h2>
+        <div class="prose">
+          <p>No usamos K-Means ni otro agrupamiento automático. El análisis corre solo con la biblioteca estándar de Python (y numpy en la firma v3). En vez de dejar que un algoritmo forme grupos, comparamos cada ficha con una plantilla fija, el modelo de Huánuco, con una regla escrita antes de mirar los datos.</p>
+          <p>Cuando decimos «grupo» hablamos de los grupos de cuerdas que ya vienen marcados en el corpus (<code>okr_group_id</code>), no de grupos calculados.</p>
+          <p><b>Por qué.</b> Un agrupamiento como K-Means reparte los quipus en K grupos parecidos sin saber qué se busca. La literatura reciente muestra que en quipus ese camino agrupa sobre todo por tamaño: un reanálisis de 650 quipus (arXiv 2610.38580, preprint sin revisión por pares) encuentra que el tamaño explica entre el 42 y el 70 % de la variación de las métricas estructurales y que el agrupamiento genérico no se distingue de un modelo nulo. Por eso nuestras pruebas comparan cada ficha con mezclas de sus propias cuerdas, que conservan su tamaño.</p>
+          <p>En una frase: no agrupamos porque el agrupamiento separa quipus grandes de chicos; comparamos contra el modelo con una regla fija y la ponemos a prueba contra el azar.</p>
+        </div>
+      </section>
+
+      <section id="categorias">
+        <h2>Grupos y categorías: hasta dónde comparamos</h2>
+        <div class="prose">
+          <p>El protocolo del modelo ordena los servicios en tres niveles: <b>2 bloques</b> (estatal y local), <b>7 grupos</b> (racimos de cuerdas separados por espacios) y <b>12 categorías</b> dentro de los grupos. Por ejemplo, el grupo 3 (800) reúne a los extractores (oro, plata, plumas y miel: 360) y a los tejedores (tejido y tintes: 440). La firma compara en los dos primeros niveles.</p>
+          <p><b>Por qué no bajamos a las categorías.</b> En el corpus, los grupos están registrados (el espaciado, <code>okr_group_id</code>); las categorías dentro de un grupo no. En la ficha se distinguen por el color, pero el color de la ficha es una elección de la reconstrucción y, según la respuesta del autor del modelo transmitida por la organización en los canales del evento, el color cambia de una localidad a otra.</p>
+          <p><b>Lo probamos igual</b> (exploratorio, después de ver los resultados; no ordena candidatos): dentro de los grupos de la mejor ventana de cada registro buscamos los cortes por orden que mejor reproducen las categorías.</p>
+          <ul>
+            <li>Solo <b>45 de 103</b> registros evaluables tienen cuerdas suficientes para partir todos sus grupos.</li>
+            <li>Con cortes libres casi cualquier grupo se ajusta (mediana del corpus 0,90 sobre 1): ese ajuste no distingue.</li>
+            <li>En la ficha, <b>5 de 6</b> cortes caen en un cambio de color. En el corpus, el 46 % (la tasa base entre cuerdas vecinas es 38 %); en los candidatos, <b>0 a 2 de 6</b>.</li>
+          </ul>
+          <p>El nivel de categorías, tal como lo marca la ficha, no aparece en el corpus. Detalle en <code>results/categorias_protocolo.md</code> (<code>analysis/explore/categorias_protocolo.py</code>).</p>
+        </div>
+      </section>
+
+      <section id="pruebas">
+        <h2>Pruebas</h2>
+        <div class="prose">
+          <p>Cada parecido se trató como hipótesis y se intentó romper. Una prueba estadística da evidencia con sus límites, no certeza.</p>
+          <ul>
+            <li><b>Mezclas dentro del registro.</b> Se reordenan al azar las cuerdas del propio quipu, con su valor, color y subsidiarias juntos; los grupos quedan en su lugar. p = parte de las mezclas evaluables que igualan o superan el puntaje real. Solo cuentan las mezclas que se pueden puntuar (p condicional, mínimo 20); corregir esto bajó los validados de 35 a 13. v2 usó 500 y 2.000; v3, 200 con parada secuencial (Besag y Clifford, 1991); cuerda a cuerda, 100.</li>
+            <li><b>Modelos falsos.</b> 20 modelos con las mismas sumas de grupo en otro orden: Huánuco queda 12.º de 21. Además, p_esp frente a 179 permutaciones de las sumas en cada candidato.</li>
+            <li><b>Control positivo.</b> Los quipus administrativos conocidos (Puruchuco y Huaquerones, Incahuasi, Santa) deberían puntuar más. No pasa: Fisher p 0,60 en validados, permutación p 0,75 en puntaje.</li>
+            <li><b>Huánucos plantados.</b> 300 copias dañadas del modelo (escala ×0,05 a ×1, ruido ±10 %, 0 a 20 % de vacíos, 0 a 2 fusiones o divisiones) dentro de registros reales. Mide cuánto daño tolera el método antes de perder un Huánuco real: se recupera el 45,6 % en v3 y el 53,4 % en v3.1.</li>
+            <li><b>Nulo sintético.</b> 200 quipus generados por el fondo. En v3.1, el 29,6 % de los registros reales supera el percentil 95 sintético: el corpus tiene más estructura que el fondo, pero no necesariamente de Huánuco.</li>
+            <li><b>Multiverso.</b> κ ∈ {50, 150, 400} × color sí o no × 24 variantes × dos niveles de cierres: 288 universos. Cada candidato recibe el porcentaje de universos en que queda en el top 10.</li>
+            <li><b>Mezcla por grupos enteros.</b> Además de mezclar cuerdas, se reordenan los grupos completos dentro de la ficha, con todas sus cuerdas. La organización respondió que el orden de los grupos es el más determinante. Con 2.000 mezclas la superan KH0480 (p 0,011), KH0131 (0,013), KH0408 (0,016) y KH0494 (0,046, al límite); KH0321 no (0,186). KH0008, hoy curiosidad de color, la superaba (0,0045) (0,042 a 0,051 según la semilla).</li>
+            <li><b>Ataques en v2.</b> Orden invertido, grilla de pesos, mezcla por grupos enteros, ajuste por tamaño, tres semillas, familias de color gruesas, sin color y especificidad. La matriz junta 8.</li>
+            <li><b>Comparaciones múltiples.</b> Benjamini-Hochberg sobre todos los registros con p; usamos q &lt; 0,1.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="limites">
+        <h2>Límites</h2>
+        <div class="prose">
+          <ul>
+            <li>Una coincidencia es evidencia de una estructura numérica compatible. No es una traducción ni muestra que el quipu registrara los mismos servicios.</li>
+            <li>277 registros tienen menos de 6 grupos y no se pueden re-agrupar: la posición de unión de las colgantes vale 0 en 36.394 de 36.396 cuerdas, es un valor por defecto y no una medida.</li>
+            <li>Faltan en el corpus los quipus KH0608–KH0630 de Incahuasi; no se puede confirmar si los casos específicos se concentran allí.</li>
+            <li>La especificidad que aparece depende de los colores de la reconstrucción, que no vienen de la fuente de 1549.</li>
+            <li>Los códigos de color dependen de quien registra: AS usa B, LB, DB; UR usa AB, MB, KB.</li>
+            <li>No hay fechas directas para ningún candidato. «Ica» o «Paracas» son lugares de hallazgo, no culturas.</li>
+            <li>Los pesos de v2 y los priors de v3 son decisiones del equipo. Por eso publicamos el multiverso completo.</li>
+            <li>Las cuatro fichas del objeto de Berlín VA 42607 (KH0479 a KH0482) son un solo objeto y cuentan como un candidato.</li>
+            <li><b>Plan frente a ejecución.</b> Es una hipótesis del autor del modelo, transmitida por la organización, no un hecho del documento: la visita registra lo que se daba, y los números redondos también pueden venir del redondeo del declarante o del escribano (la propia visita dice «60, 40 o 50»). Según esa hipótesis, el modelo es un plan, con bloques casi iguales y pares como 400 + 400, típicos de un plan inca de la sierra. La organización espera que el corpus sea sobre todo de quipus de ejecución de la costa, salvo los de Leymebamba y Arica. Como comparamos contra un plan, es esperable que ningún quipu costeño lo calque. KH0246, de Leymebamba, es uno de los que suben con la corrección v3.1.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="v4">
+        <h2>Siguiente paso: v4</h2>
+        <div class="prose">
+          <p>Ya recorrimos todo el corpus, así que cualquier regla nueva que armemos ahora estaría influida por lo que vimos. Para confirmar o descartar el nivel de categorías haría falta un estudio nuevo:</p>
+          <ol>
+            <li><b>Definiciones fijadas antes:</b> qué marca una categoría (orden, color o cambio de valor) y cuánto desvío se tolera, por escrito y con el autor del modelo.</li>
+            <li><b>Una v4 preregistrada</b> con modelo jerárquico (bloques, grupos, categorías), donde el nivel de categorías sea una hipótesis con criterios de éxito y de fracaso.</li>
+            <li><b>Datos no vistos para confirmar:</b> las fichas del Open Khipu Repository que no están en este corpus (por ejemplo, Incahuasi KH0608–KH0630), usadas después del evento.</li>
+            <li><b>Potencia medida antes de correr:</b> Huánucos plantados con sus categorías, limpios y con ruido.</li>
+            <li><b>La mezcla de grupos enteros como prueba principal</b>, porque el orden de los grupos es lo más determinante.</li>
+            <li><b>Quipus de referencia</b> con lectura documental (Santa, Incahuasi, Leymebamba), con una regla que también lea fichas cortas: hoy la firma evalúa 1 de las 8 de Santa.</li>
+            <li><b>Sensibilidades escritas desde el inicio</b>, como «sin nudos = 0».</li>
+          </ol>
+          <p>Además, revisión de una persona de etnohistoria andina y de una de estadística, y consulta con las instituciones custodias y las comunidades antes de publicar resultados sobre piezas concretas.</p>
+        </div>
+      </section>
+
+      <section id="ia">
+        <h2>Uso de IA</h2>
+        <div class="prose">
+          <p>Usamos Claude Code (Anthropic) en todo el proyecto: para investigar la literatura y leer las bases; para escribir el código de las firmas, la validación y los métodos de comparación cuerda a cuerda; para construir la plataforma (backend, frontend, la sala 3D y su textil, la exposición y el despliegue), y para redactar y revisar los textos. En el loop de investigación, unos 30 subagentes propusieron y atacaron hipótesis; un rol escéptico intentaba romper cada hallazgo antes de aceptarlo, y cada hallazgo quedó con su script reproducible.</p>
+          <p>El equipo definió la pregunta y el modelo, revisó la regla antes de correrla, los resultados y los textos, y puede explicar cada módulo. Los errores que encontramos en el camino (cuerdas superiores contadas como colgantes, mezclas no evaluables contadas a favor, afirmaciones falsas en textos) están documentados con su corrección.</p>
+        </div>
+      </section>
+
+      <section id="preregistro">
+        <h2>Texto del preregistro (firma v3)</h2>
+        <div class="prereg">
+          <p class="note">Escrito el sábado 28-nov-2026 antes de correr la v3 sobre el corpus. Plan completo: <code>docs/PLAN_FIRMA_V3.md</code>.</p>
+
+          <h3>Datos</h3>
+          <p>Solo Open Quipu (Medium para estructura; Large para la tabla de colores) y la ficha QU1001 con sus variantes documentales (extracto de la visita de 1549 y presentación de Rojas). Mismos filtros que v2: colgantes de nivel 1, sin no colgantes (T, TPA, M, K, PA, X, A–F), sin grupo 0. Un vacío nunca es cero.</p>
+
+          <h3>Modelo</h3>
+          <ul>
+            <li><b>Unidades:</b> grupos registrados (<code>okr_group_id</code>).</li>
+            <li><b>Alineación:</b> cada segmento del modelo toma 1, 2 o 3 grupos contiguos. Prior bajo H: 0,7 / 0,2 / 0,1.</li>
+            <li><b>Disposiciones:</b> la de la ficha [1 2][3 4](otros)[6][7] y la contigua [1 2 6][3 4 7], con prior 0,5 cada una.</li>
+            <li><b>Variantes de sumas (12):</b> plata 60 | 120 (grupo 3: 800 | 860) × sal 40 | 60 | 50 (grupo 4: 580 | 600 | 590) × oro 120 | 116 (grupo 3 −4).</li>
+            <li><b>Grupo 5:</b> presente (hueco de 1 a 3 grupos entre 4 y 6) o ausente (hueco 0). Cruzado con las 12 variantes da 24.</li>
+            <li><b>Puntaje:</b> razón de verosimilitud (log) contra un modelo de fondo ajustado al corpus. Cinco términos:
+              <ol>
+                <li>proporciones de las sumas: Dirichlet H con concentración κ frente a Dirichlet de fondo;</li>
+                <li>proporciones de tamaños: κ_s = 20 frente al fondo;</li>
+                <li>cierres de una cuerda con valores iguales: P_H 0,9 / 0,8 frente a las tasas del fondo;</li>
+                <li>pares iguales dentro de segmentos: P_H = tasa en QU1001 frente a la del fondo;</li>
+                <li>color: relación «mismo color dominante» entre segmentos, con P_H = 0,65 frente al fondo; se omite en la variante sin color.</li>
+              </ol>
+            </li>
+            <li><b>Puntaje del registro:</b> media log-exp sobre todas las alineaciones permitidas (castiga solo a los quipus grandes con muchas alineaciones) y sobre los dos sentidos de lectura (prior 0,5).</li>
+            <li><b>Vacíos:</b> imputación por Monte Carlo desde la distribución de valores del fondo (K = 8) y media log-exp. Una alineación con más del 30 % de cuerdas vacías en la ventana no se evalúa.</li>
+            <li><b>Fondo:</b> se ajusta en validación cruzada por museo (dos pliegues). El fondo de un registro nunca incluye su propio museo.</li>
+          </ul>
+
+          <h3>Multiverso (todas las combinaciones)</h3>
+          <p>κ ∈ {50, 150, 400} × color {con, sin} × variante {24} × P_H de cierres {0,7 / 0,6 ; 0,9 / 0,8}.</p>
+
+          <h3>Pruebas</h3>
+          <ul>
+            <li><b>p por registro:</b> mezcla dentro del registro (200), condicional, con mínimo 20 mezclas evaluables.</li>
+            <li><b>p_esp:</b> frente a variantes con las sumas permutadas (179 permutaciones de la variante original).</li>
+            <li><b>Nulo sintético:</b> 200 quipus generados por el fondo, del mismo número de grupos.</li>
+            <li><b>Huánucos plantados:</b> 300 inserciones de una variante al azar, con escala al azar (×0,05 a ×1), ruido de ±10 % en los valores, 0 a 20 % de vacíos y 0 a 2 fusiones o divisiones de grupos, dentro de registros reales al azar.</li>
+            <li><b>BH</b> sobre todos los registros evaluados.</li>
+          </ul>
+
+          <h3>Criterios de éxito</h3>
+          <ol>
+            <li>Cobertura: al menos 300 registros evaluables.</li>
+            <li>Estabilidad: el top 5 comparte al menos 4 miembros en el 80 % de los universos del multiverso.</li>
+            <li>Sensibilidad: se recupera al menos el 80 % de los plantados con hasta 20 % de vacíos (recuperado = el registro con el plantado queda en el 5 % superior de su LR y supera a sus mezclas).</li>
+            <li>Especificidad: en los candidatos, Huánuco tiene un LR mayor que la mediana de las variantes con sumas permutadas.</li>
+            <li>Ningún candidato del top 5 depende solo del color (sigue en el top 10 sin color).</li>
+          </ol>
+          <p>Si un criterio falla, se reporta como resultado.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>

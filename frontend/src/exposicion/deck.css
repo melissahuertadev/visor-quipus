@@ -1,0 +1,158 @@
+/* Exposición: escenario de 1920 × 1080 escalado a la ventana, láminas sobre negro, una idea por lámina.
+   Hereda el deck de la presentación (antes estilos/presentacion.css) y aloja las láminas del método:
+   los tokens del sitio se fijan en oscuro para que sus componentes (radar, tablas, gráficos) sigan el negro. */
+html.modo-expo, html.modo-expo body { overflow: hidden; height: 100%; background: #0a0a0a; }
+.deck {
+  --bg: #0a0a0a; --panel: #141414; --ink: #f2efe9; --muted: rgb(242 239 233 / .58); --line: #2a2a2a;
+  --accent: #e0577a; --accent-soft: #3a1c25; --ok: #6cc18f; --warn: #e2a25a;
+  --tenue: rgb(242 239 233 / .58); --cochinilla: #e0577a;
+  position: fixed; inset: 0; overflow: hidden; background: var(--bg); color: var(--ink);
+  font-family: var(--f-display); cursor: none; color-scheme: dark;
+}
+.deck.cursor { cursor: default; }
+.deck #stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center; }
+.deck .s { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 0 160px;
+  opacity: 0; transition: opacity .45s ease; pointer-events: none; overflow: hidden; }
+.deck .s.on { opacity: 1; pointer-events: auto; }
+.deck .s p { margin: 0; }
+.deck .capitulo { position: absolute; top: 64px; left: 160px; font: italic 400 30px var(--f-serif); color: var(--tenue); }
+.deck .titulo { font-size: 88px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.02; margin-bottom: 56px !important; max-width: 1600px; text-wrap: balance; }
+.deck .frase { font-size: 150px; font-weight: 800; line-height: 1.02; letter-spacing: -0.035em; max-width: 1600px; text-wrap: balance; }
+.deck .frase.media { font-size: 128px; }
+.deck .grande { font-size: 250px; font-weight: 800; line-height: .9; letter-spacing: -0.05em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.deck .grande.xl { font-size: 340px; }
+.deck .bajo { font-size: 72px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.08; margin-top: 48px !important; max-width: 1500px; text-wrap: balance; font-variant-numeric: tabular-nums; }
+.deck .dato { font: italic 400 44px/1.25 var(--f-serif); color: var(--tenue); margin-top: 40px !important; max-width: 1500px; }
+.deck .dato.chico { font-size: 36px; }
+.deck .dato b { font: 700 40px var(--f-display); color: var(--ink); font-style: normal; }
+.deck .kicker { font: italic 400 34px var(--f-serif); color: var(--tenue); margin-bottom: 36px !important; }
+.deck .acento, .deck .s.acento .grande { color: var(--cochinilla); }
+.deck .marca-txt { font-size: 120px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
+
+/* portada y cierre */
+.deck .portada { align-items: center; text-align: center; }
+.deck .portada svg.tejido { width: 470px; height: 470px; margin-bottom: 64px; color: var(--cochinilla); }
+.deck .portada .pie { position: absolute; bottom: 72px; left: 0; right: 0; font: 500 30px var(--f-body); color: var(--tenue); }
+.deck .cierre svg.tejido { width: 300px; height: 300px; margin-bottom: 48px; }
+.deck .paginas { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 22px; margin-top: 56px; }
+.deck .paginas a { color: var(--ink); text-decoration: none; font: 600 30px var(--f-display); text-transform: uppercase; letter-spacing: .03em;
+  border: 2px solid rgb(255 255 255 / .3); border-radius: 999px; padding: 14px 34px; }
+.deck .paginas a:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+/* el modelo */
+.deck .modelo-svg { width: 1600px; }
+.deck .svgm { width: 100%; height: auto; display: block; }
+.deck .svgm text { font-family: var(--f-body); fill: var(--ink); }
+.deck .svgm .mut, .deck .svgm .oth { fill: rgb(242 239 233 / .5); }
+.deck .svgm .knot { fill: var(--cochinilla); stroke: var(--bg); stroke-width: 1.5; }
+.deck .svgm .cordo { stroke: rgb(242 239 233 / .4); stroke-width: 1.2; }
+.deck .svgm .prim { stroke: var(--ink); stroke-width: 8; stroke-linecap: round; }
+.deck .svgm .est { fill: var(--cochinilla); }
+.deck .svgm .loc { fill: var(--ink); }
+.deck .svgm .br-est { stroke: var(--cochinilla); stroke-width: 5; }
+.deck .svgm .br-loc { stroke: var(--ink); stroke-width: 5; }
+.deck .svgm .br-oth { stroke: rgb(242 239 233 / .5); stroke-width: 4; stroke-dasharray: 6 5; }
+.deck .modelo-pie { display: flex; justify-content: space-between; align-items: baseline; margin-top: 28px; gap: 40px; width: 1600px; }
+.deck .modelo-pie .t { white-space: nowrap; font-size: 84px; font-weight: 800; letter-spacing: -0.035em; line-height: 1; }
+.deck .modelo-pie .sumas { white-space: nowrap; font: 600 36px var(--f-body); text-align: right; line-height: 1.35; }
+.deck .modelo-pie .sumas .est { color: var(--cochinilla); }
+
+/* cifras */
+.deck .cifras { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 56px; margin-top: 40px; max-width: 1600px; }
+.deck .cifras.cinco { grid-template-columns: repeat(5, auto); margin-top: 90px; }
+.deck .cifras b { display: block; font-size: 100px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+.deck .cifras > div > span { display: block; font: 500 32px/1.25 var(--f-body); color: var(--tenue); margin-top: 14px; max-width: 340px; }
+.deck .par-num { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; max-width: 1600px; }
+.deck .par-num > div { border-top: 3px solid var(--cochinilla); padding-top: 28px; display: grid; gap: 10px; }
+.deck .par-num > .local { border-top-color: var(--ok); }
+.deck .par-num b { font-size: 180px; font-weight: 800; letter-spacing: -0.05em; line-height: 1; font-variant-numeric: tabular-nums; }
+.deck .par-num > div > span, .deck .puntos > div > span { font: 500 32px var(--f-body); color: var(--tenue); }
+.deck .par-num .et, .deck .puntos .et { font: 600 28px var(--f-display); text-transform: uppercase; letter-spacing: .06em; color: var(--ink); }
+.deck .puntos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px; max-width: 1600px; }
+.deck .puntos > div { display: grid; gap: 14px; align-content: start; }
+.deck .puntos b { font-size: 110px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+.deck .puntos b small { font-size: 44px; color: var(--tenue); font-weight: 600; }
+.deck .barra { height: 10px; background: var(--line); border-radius: 5px; overflow: hidden; }
+.deck .barra i { display: block; height: 100%; background: var(--cochinilla); transition: width .9s cubic-bezier(.2,.7,.2,1) .2s; }
+.deck .s:not(.on) .barra i { width: 0 !important; }
+
+/* componentes de las páginas de Huánuco, escalados */
+.deck .fig { max-width: none; }
+.deck .fig .huanuco-group-table-scroll { overflow: visible; }
+.deck .fig details { display: none; }
+.deck .radar { display: grid; grid-template-columns: auto 1fr; gap: 64px; align-items: center; }
+.deck .radar ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.deck .radar li { display: grid; grid-template-columns: 30px 200px 1fr auto; gap: 18px; align-items: baseline; font: 500 30px var(--f-body); color: var(--tenue); }
+.deck .radar li::before { content: ""; width: 30px; height: 6px; border-radius: 3px; background: var(--c); align-self: center; }
+.deck .radar li b { font: 800 38px var(--f-display); color: var(--ink); letter-spacing: -0.02em; }
+.deck .radar li em { font: 700 32px var(--f-display); font-style: normal; color: var(--ink); }
+
+/* candidatos */
+.deck .piezas-deck { display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px; }
+.deck .piezas-deck figure { margin: 0; }
+.deck .piezas-deck img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+.deck .piezas-deck figcaption { margin-top: 16px; font: 800 40px var(--f-display); letter-spacing: -0.02em; display: grid; gap: 6px; }
+.deck .piezas-deck figcaption i { font: italic 400 28px var(--f-serif); color: var(--tenue); letter-spacing: 0; }
+.deck .piezas-deck .pr { font: 600 22px var(--f-display); text-transform: uppercase; letter-spacing: .06em; color: var(--cochinilla); }
+.deck .piezas-deck .db { font: 400 24px/1.3 var(--f-body); color: var(--tenue); letter-spacing: 0; }
+.deck .nombres { margin-top: 30px !important; font: 600 36px var(--f-mono); color: var(--tenue); }
+
+/* comparación cuerda a cuerda */
+.deck .metodos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; max-width: 1600px; }
+.deck .metodo { border-top: 3px solid var(--ink); padding-top: 24px; }
+.deck .metodo h3 { font: 800 44px var(--f-display); letter-spacing: -0.02em; text-transform: none; color: var(--ink); margin: 0; }
+.deck .metodo .que { font: italic 400 30px var(--f-serif); color: var(--tenue); margin: 6px 0 24px !important; }
+.deck .metodo dl { margin: 0; display: grid; gap: 18px; }
+.deck .metodo dl div { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+.deck .metodo dt { font: 500 28px var(--f-body); color: var(--tenue); }
+.deck .metodo dd { margin: 0; font: 800 52px var(--f-display); font-variant-numeric: tabular-nums; }
+.deck .metodo dd small { font-size: 28px; color: var(--tenue); font-weight: 600; }
+
+/* anexos */
+.deck .anexo { justify-content: flex-start; padding-top: 130px; }
+.deck .anexo h2 { font-size: 88px; font-weight: 800; letter-spacing: -0.035em; line-height: 1; margin: 0 0 44px; }
+.deck .anexo .par { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+.deck .anexo .par img { max-width: 100%; max-height: 700px; width: auto; display: block; border-radius: 2px; }
+.deck .anexo img.ancha { width: 1400px; display: block; border-radius: 2px; }
+
+/* controles: aparecen al mover el mouse */
+.deck .num-l { position: absolute; right: 64px; bottom: 44px; font: 500 24px var(--f-body); color: var(--tenue); opacity: 0; transition: opacity .3s; }
+.deck.cursor .num-l { opacity: 1; }
+.deck #prog { position: fixed; left: 0; bottom: 0; height: 4px; background: var(--cochinilla); transition: width .3s; z-index: 5; }
+.deck #salir, .deck .capitulos { opacity: 0; transition: opacity .3s; pointer-events: none; }
+.deck.cursor #salir, .deck.cursor .capitulos { opacity: 1; pointer-events: auto; }
+.deck #salir { position: fixed; top: 16px; left: 16px; z-index: 6; font: 600 14px var(--f-body); color: var(--ink); text-decoration: none; background: rgb(0 0 0 / .55); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; }
+.deck .capitulos { position: fixed; top: 16px; left: 50%; transform: translateX(-50%); z-index: 6; display: flex; gap: 4px; background: rgb(0 0 0 / .55); border: 1px solid var(--line); border-radius: 999px; padding: 4px; }
+.deck .capitulos button { font: 500 13px var(--f-body); color: var(--tenue); background: none; border: 0; border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+.deck .capitulos button[aria-current="true"] { background: var(--ink); color: var(--bg); }
+.deck #notas { position: fixed; left: 0; right: 0; bottom: 0; z-index: 7; max-height: 38vh; overflow: auto; background: rgb(17 17 17 / .95); color: var(--ink);
+  font: 18px/1.55 var(--f-body); padding: 18px max(16px, 4vw) 22px; border-top: 1px solid rgb(255 255 255 / .15); cursor: default; }
+.deck #notas h3 { font: 600 13px var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--tenue); margin: 0 0 6px; }
+.deck #notas .cue { color: #ff8fab; font-weight: 600; }
+.deck #notas .in { max-width: 1100px; margin: 0 auto; }
+@media (prefers-reduced-motion: reduce) { .deck .s, .deck #prog, .deck .barra i { transition: none; } }
+
+/* impresión: una lámina por página, apaisada */
+@page { size: 1920px 1080px; margin: 0; }
+@media print {
+  html.modo-expo, html.modo-expo body { overflow: visible; height: auto; }
+  .deck { position: static; overflow: visible; cursor: auto; }
+  .deck * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .deck #stage { position: static; transform: none !important; width: 1920px; height: auto; }
+  .deck .s { position: relative; width: 1920px; height: 1080px; opacity: 1 !important; break-after: page; background: var(--bg); }
+  .deck #prog, .deck #salir, .deck #notas, .deck .num-l, .deck .capitulos { display: none !important; }
+  .deck .s:not(.on) .barra i { width: auto; }
+}
+
+/* el radar limita su alto a 480 px; en el escenario va más grande */
+.deck .radar .match-radar-chart { max-height: none; width: 560px; }
+
+/* enlace entre el recorrido del pitch y la versión completa */
+.deck .capitulos .alternar { font: 600 13px var(--f-body); color: var(--bg); background: var(--cochinilla); border-radius: 999px; padding: 6px 12px; text-decoration: none; margin-left: 4px; }
+
+/* pista para pantallas táctiles en la primera lámina */
+.deck .pista-tactil { display: none; position: fixed; left: 0; right: 0; bottom: 22px; z-index: 6; text-align: center; margin: 0;
+  font: 500 14px var(--f-body); color: var(--tenue); animation: pista 2.4s ease-in-out infinite; pointer-events: none; }
+@media (pointer: coarse) { .deck .pista-tactil { display: block; } }
+@keyframes pista { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .deck .pista-tactil { animation: none; } }

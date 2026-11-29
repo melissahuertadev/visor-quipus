@@ -1,0 +1,30 @@
+/* Hallazgos con las piezas reconstruidas (renders 3D del visor), acotado a .deck.
+   Las fotos tienen fondo oscuro: se funden con el negro (lighten) y los bordes se desvanecen, sin recuadro. */
+.deck .pieza-3d { margin: 0; }
+.deck .pieza-3d img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; mix-blend-mode: lighten;
+  -webkit-mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); }
+.deck .pieza-3d figcaption { font: 600 22px var(--f-mono); color: var(--tenue); text-align: center; margin-top: 4px; }
+
+/* lámina «reconstruccion»: el render grande de QU1001 */
+.deck .s.reconstruccion .pieza-3d { width: 960px; align-self: center; margin: 0 0 -10px; }
+.deck .s.reconstruccion .titulo { margin-bottom: 0 !important; }
+
+/* franja de candidatos al pie de «9 frente a 4,3» y «12.º de 21» */
+.deck .s.con-franja { padding-bottom: 250px; }
+.deck .franja { position: absolute; left: 160px; right: 160px; bottom: 46px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px; opacity: .9; }
+.deck .franja .pieza-3d img { aspect-ratio: 16 / 9; }
+
+/* lámina «candidatos»: imágenes sin recuadro y KH0008 aparte */
+.deck .cand-hallazgos .piezas-deck img { aspect-ratio: 4 / 3; mix-blend-mode: lighten; border-radius: 0;
+  -webkit-mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); }
+.deck .curiosidad { display: flex; align-items: center; gap: 24px; margin-top: 18px; max-width: 1200px; }
+.deck .curiosidad .pieza-3d { width: 190px; flex: none; opacity: .95; }
+.deck .curiosidad p { font: 400 26px/1.35 var(--f-body); color: var(--tenue); margin: 0; }
+.deck .curiosidad b { color: var(--ink); font-weight: 600; }
+
+/* lámina «0 de 5»: las cinco condiciones preregistradas */
+.deck .condiciones { list-style: none; margin: 40px 0 0; padding: 0; display: grid; gap: 14px; max-width: 1600px; }
+.deck .condiciones li { display: grid; grid-template-columns: 260px 1fr 180px; gap: 28px; align-items: baseline; border-top: 1px solid var(--line); padding-top: 14px; }
+.deck .condiciones b { font: 800 40px var(--f-display); letter-spacing: -0.02em; }
+.deck .condiciones span { font: 400 30px/1.3 var(--f-body); color: var(--tenue); }
+.deck .condiciones em { font: 800 44px var(--f-display); font-style: normal; color: var(--cochinilla); text-align: right; font-variant-numeric: tabular-nums; }

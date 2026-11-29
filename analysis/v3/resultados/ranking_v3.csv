@@ -1,0 +1,585 @@
+puesto,kh,qu,registro,procedencia,museo,n_cuerdas,n_grupos,evaluable,lr_original,lr_mediana_variantes,n_variantes_lr_pos,p,n_mezclas,q,p_esp,lr_mediana_permutadas,pct_universos_top10,mejor_alineacion
+1,KH0246,QU0239,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",157,28,1,4.308,4.519,24,0.005,200,0.1091,0.352,3.192,100.0,"registrado, contigua, hueco 0; G1=g21:125 G2=g22-23:198* G3=g25:151 G4=g26:137 G6=g24:153 G7=g27:92"
+2,KH0433,QU0418,1,Huacho,"Ethnologisches Museum, Berlin, Germany",133,43,1,2.799,0.391,12,0.0249,200,0.2079,0.7374,3.662,41.7,"invertido, modelo, hueco 3; G1=g11-13:75* G2=g10:14* G3=g9:12* G4=g6-8:46* G6=g2:51 G7=g1:57"
+3,KH0581,QU0566,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",32,10,1,1.572,3.047,24,0.0149,200,0.1588,0.324,0.73,95.8,"registrado, modelo, hueco 2; G1=g1:80 G2=g2:67 G3=g3:78 G4=g4-5:46* G6=g8-9:43 G7=g10:0*"
+4,KH0042,QU0041,1,Pachacamac,"Smithsonian National Museum of Natural History, Washington D.C., USA",108,18,1,1.426,-1.138,12,0.01,200,0.137,0.4525,1.295,20.8,"registrado, modelo, hueco 3; G1=g6:10* G2=g7:150 G3=g8-9:279 G4=g10-12:177* G6=g16:173* G7=g17:153"
+5,KH0104,QU0101,1,,"Museum Fünf Kontinente, Munich, Germany",89,21,1,0.62,0.916,24,0.005,200,0.1091,0.1899,-0.388,85.4,"invertido, contigua, hueco 0; G1=g21:116 G2=g20:56 G3=g18:11* G4=g15-17:53 G6=g19:60 G7=g14:62"
+6,KH0449,QU0434,1,Ica/Pisco,"Ethnologisches Museum, Berlin, Germany",95,19,1,0.254,0.609,24,0.0398,200,0.2661,0.0447,-5.351,36.5,"registrado, contigua, hueco 0; G1=g11:40* G2=g12:60* G3=g14:70 G4=g15:70 G6=g13:40 G7=g16:20"
+7,KH0168,QU0164,1,Ica,"Ethnologisches Museum, Berlin, Germany",80,24,1,0.167,-0.989,12,0.0249,200,0.2079,0.0056,-3.576,21.5,"invertido, modelo, hueco 2; G1=g13:6* G2=g12:1644 G3=g9-11:1902 G4=g7-8:1293 G6=g4:976 G7=g3:920"
+8,KH0480,QU0465,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",72,11,1,0.004,0.45,18,0.0199,200,0.1863,0.9385,1.212,47.6,"registrado, modelo, hueco 1; G1=g2:55 G2=g3:69 G3=g4-6:73 G4=g7-8:52* G6=g10:44 G7=g11:19*"
+9,KH0424,QU0409,1,"Hda. Huando, Chancay","American Museum of Natural History, New York, NY, USA",51,10,1,-0.102,-0.204,6,0.1835,109,0.5173,0.2123,-2.772,20.1,"invertido, contigua, hueco 0; G1=g9:20* G2=g8:47* G3=g4-6:218* G4=g2-3:231* G6=g7:39* G7=g1:0*"
+10,KH0568,QU0553,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",30,30,1,-0.119,-0.001,11,,11,,0.2905,-1.405,58.3,"invertido, contigua, hueco 0; G1=g29:2 G2=g28:0* G3=g26:3 G4=g25:2 G6=g27:2 G7=g24:2"
+11,KH0465,QU0450,1,Pisco,"Ethnologisches Museum, Berlin, Germany",73,37,1,-0.291,-1.13,0,0.3571,56,0.6794,0.2458,-1.214,31.9,"invertido, modelo, hueco 3; G1=g11:100 G2=g9-10:100 G3=g8:120 G4=g6-7:90 G6=g2:90 G7=g1:73"
+12,KH0502,QU0487,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",129,33,1,-0.418,-2.014,5,0.2299,87,0.5911,0.0559,-2.459,20.8,"invertido, modelo, hueco 1; G1=g32:2963* G2=g31:3530 G3=g30:4498* G4=g29:2941* G6=g27:1939 G7=g26:1000"
+13,KH0583,QU0568,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",40,31,1,-1.146,-0.803,0,0.1081,185,0.4062,0.0,-4.192,58.3,"invertido, contigua, hueco 0; G1=g22:70 G2=g21:40 G3=g19:60 G4=g17-18:40 G6=g20:30 G7=g16:30"
+14,KH0442,QU0427,1,,"Ethnologisches Museum, Berlin, Germany",29,15,1,-1.256,-1.277,0,0.5556,36,0.8667,0.2458,-2.23,16.7,"registrado, modelo, hueco 2; G1=g2:97 G2=g3-4:106 G3=g5-7:121* G4=g8-10:36 G6=g13:50 G7=g14:83"
+15,KH0311,QU0298,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",66,20,1,-1.664,-3.273,0,0.0597,200,0.3104,0.0,-7.727,0.0,"invertido, modelo, hueco 3; G1=g12:3 G2=g11:3 G3=g10:3 G4=g9:3 G6=g5:2 G7=g4:1"
+16,KH0323,QU0310,1,Santa,"Biblioteca Museo Temple Radicati, Lima, Peru",288,38,1,-1.667,-1.464,0,0.0547,200,0.3104,0.6145,-1.293,11.8,"registrado, modelo, hueco 3; G1=g22:16* G2=g23:17* G3=g24-25:44* G4=g26-27:36 G6=g31:21 G7=g32:13*"
+17,KH0186,QU0181,1,,"Ethnologisches Museum, Berlin, Germany",30,9,1,-1.99,-1.501,0,0.0945,200,0.395,0.5196,-1.945,20.8,"invertido, contigua, hueco 0; G1=g9:11* G2=g7-8:19 G3=g4-5:16* G4=g3:13 G6=g6:8 G7=g2:10"
+18,KH0435,QU0420,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",215,20,1,-2.158,-2.092,0,0.0199,200,0.1863,0.4246,-2.585,3.5,"registrado, contigua, hueco 0; G1=g1:5513 G2=g2:4657 G3=g4-6:3980* G4=g7-9:1033* G6=g3:4647 G7=g10-11:1115*"
+19,KH0322,QU0309,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",107,23,1,-2.299,-1.322,6,0.1299,154,0.4341,0.2905,-3.338,40.6,"invertido, modelo, hueco 2; G1=g22-23:30* G2=g21:46* G3=g20:169 G4=g19:123* G6=g16:6* G7=g14-15:72"
+20,KH0275,QU0267,1,,"Museo Larco, Lima, Peru",120,33,1,-2.306,-2.192,0,0.1361,147,0.4422,0.486,-2.631,16.7,"registrado, modelo, hueco 1; G1=g2:11* G2=g3-4:16* G3=g5-6:25 G4=g7-8:20* G6=g10:21 G7=g11:7"
+21,KH0516,QU0501,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",150,19,1,-2.581,-1.624,1,0.005,200,0.1091,0.7318,-1.571,18.8,"registrado, modelo, hueco 3; G1=g1:230 G2=g2:387 G3=g3-4:427 G4=g5-6:388 G6=g10:259 G7=g11:309"
+22,KH0175,QU0171,1,Between Ica and Pisco,"Ethnologisches Museum, Berlin, Germany",35,8,1,-2.721,-2.695,0,0.005,200,0.1091,0.1732,-5.259,0.0,"registrado, contigua, hueco 0; G1=g1:96 G2=g2:51 G3=g4-5:108 G4=g6:50 G6=g3:43 G7=g7:82"
+23,KH0513,QU0498,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",95,27,1,-2.884,-4.204,0,0.119,168,0.4221,0.2905,-3.483,4.9,"registrado, modelo, hueco 1; G1=g16:2804 G2=g17:2600 G3=g18:2592 G4=g19-21:2317* G6=g23:1479 G7=g24:2000*"
+24,KH0079,QU0076,1,,"Óscar Núñez del Prado, Cuzco, Peru",147,37,1,-3.219,-4.133,0,0.1105,181,0.4062,0.257,-3.906,0.0,"invertido, modelo, hueco 3; G1=g28:100 G2=g25-27:102 G3=g22-24:152 G4=g19-21:127 G6=g14-15:66 G7=g13:80"
+25,KH0472,QU0457,1,,"Ethnologisches Museum, Berlin, Germany",129,17,1,-3.36,-4.577,0,0.005,200,0.1091,0.4469,-3.469,7.6,"invertido, modelo, hueco 1; G1=g10:1023* G2=g8-9:445* G3=g7:720* G4=g4-6:808* G6=g2:686 G7=g1:712*"
+26,KH0440,QU0425,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",77,9,1,-3.463,-4.455,0,0.9091,22,1.0,0.1955,-4.485,0.0,"registrado, modelo, hueco 1; G1=g3:242* G2=g4:240* G3=g5:207* G4=g6:190* G6=g8:143 G7=g9:16*"
+27,KH0436,QU0421,1,"Santa Clara, Nazca","Ethnologisches Museum, Berlin, Germany",257,40,1,-3.852,-5.09,0,0.3279,61,0.6502,0.4358,-4.341,0.0,"registrado, modelo, hueco 2; G1=g23:35* G2=g24-25:98* G3=g26:75* G4=g27-28:138* G6=g31:0* G7=g32:0*"
+28,KH0349,QU0333,1,Nazca,"Världskulturmuseet, Gothenburg, Sweden",332,31,1,-3.923,-4.904,0,0.01,200,0.137,0.7151,-2.522,0.0,"invertido, modelo, hueco 3; G1=g14-15:306* G2=g13:500 G3=g10-12:480* G4=g7-9:397* G6=g3:208 G7=g2:200*"
+29,KH0149,QU0145,1,Marquez,"Ethnologisches Museum, Berlin, Germany",45,8,1,-4.312,-9.041,0,0.7692,26,0.989,0.2961,-9.168,8.3,"invertido, modelo, hueco 1; G1=g8:236* G2=g7:4* G3=g5-6:323* G4=g4:699 G6=g2:145 G7=g1:0*"
+30,KH0129,QU0126,1,Ica,"Ethnologisches Museum, Berlin, Germany",48,14,1,-4.459,-4.63,0,0.0498,200,0.291,0.3966,-4.721,0.0,"registrado, modelo, hueco 1; G1=g1:2449 G2=g2:1108* G3=g3-4:1254* G4=g5-6:1381* G6=g8:646* G7=g9:914"
+31,KH0587,QU0572,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",162,18,1,-4.531,-4.075,0,0.005,200,0.1091,0.4972,-4.54,0.0,"invertido, contigua, hueco 0; G1=g10-11:127 G2=g9:97 G3=g7:133 G4=g5-6:90 G6=g8:140* G7=g4:0*"
+32,KH0097,QU0094,1,,"Musée du quai Branly - Jacques Chirac, Paris, France",318,25,1,-4.541,-4.635,0,0.0149,200,0.1588,0.4078,-4.9,0.0,"registrado, modelo, hueco 1; G1=g16:2562* G2=g17-18:3086* G3=g19-20:3483* G4=g21-22:3226* G6=g24:1302* G7=g25:1254*"
+33,KH0269,QU0262,1,,"Museo Amano, Lima, Peru",164,25,1,-4.805,-5.822,0,0.9524,21,1.0,0.8715,-3.174,0.0,"registrado, modelo, hueco 1; G1=g2:122 G2=g3:14* G3=g4-6:53* G4=g7-9:61* G6=g11:86 G7=g12:24*"
+34,KH0469,QU0454,1,Huacho,"Ethnologisches Museum, Berlin, Germany",125,21,1,-4.853,-6.565,0,0.0829,180,0.3734,0.486,-4.891,0.0,"invertido, modelo, hueco 2; G1=g14-15:306* G2=g13:161* G3=g11-12:318* G4=g8-10:189* G6=g5:202* G7=g4:196*"
+35,KH0009,QU0008,1,,"Pitt Rivers Museum, University of Oxford, Oxford, England",225,45,1,-4.866,-6.824,0,0.005,200,0.1091,0.486,-4.938,16.7,"invertido, modelo, hueco 3; G1=g13:567 G2=g11-12:488* G3=g8-10:707* G4=g7:579 G6=g3:331 G7=g2:668"
+36,KH0188,QU0183,1,Ica,"Ethnologisches Museum, Berlin, Germany",23,12,1,-4.89,-3.13,0,0.8696,23,1.0,0.5698,-4.764,12.5,"registrado, modelo, hueco 1; G1=g1:72 G2=g2:60 G3=g3-4:69 G4=g5:25 G6=g7:48 G7=g8:32"
+37,KH0517,QU0502,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",297,36,1,-5.014,-5.019,0,0.01,200,0.137,0.1788,-5.88,0.0,"invertido, modelo, hueco 3; G1=g14:3095 G2=g13:2533 G3=g12:4273 G4=g11:2529* G6=g7:1842 G7=g6:2089"
+38,KH0036,QU0035,1,,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",18,6,1,-5.015,-4.952,0,0.4762,42,0.8254,0.4637,-5.216,0.0,"registrado, contigua, hueco 0; G1=g1:17 G2=g2:23 G3=g4:16 G4=g5:18 G6=g3:18 G7=g6:15"
+39,KH0506,QU0491,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",273,91,1,-5.632,-6.003,0,0.8696,23,1.0,0.4246,-5.736,0.0,"invertido, modelo, hueco 2; G1=g30-32:6566* G2=g29:5434* G3=g26-28:7534* G4=g25:5177 G6=g22:4878 G7=g21:3550"
+40,KH0549,QU0534,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",100,19,1,-5.675,-5.823,0,0.8,25,1.0,0.4078,-6.042,0.0,"registrado, modelo, hueco 1; G1=g5:251* G2=g6:284* G3=g7:256* G4=g8:276* G6=g10:216* G7=g11:181*"
+41,KH0083,QU0080,1,Mollepampa,"Percy Dauelsberg, Arica, Chile",88,60,1,-5.681,-5.556,0,0.3226,62,0.6452,0.0335,-13.796,0.0,"registrado, modelo, hueco 1; G1=g48:0* G2=g49:30 G3=g50-51:35 G4=g52:10 G6=g54:10 G7=g55:0*"
+42,KH0267,QU0260,1,,"Museo de la Nación, Lima, Peru",85,36,1,-5.947,-6.133,0,0.6667,30,0.9176,0.1229,-8.982,0.0,"registrado, modelo, hueco 1; G1=g20:122 G2=g21-22:39* G3=g23:145* G4=g24-26:65 G6=g28:89 G7=g29-30:73*"
+43,KH0446,QU0431,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",148,32,1,-6.013,-5.633,0,0.4545,44,0.7997,0.4804,-6.043,0.0,"invertido, modelo, hueco 3; G1=g25:204* G2=g23-24:270* G3=g20-22:302* G4=g17-19:182* G6=g13:70* G7=g12:182*"
+44,KH0265,QU0258,1,,"Phoebe Hearst Museum of Anthropology, Berkeley, CA, USA",38,10,1,-6.016,-5.748,0,0.0398,200,0.2661,0.4693,-6.273,33.3,"invertido, contigua, hueco 0; G1=g10:600 G2=g8-9:528* G3=g5-6:337* G4=g2-4:480* G6=g7:100 G7=g1:0*"
+45,KH0033,QU0032,1,,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",54,9,1,-6.041,-5.807,0,0.0348,200,0.2547,0.4022,-6.397,0.0,"invertido, contigua, hueco 0; G1=g6:344 G2=g5:279 G3=g3:361 G4=g2:446 G6=g4:239 G7=g1:0*"
+46,KH0329,QU0316,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",223,12,1,-6.054,-6.922,0,0.9091,22,1.0,0.1899,-8.159,0.0,"invertido, modelo, hueco 3; G1=g11:48* G2=g10:49* G3=g9:139 G4=g7-8:82* G6=g3:31 G7=g2:2*"
+47,KH0576,QU0561,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",61,30,1,-6.101,-11.352,0,0.7692,26,0.989,0.3408,-6.762,0.0,"registrado, modelo, hueco 2; G1=g11-12:27* G2=g13:0* G3=g14:28 G4=g15-16:13 G6=g19:10 G7=g20:29"
+48,KH0225,QU0219,1,,"Museum of Science, Buffalo, NY, USA",195,29,1,-6.15,-6.256,0,0.01,200,0.137,0.9385,-4.784,0.0,"registrado, modelo, hueco 3; G1=g3:169* G2=g4:238* G3=g5:62* G4=g6-7:140* G6=g11:112* G7=g12:11*"
+49,KH0443,QU0428,1,,"Ethnologisches Museum, Berlin, Germany",21,9,1,-6.179,-4.243,0,0.5263,38,0.8553,0.0782,-11.439,0.0,"invertido, modelo, hueco 1; G1=g7:22 G2=g6:31 G3=g5:23 G4=g4:8 G6=g2:12 G7=g1:8"
+50,KH0056,QU0055,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",40,10,1,-6.349,-7.022,0,0.1471,136,0.4588,0.4972,-6.399,0.0,"invertido, modelo, hueco 1; G1=g10:65* G2=g9:164* G3=g8:138 G4=g5-7:135 G6=g3:155 G7=g1-2:30*"
+51,KH0509,QU0494,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",173,26,1,-6.507,-6.088,0,0.0051,194,0.1091,0.0503,-9.579,2.8,"invertido, modelo, hueco 1; G1=g14:60 G2=g13:28* G3=g12:33* G4=g11:23* G6=g9:7* G7=g7-8:22*"
+52,KH0359,QU0343,1,Paracas,"Världskulturmuseet, Gothenburg, Sweden",149,25,1,-6.874,-8.487,0,0.3509,57,0.6786,0.0112,-9.26,0.0,"registrado, modelo, hueco 2; G1=g13:450 G2=g14:449 G3=g15:489 G4=g16:261 G6=g19:0* G7=g20:293"
+53,KH0297,QU0284,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",112,22,1,-6.909,-6.677,0,0.7692,26,0.989,0.3128,-8.34,5.6,"invertido, contigua, hueco 0; G1=g20:3* G2=g19:24* G3=g15-17:9* G4=g13-14:25* G6=g18:0* G7=g12:16"
+54,KH0478,QU0463,1,Ica,"Ethnologisches Museum, Berlin, Germany",205,19,1,-6.995,-6.991,0,0.3333,60,0.6555,0.2905,-7.514,0.0,"registrado, modelo, hueco 3; G1=g7-8:120 G2=g9:0* G3=g10-11:29* G4=g12-13:45* G6=g17:73 G7=g18:26*"
+55,KH0172,QU0168,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",64,31,1,-7.156,-7.033,0,0.6897,29,0.9275,0.6425,-6.708,0.0,"registrado, modelo, hueco 3; G1=g10:100 G2=g11:100 G3=g12-13:140 G4=g14:70 G6=g18:72 G7=g19:71"
+56,KH0312,QU0299,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",13,12,1,-7.32,-7.254,0,0.4878,41,0.8332,0.3855,-7.613,50.0,"registrado, contigua, hueco 0; G1=g2-3:7 G2=g4-5:7 G3=g7-8:7 G4=g9:7 G6=g6:4 G7=g10:4"
+57,KH0253,QU0246,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",84,15,1,-7.389,-7.546,0,0.3571,56,0.6794,0.5196,-7.325,0.0,"registrado, modelo, hueco 1; G1=g5:59 G2=g6:116 G3=g7-8:62 G4=g9:57 G6=g11:42 G7=g12-13:30*"
+58,KH0243,QU0236,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",45,16,1,-7.514,-5.676,0,0.0149,200,0.1588,0.648,-6.663,4.9,"registrado, modelo, hueco 1; G1=g8-9:6 G2=g10:6 G3=g11:6 G4=g12:4 G6=g14:4 G7=g15:2*"
+59,KH0228,QU0222,1,"Huaura Valley, near Lima, on Santa Rosalia Hacienda","Weltmuseum Wien, Vienna, Austria",168,16,1,-7.54,-8.336,0,0.7692,26,0.989,0.4134,-7.761,0.0,"registrado, modelo, hueco 2; G1=g5:83* G2=g6:108* G3=g7:59* G4=g8:129* G6=g11:152* G7=g12:85*"
+60,KH0535,QU0520,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",80,14,1,-7.693,-7.704,0,0.6452,31,0.915,0.1229,-9.436,0.0,"invertido, contigua, hueco 0; G1=g13:598* G2=g12:696* G3=g10:466* G4=g8-9:432* G6=g11:536* G7=g7:317*"
+61,KH0343,QU0329,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",25,12,1,-7.76,-17.833,0,0.3175,63,0.6452,0.7151,-6.227,0.0,"invertido, modelo, hueco 3; G1=g11:10 G2=g10:5 G3=g8-9:10 G4=g7:5 G6=g3:10 G7=g2:4"
+62,KH0278,QU0270,1,"Pueblo Libre, Lima, Peru","Museo Larco, Lima, Peru",45,13,1,-7.844,-6.639,0,0.1905,105,0.5306,0.648,-7.254,0.0,"invertido, contigua, hueco 0; G1=g13:16 G2=g12:22 G3=g10:17 G4=g9:22 G6=g11:10 G7=g8:15"
+63,KH0120,QU0117,1,Marquez,"Ethnologisches Museum, Berlin, Germany",49,11,1,-7.878,-12.857,0,0.0796,200,0.3725,0.1955,-9.597,0.0,"registrado, modelo, hueco 1; G1=g2:1054* G2=g3:887* G3=g4-5:206* G4=g6:757 G6=g8:468 G7=g9:1131"
+64,KH0505,QU0490,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",128,30,1,-8.328,-8.068,0,0.4545,44,0.7997,0.0726,-9.212,0.0,"registrado, modelo, hueco 1; G1=g23:19586 G2=g24:17724* G3=g25:18456* G4=g26:17064 G6=g28:10545* G7=g29:8000*"
+65,KH0499,QU0484,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",236,60,1,-8.609,-8.589,0,0.2817,71,0.6399,0.8659,-7.467,0.0,"invertido, contigua, hueco 0; G1=g14-16:3* G2=g12-13:19* G3=g10:11* G4=g8-9:17 G6=g11:5* G7=g7:2*"
+66,KH0047,QU0046,1,"Maranga, Huaca 1","Museo Jacinto Jijón y Caamaño, Quito, Ecuador",74,9,1,-8.785,-9.078,0,0.6667,30,0.9176,0.2011,-10.659,26.4,"registrado, modelo, hueco 1; G1=g3:264* G2=g4:120* G3=g5:190 G4=g6:84* G6=g8:68* G7=g9:0*"
+67,KH0562,QU0547,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",107,12,1,-8.788,-8.559,0,0.01,200,0.137,0.1788,-10.127,0.0,"invertido, contigua, hueco 0; G1=g8:7200* G2=g7:6518 G3=g4-5:8753 G4=g3:5414 G6=g6:4834 G7=g2:2634*"
+68,KH0101,QU0098,1,Huacho,"Museum Fünf Kontinente, Munich, Germany",87,25,1,-8.899,-10.926,0,0.9524,21,1.0,0.3799,-9.7,0.0,"registrado, modelo, hueco 2; G1=g8-10:46 G2=g11-13:45 G3=g14:65 G4=g15-17:35 G6=g20:4* G7=g21:3*"
+69,KH0273,QU0265,1,,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",43,9,1,-9.254,-9.483,0,0.0796,200,0.3725,0.6592,-7.914,0.0,"invertido, modelo, hueco 1; G1=g8:0* G2=g7:30 G3=g6:52 G4=g5:51 G6=g3:50 G7=g2:39"
+70,KH0514,QU0499,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",112,26,1,-9.283,-10.016,0,0.7692,26,0.989,0.0838,-10.698,0.0,"registrado, modelo, hueco 3; G1=g11:5921 G2=g12:4538 G3=g13-14:6542 G4=g15:3238* G6=g19:3652 G7=g20:3560"
+71,KH0428,QU0413,1,"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)","Musée du quai Branly - Jacques Chirac, Paris, France",394,21,1,-9.624,-11.275,0,0.1258,159,0.4302,0.1676,-11.014,2.1,"registrado, modelo, hueco 1; G1=g4-5:63* G2=g6:363 G3=g7:10* G4=g8-10:166* G6=g12:80* G7=g13:111*"
+72,KH0536,QU0521,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",13,10,1,-9.634,-9.639,0,0.0149,200,0.1588,0.2682,-10.18,25.0,"registrado, contigua, hueco 0; G1=g3:18 G2=g4:17 G3=g6:11 G4=g7:10 G6=g5:10 G7=g8:10"
+73,KH0050,QU0049,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",36,11,1,-9.747,-9.719,0,0.1389,144,0.4452,0.5475,-9.661,0.0,"invertido, modelo, hueco 2; G1=g10-11:19* G2=g9:3* G3=g6-8:20* G4=g5:6* G6=g2:17 G7=g1:28"
+74,KH0546,QU0531,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",58,15,1,-9.785,-10.448,0,0.1626,123,0.4816,0.2905,-10.886,0.0,"registrado, modelo, hueco 3; G1=g5:153 G2=g6-8:17* G3=g9:225* G4=g10:146 G6=g14:134* G7=g15:92"
+75,KH0113,QU0110,1,Ica,"Ethnologisches Museum, Berlin, Germany",66,9,1,-9.803,-10.025,0,0.0846,200,0.3734,0.3017,-11.14,0.0,"registrado, contigua, hueco 0; G1=g1:259 G2=g2:259 G3=g4-5:70* G4=g6-8:113 G6=g3:86 G7=g9:0*"
+76,KH0008,QU0007,1,,"National Museum of the American Indian, New York, NY; Washington D.C., USA",136,27,1,-9.911,-10.574,0,0.005,200,0.1091,0.1341,-11.021,0.0,"registrado, modelo, hueco 3; G1=g1:105 G2=g2:69 G3=g3:131 G4=g4-6:74 G6=g10:45* G7=g11:30*"
+77,KH0321,QU0308,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",146,10,1,-10.004,-10.016,0,0.01,200,0.137,0.2291,-11.315,0.0,"registrado, contigua, hueco 0; G1=g1:8602 G2=g2:10281* G3=g4-5:9028 G4=g6:5338 G6=g3:5500 G7=g7:6227"
+78,KH0504,QU0489,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",103,26,1,-10.026,-10.962,0,0.5556,36,0.8667,0.6704,-9.425,0.0,"invertido, modelo, hueco 2; G1=g12:1226 G2=g10-11:1451* G3=g8-9:1662 G4=g6-7:1115* G6=g3:1090* G7=g2:744*"
+79,KH0358,QU0342,1,Paracas,"Världskulturmuseet, Gothenburg, Sweden",145,24,1,-10.056,-10.375,0,0.8333,24,1.0,0.2123,-10.663,0.0,"invertido, modelo, hueco 1; G1=g17:538 G2=g16:531 G3=g15:498 G4=g14:432 G6=g12:395 G7=g11:406"
+80,KH0109,QU0106,1,Pachacamac,"Museum Fünf Kontinente, Munich, Germany",66,11,1,-10.139,-11.057,0,0.2899,69,0.6399,0.6089,-9.391,0.0,"invertido, modelo, hueco 1; G1=g9:5* G2=g8:26 G3=g6-7:62* G4=g5:12* G6=g3:60 G7=g2:18*"
+81,KH0580,QU0565,1,foothills of Cerro Solar,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",20,20,1,-10.233,-10.746,0,0.4,50,0.7313,0.5251,-10.185,6.2,"registrado, modelo, hueco 3; G1=g4:23 G2=g5-6:28 G3=g7-8:22 G4=g9-11:24 G6=g15:22 G7=g16:0*"
+82,KH0512,QU0497,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",88,26,1,-10.679,-10.774,0,0.5,40,0.8478,0.5251,-10.583,0.0,"registrado, modelo, hueco 1; G1=g5:2020 G2=g6-7:1342* G3=g8-10:1805* G4=g11-12:1678* G6=g14:1121* G7=g15:671*"
+83,KH0152,QU0148,1,Nazca,"Ethnologisches Museum, Berlin, Germany",180,20,1,-10.733,-11.92,0,0.2703,74,0.6373,0.1955,-11.847,0.0,"registrado, modelo, hueco 3; G1=g5-7:766 G2=g8-10:499* G3=g11:0* G4=g12-14:644 G6=g18:435 G7=g19:438"
+84,KH0470,QU0455,1,Huacho,"Ethnologisches Museum, Berlin, Germany",126,24,1,-10.737,-10.696,0,0.8,25,1.0,0.6983,-10.305,0.0,"registrado, contigua, hueco 0; G1=g6-7:364* G2=g8-9:448* G3=g11:329* G4=g12-14:204* G6=g10:317* G7=g15:445*"
+85,KH0439,QU0424,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",101,9,1,-10.953,-11.035,0,0.303,66,0.6452,0.3855,-11.295,0.0,"registrado, modelo, hueco 2; G1=g1:6220* G2=g2:5449 G3=g3-4:7108* G4=g5:3862 G6=g8:3945* G7=g9:272*"
+86,KH0464,QU0449,1,Pisco,"Ethnologisches Museum, Berlin, Germany",22,11,1,-11.162,-11.422,0,1.0,20,1.0,0.7151,-9.962,0.0,"registrado, modelo, hueco 1; G1=g1-2:150 G2=g3-4:130* G3=g5:60* G4=g6-8:100* G6=g10:90* G7=g11:60"
+87,KH0385,QU0369,1,Acari,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",32,28,1,-11.275,-11.539,0,0.9091,22,1.0,0.7989,-9.645,0.0,"invertido, modelo, hueco 2; G1=g17-19:583 G2=g14-16:297 G3=g13:604 G4=g10-12:260 G6=g5-7:201 G7=g4:248"
+88,KH0143,QU0140,1,Nazca,"Ethnologisches Museum, Berlin, Germany",269,23,1,-11.371,-11.078,0,,0,,0.0726,-19.449,0.0,"invertido, contigua, hueco 0; G1=g7:210* G2=g6:127 G3=g4:0* G4=g3:62 G6=g5:5* G7=g2:0*"
+89,KH0466,QU0451,1,Ica,"Ethnologisches Museum, Berlin, Germany",189,18,1,-11.616,-12.128,0,,5,,0.9218,-10.521,0.0,"registrado, modelo, hueco 3; G1=g1:571 G2=g2:565 G3=g3-4:741 G4=g5-6:497 G6=g10:0* G7=g11:0*"
+90,KH0500,QU0485,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",210,42,1,-11.642,-11.56,0,0.9091,22,1.0,0.7598,-10.999,0.0,"invertido, modelo, hueco 1; G1=g20:123* G2=g18-19:310* G3=g16-17:303* G4=g14-15:187* G6=g12:316 G7=g11:275"
+91,KH0268,QU0261,1,"Playa Miller #6, Arica, Chile","Museo Chileno de Arte Precolombino, Santiago, Chile",7,6,1,-11.818,-12.163,0,0.1695,118,0.4896,0.162,-15.843,1.0,"invertido, contigua, hueco 0; G1=g6:3 G2=g5:4 G3=g3:4 G4=g2:2 G6=g4:1 G7=g1:4"
+92,KH0438,QU0423,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",79,7,1,-12.045,-11.664,0,0.0199,200,0.1863,0.1955,-13.169,0.0,"registrado, contigua, hueco 0; G1=g2:4756 G2=g3:5160 G3=g5:3859* G4=g6:3129* G6=g4:2982* G7=g7:2320*"
+93,KH0052,QU0051,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",32,10,1,-12.121,-12.227,0,0.1667,120,0.4875,0.3296,-13.667,0.0,"invertido, contigua, hueco 0; G1=g9:10* G2=g8:270 G3=g5-6:209 G4=g3-4:162 G6=g7:137 G7=g2:132"
+94,KH0141,QU0138,1,Ica,"Ethnologisches Museum, Berlin, Germany",93,14,1,-12.355,-12.149,0,0.0647,200,0.329,0.7821,-11.594,4.2,"invertido, contigua, hueco 0; G1=g12:230 G2=g9-11:395* G3=g6-7:385 G4=g4-5:320 G6=g8:202 G7=g3:150*"
+95,KH0479,QU0464,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",28,10,1,-12.384,-17.632,0,0.0498,200,0.291,0.2123,-14.226,0.0,"invertido, modelo, hueco 3; G1=g10:39 G2=g9:32 G3=g8:58 G4=g6-7:19* G6=g2:9* G7=g1:24"
+96,KH0389,QU0373,1,Hacienda Ullujalla y Callengo,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",131,20,1,-12.508,-13.406,0,0.2703,74,0.6373,0.2179,-13.099,0.0,"registrado, modelo, hueco 2; G1=g12:80* G2=g13:12* G3=g14:519* G4=g15:278* G6=g18:203* G7=g19:187"
+97,KH0338,QU0325,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",63,12,1,-12.602,-12.415,0,0.0945,200,0.395,0.6704,-11.776,0.0,"invertido, contigua, hueco 0; G1=g8-9:65* G2=g7:36* G3=g4-5:56 G4=g3:65 G6=g6:7* G7=g2:11*"
+98,KH0198,QU0193,1,,"Ethnologisches Museum, Berlin, Germany",41,17,1,-12.728,-12.294,0,0.2667,75,0.6373,0.7263,-11.225,0.0,"invertido, contigua, hueco 0; G1=g17:38 G2=g16:24* G3=g13-14:53 G4=g12:39 G6=g15:38 G7=g11:0*"
+99,KH0291,QU0278,1,,"Rijksmuseum voor Volkenkunde, Leiden, Netherlands",38,8,1,-12.758,-13.17,0,0.1156,173,0.4162,0.2849,-15.243,0.0,"invertido, contigua, hueco 0; G1=g8:78* G2=g7:25* G3=g5:68* G4=g4:61* G6=g6:15* G7=g3:103"
+100,KH0007,QU0006,1,,"National Museum of the American Indian, New York, NY; Washington D.C., USA",36,6,1,-12.836,-12.894,0,0.1042,192,0.4062,0.6145,-12.431,0.0,"registrado, contigua, hueco 0; G1=g1:105 G2=g2:120 G3=g4:138 G4=g5:140 G6=g3:118 G7=g6:96"
+101,KH0393,QU0377,1,,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",51,13,1,-12.884,-12.74,0,0.6667,30,0.9176,0.8045,-11.838,0.0,"registrado, contigua, hueco 0; G1=g4:100* G2=g5:1794* G3=g7-8:2622* G4=g9:2068* G6=g6:1690 G7=g10:2005"
+102,KH0503,QU0488,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",79,26,1,-12.895,-12.152,0,1.0,20,1.0,0.6983,-12.45,0.0,"invertido, modelo, hueco 1; G1=g14:374 G2=g13:314 G3=g12:430 G4=g11:127* G6=g9:277 G7=g8:213"
+103,KH0489,QU0474,1,Pachacamac,"GRASSI Museum für Völkerkunde, Leipzig, Germany",55,14,1,-13.108,-12.751,0,0.5128,39,0.8511,0.0,-19.812,0.0,"invertido, contigua, hueco 0; G1=g13:44* G2=g10-12:24* G3=g6-8:169* G4=g3-5:176 G6=g9:106 G7=g1-2:58"
+104,KH0055,QU0054,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",87,16,1,-13.349,-13.123,0,0.0348,200,0.2547,0.9218,-12.345,0.0,"invertido, contigua, hueco 0; G1=g16:63 G2=g15:76 G3=g12-13:89 G4=g10-11:56* G6=g14:32 G7=g9:15*"
+105,KH0234,QU0228,1,,"Hood Museum of Art, Hanover, NH, USA",20,6,1,-13.459,-9.376,0,0.2899,69,0.6399,0.5978,-11.866,0.0,"invertido, contigua, hueco 0; G1=g6:17 G2=g5:20 G3=g3:50 G4=g2:43 G6=g4:15 G7=g1:43"
+106,KH0217,QU0211,1,,"American Museum of Natural History, New York, NY, USA",73,12,1,-13.521,-13.214,0,0.3846,52,0.7143,0.676,-12.968,0.0,"invertido, contigua, hueco 0; G1=g10:493 G2=g9:587 G3=g6-7:659* G4=g4-5:561* G6=g8:489 G7=g3:290*"
+107,KH0157,QU0153,1,Ica,"Ethnologisches Museum, Berlin, Germany",20,10,1,-13.583,-13.721,0,1.0,20,1.0,0.5587,-13.519,0.0,"registrado, modelo, hueco 1; G1=g2:47 G2=g3:44 G3=g4:45 G4=g5:44 G6=g7:44 G7=g8:44"
+108,KH0092,QU0089,1,,"Musée du quai Branly - Jacques Chirac, Paris, France",74,17,1,-13.7,-13.975,0,0.1111,161,0.4062,0.6201,-12.132,0.0,"registrado, modelo, hueco 1; G1=g10:0* G2=g11:13 G3=g12:13 G4=g13:7 G6=g15:0* G7=g16-17:9"
+109,KH0494,QU0479,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",41,6,1,-13.873,-10.949,0,0.005,200,0.1091,0.7039,-10.809,0.0,"registrado, contigua, hueco 0; G1=g1:679 G2=g2:347 G3=g4:155 G4=g5:241 G6=g3:321 G7=g6:250"
+110,KH0582,QU0567,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",34,12,1,-13.89,-13.783,0,1.0,20,1.0,0.2402,-14.757,12.5,"invertido, modelo, hueco 1; G1=g12:27 G2=g10-11:21 G3=g8-9:30 G4=g6-7:21 G6=g4:15 G7=g3:15"
+111,KH0123,QU0120,1,Ica,"Ethnologisches Museum, Berlin, Germany",287,69,1,-14.242,-14.234,0,1.0,20,1.0,0.3966,-14.648,0.0,"registrado, contigua, hueco 0; G1=g36:600 G2=g37:706* G3=g39-40:655* G4=g41-42:642* G6=g38:430* G7=g43:413"
+112,KH0192,QU0187,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",224,45,1,-14.244,-14.459,0,1.0,20,1.0,0.5419,-14.082,0.0,"registrado, modelo, hueco 1; G1=g1:316 G2=g2:242 G3=g3:302 G4=g4:211* G6=g6:173 G7=g7:275*"
+113,KH0011,QU0010,1,,"Niedersächsisches Landesmuseum, Hannover, Germany",23,9,1,-14.696,-14.62,0,0.5714,35,0.8683,0.6927,-13.39,0.0,"registrado, contigua, hueco 0; G1=g1:54 G2=g2:17 G3=g4-6:16* G4=g7:47 G6=g3:26 G7=g8:0*"
+114,KH0264,QU0257,1,Atarco,"Museum Fünf Kontinente, Munich, Germany",35,7,1,-14.701,-14.935,0,0.5128,39,0.8511,0.1788,-15.512,0.0,"registrado, contigua, hueco 0; G1=g2:11 G2=g3:10 G3=g5:8* G4=g6:6* G6=g4:8 G7=g7:8*"
+115,KH0370,QU0354,1,Lluta Valley,"Museo Chileno de Arte Precolombino, Santiago, Chile",55,8,1,-14.787,-15.451,0,0.0448,200,0.2832,0.3128,-16.565,0.0,"invertido, modelo, hueco 1; G1=g8:1664* G2=g6-7:893* G3=g5:771* G4=g4:582* G6=g2:748 G7=g1:7*"
+116,KH0561,QU0546,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",63,13,1,-14.835,-15.613,0,0.2703,74,0.6373,0.5475,-14.298,0.0,"invertido, modelo, hueco 1; G1=g11-13:1753 G2=g10:1320 G3=g9:2618* G4=g7-8:3179* G6=g4-5:2061* G7=g3:0*"
+117,KH0006,QU0005,1,,"National Museum of the American Indian, New York, NY; Washington D.C., USA",40,11,1,-14.986,-15.361,0,0.0796,200,0.3725,0.2737,-17.025,0.0,"registrado, contigua, hueco 0; G1=g3:5* G2=g4-5:15* G3=g7:5* G4=g8-10:34* G6=g6:4* G7=g11:23"
+118,KH0408,QU0392,1,"Ica Valley, near Callango","American Museum of Natural History, New York, NY, USA",41,8,1,-15.199,-15.292,0,0.005,200,0.1091,0.2737,-15.968,0.0,"registrado, modelo, hueco 1; G1=g2:42 G2=g3:28 G3=g4:32 G4=g5:21 G6=g7:23 G7=g8:23"
+119,KH0028,QU0027,1,,"Penn Museum, Philadelphia, PA, USA",105,13,1,-15.292,-13.386,0,0.6897,29,0.9275,0.7877,-11.739,0.0,"registrado, contigua, hueco 0; G1=g4:338* G2=g5:36* G3=g7:406 G4=g8-10:153 G6=g6:17* G7=g11-13:78*"
+120,KH0309,QU0296,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",61,15,1,-15.347,-15.704,0,1.0,20,1.0,0.7598,-14.126,0.0,"invertido, modelo, hueco 2; G1=g11-13:46 G2=g8-10:28 G3=g6-7:135* G4=g5:44 G6=g2:58 G7=g1:30"
+121,KH0247,QU0240,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",176,24,1,-15.371,-15.206,0,0.4762,42,0.8254,0.8436,-13.316,0.0,"registrado, contigua, hueco 0; G1=g11-12:6044 G2=g13:5126 G3=g15-17:7842* G4=g18-20:2310* G6=g14:5546 G7=g21:10642"
+122,KH0257,QU0250,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",133,20,1,-15.453,-14.692,0,0.5405,37,0.8605,0.8436,-13.745,0.0,"invertido, contigua, hueco 0; G1=g17:38 G2=g14-16:14 G3=g12:50 G4=g9-11:27* G6=g13:21 G7=g8:4"
+123,KH0371,QU0355,1,Lluta Valley,"Museo Chileno de Arte Precolombino, Santiago, Chile",64,10,1,-15.78,-15.702,0,0.0585,187,0.3104,0.095,-21.212,0.0,"invertido, contigua, hueco 0; G1=g10:1214 G2=g7-9:1161* G3=g5:1264* G4=g4:1552* G6=g6:560 G7=g3:119*"
+124,KH0091,QU0088,1,"Hacienda Copara, Nazca","Musée du quai Branly - Jacques Chirac, Paris, France",27,7,1,-15.851,-16.263,0,0.1515,132,0.4665,0.3128,-16.698,0.0,"registrado, contigua, hueco 0; G1=g1:24 G2=g2:29 G3=g4-5:13* G4=g6:18 G6=g3:14 G7=g7:3*"
+125,KH0426,QU0411,1,,"Musée du quai Branly - Jacques Chirac, Paris, France",64,16,1,-15.864,-15.41,0,0.5263,38,0.8553,0.9385,-14.663,0.0,"invertido, modelo, hueco 3; G1=g15:53904 G2=g14:49911* G3=g11-13:68383* G4=g10:58548* G6=g4-6:45671* G7=g3:42234"
+126,KH0038,QU0037,1,,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",25,12,1,-16.012,-16.346,0,0.3846,52,0.7143,0.5084,-16.004,0.0,"registrado, modelo, hueco 2; G1=g3:7 G2=g4:9 G3=g5-6:9 G4=g7-8:7 G6=g11:7 G7=g12:1*"
+127,KH0386,QU0370,1,Donation from the collection Belli,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",46,21,1,-16.128,-20.724,0,0.3125,64,0.6452,0.4022,-16.688,0.0,"invertido, modelo, hueco 3; G1=g15:0* G2=g14:249 G3=g11-13:210* G4=g9-10:337 G6=g5:114 G7=g4:155*"
+128,KH0445,QU0430,1,,"Ethnologisches Museum, Berlin, Germany",117,11,1,-16.325,-16.281,0,0.177,113,0.5051,0.3911,-17.921,0.0,"registrado, contigua, hueco 0; G1=g6:994* G2=g7:1544* G3=g9:851* G4=g10:906* G6=g8:1815* G7=g11:676*"
+129,KH0590,QU0575,1,,"Dallas Museum of Art, Dallas, TX, USA",84,9,1,-16.52,-17.377,0,,12,,0.3743,-18.112,0.0,"registrado, contigua, hueco 0; G1=g1:183* G2=g2:124 G3=g4-5:97 G4=g6:38* G6=g3:64* G7=g7:0*"
+130,KH0058,QU0057,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",81,10,1,-16.9,-17.774,0,0.9091,22,1.0,0.2626,-17.419,0.0,"registrado, modelo, hueco 2; G1=g2:225 G2=g3:244 G3=g4:258 G4=g5:239* G6=g8:151* G7=g9:211"
+131,KH0059,QU0058,1,,"Museo Amano, Lima, Peru",52,12,1,-17.162,-17.055,0,0.6452,31,0.915,0.3631,-17.531,0.0,"invertido, contigua, hueco 0; G1=g9-10:15* G2=g8:14* G3=g5-6:31* G4=g3-4:34 G6=g7:18 G7=g2:24"
+132,KH0090,QU0087,1,,"Musée du quai Branly - Jacques Chirac, Paris, France",33,9,1,-17.182,-16.416,0,0.8696,23,1.0,0.5531,-17.051,0.0,"registrado, modelo, hueco 1; G1=g2:23 G2=g3:17 G3=g4:19 G4=g5:10 G6=g7:7 G7=g8:12"
+133,KH0122,QU0119,1,Between Ica and Pisco,"Ethnologisches Museum, Berlin, Germany",34,17,1,-17.251,-18.093,0,1.0,20,1.0,0.2123,-17.731,0.0,"registrado, modelo, hueco 3; G1=g2:3* G2=g3:4* G3=g4:6 G4=g5:4 G6=g9:4 G7=g10:3"
+134,KH0460,QU0445,1,Ica,"Ethnologisches Museum, Berlin, Germany",44,10,1,-17.467,-16.699,0,0.3846,52,0.7143,0.9888,-6.408,0.0,"invertido, contigua, hueco 0; G1=g10:160* G2=g8-9:98 G3=g5-6:193* G4=g2-4:58 G6=g7:36* G7=g1:17"
+135,KH0507,QU0492,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",158,21,1,-17.47,-17.859,0,0.0398,200,0.2661,0.0838,-18.411,0.0,"registrado, modelo, hueco 3; G1=g5:1402 G2=g6:1300 G3=g7:1575 G4=g8:1256 G6=g12-13:1059 G7=g14:1430*"
+136,KH0163,QU0159,1,Ocucaje,"Ethnologisches Museum, Berlin, Germany",18,9,1,-17.555,-17.452,0,0.0597,200,0.3104,0.4525,-17.655,0.0,"registrado, modelo, hueco 1; G1=g2:111 G2=g3:90 G3=g4-5:126 G4=g6:81 G6=g8:85 G7=g9:88"
+137,KH0022,QU0021,1,,"Penn Museum, Philadelphia, PA, USA",53,6,1,-17.559,-18.129,0,0.6061,33,0.8864,0.3911,-18.131,0.0,"invertido, contigua, hueco 0; G1=g6:100* G2=g5:102* G3=g3:88 G4=g2:116 G6=g4:77 G7=g1:79"
+138,KH0185,QU0180,1,,"Ethnologisches Museum, Berlin, Germany",18,9,1,-17.71,-18.869,0,0.4255,47,0.7719,0.3911,-18.331,0.0,"registrado, modelo, hueco 2; G1=g1:160 G2=g2:90 G3=g3:120 G4=g4-5:93 G6=g8:44 G7=g9:50"
+139,KH0569,QU0554,1,Costa Sur,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",90,14,1,-17.958,-17.699,0,0.8333,24,1.0,0.7989,-17.195,0.0,"registrado, modelo, hueco 2; G1=g6:254* G2=g7-8:484* G3=g9:317* G4=g10:307* G6=g13:225* G7=g14:114*"
+140,KH0164,QU0160,1,Ocucaje,"Ethnologisches Museum, Berlin, Germany",20,10,1,-17.98,-17.858,0,0.2532,79,0.6302,0.1676,-18.697,0.0,"registrado, contigua, hueco 0; G1=g4:799 G2=g5:703 G3=g7:831 G4=g8:613 G6=g6:685 G7=g9:578"
+141,KH0202,QU0196,1,,"Ethnologisches Museum, Berlin, Germany",9,8,1,-18.09,-17.772,0,0.155,129,0.4712,0.3631,-19.798,0.0,"invertido, contigua, hueco 0; G1=g7:8 G2=g6:12 G3=g4:15 G4=g3:4 G6=g5:2 G7=g2:3"
+142,KH0073,QU0072,1,,"Óscar Núñez del Prado, Cuzco, Peru",16,8,1,-18.222,-19.304,0,1.0,20,1.0,0.1173,-19.148,0.0,"registrado, modelo, hueco 2; G1=g1:22 G2=g2:21 G3=g3:20 G4=g4:17 G6=g7:17 G7=g8:18"
+143,KH0057,QU0056,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",79,32,1,-18.233,-18.563,0,0.5714,35,0.8683,0.7989,-15.661,0.0,"registrado, modelo, hueco 3; G1=g2-3:8* G2=g4:0* G3=g5:0* G4=g6-7:11 G6=g11:8 G7=g12:16"
+144,KH0437,QU0422,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",126,28,1,-18.244,-18.129,0,1.0,20,1.0,0.5866,-18.003,0.0,"registrado, contigua, hueco 0; G1=g11:94* G2=g12:103* G3=g14-16:119* G4=g17-18:82* G6=g13:75* G7=g19:59*"
+145,KH0450,QU0435,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",195,16,1,-18.302,-17.325,0,0.0498,200,0.291,0.2402,-19.196,0.0,"registrado, contigua, hueco 0; G1=g2:620* G2=g3:231* G3=g5-6:894* G4=g7-9:722* G6=g4:497* G7=g10:290*"
+146,KH0491,QU0476,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",84,26,1,-18.645,-18.858,0,1.0,20,1.0,0.6257,-18.298,0.0,"registrado, modelo, hueco 3; G1=g8:175* G2=g9-10:285* G3=g11-13:542* G4=g14-15:546* G6=g19:296 G7=g20:402"
+147,KH0279,QU0271,1,,"Museo Larco, Lima, Peru",238,29,1,-18.831,-18.339,0,0.625,32,0.9028,0.1955,-20.904,0.0,"invertido, contigua, hueco 0; G1=g27-28:3050* G2=g25-26:5176* G3=g23:105* G4=g20-22:2907* G6=g24:0* G7=g17-19:2114*"
+148,KH0411,QU0395,1,,"American Museum of Natural History, New York, NY, USA",28,7,1,-19.695,-19.354,0,0.4878,41,0.8332,0.1006,-22.494,0.0,"registrado, contigua, hueco 0; G1=g1:97 G2=g2:49* G3=g4-5:58* G4=g6:30* G6=g3:48* G7=g7:30*"
+149,KH0240,QU0233,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",441,42,1,-19.787,-20.124,0,0.9524,21,1.0,0.6089,-19.36,0.0,"registrado, modelo, hueco 3; G1=g7:1714* G2=g8-10:482* G3=g11-13:651* G4=g14-16:102* G6=g20-21:38* G7=g22:2*"
+150,KH0232,QU0226,1,,"Joslyn Art Museum, Omaha, NE, USA",65,12,1,-20.083,-24.967,0,0.9091,22,1.0,0.0726,-21.814,0.0,"registrado, modelo, hueco 3; G1=g3:40 G2=g4:43 G3=g5:32 G4=g6:36 G6=g10:18 G7=g11:14"
+151,KH0461,QU0446,1,Ica,"Ethnologisches Museum, Berlin, Germany",80,9,1,-20.12,-20.562,0,0.2128,94,0.5718,0.8045,-19.619,0.0,"invertido, modelo, hueco 3; G1=g9:187* G2=g8:205 G3=g7:155* G4=g6:179* G6=g2:212 G7=g1:154*"
+152,KH0112,QU0109,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",48,16,1,-20.165,-20.195,0,1.0,20,1.0,0.3855,-20.493,0.0,"registrado, modelo, hueco 1; G1=g6:1240 G2=g7:1450 G3=g8:1360 G4=g9-10:1438 G6=g12:1030 G7=g13:1020"
+153,KH0105,QU0102,1,Peru,"Museum Fünf Kontinente, Munich, Germany",56,10,1,-20.247,-20.909,0,0.2151,93,0.5718,0.3464,-20.737,0.0,"registrado, modelo, hueco 3; G1=g2:51* G2=g3:72 G3=g4:96 G4=g5:40* G6=g9:43 G7=g10:50"
+154,KH0586,QU0571,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",189,31,1,-20.293,-20.228,0,0.2469,81,0.628,0.5196,-20.234,0.0,"invertido, modelo, hueco 1; G1=g12:1626* G2=g10-11:1689 G3=g7-9:1823* G4=g6:1656 G6=g4:1651* G7=g3:450"
+155,KH0352,QU0336,1,,"Världskulturmuseet, Gothenburg, Sweden",80,8,1,-20.357,-20.789,0,0.5714,35,0.8683,0.4246,-21.836,0.0,"registrado, contigua, hueco 0; G1=g1-2:54* G2=g3:121* G3=g5:94* G4=g6-7:17* G6=g4:21* G7=g8:42*"
+156,KH0081,QU0078,1,"Monte de Cacatilla, Valle de Nazca","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",215,36,1,-20.716,-20.322,0,0.8696,23,1.0,0.5866,-20.414,0.0,"registrado, contigua, hueco 0; G1=g2:2323 G2=g3-4:2286 G3=g6:2892 G4=g7:2655 G6=g5:788 G7=g8:1789"
+157,KH0031,QU0030,1,Aankoop,"Wereldmuseum, Rotterdam, Netherlands",87,14,1,-20.776,-28.965,0,0.9524,21,1.0,0.0112,-29.166,0.0,"registrado, modelo, hueco 1; G1=g3:795* G2=g4-6:898* G3=g7:3271 G4=g8-9:1388* G6=g11:805* G7=g12-13:936"
+158,KH0248,QU0241,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",45,7,1,-20.938,-20.519,0,0.0796,200,0.3725,0.0279,-31.462,0.0,"registrado, contigua, hueco 0; G1=g2:179* G2=g3:104* G3=g5:265* G4=g6:199* G6=g4:82 G7=g7:14*"
+159,KH0156,QU0152,1,Nazca,"Ethnologisches Museum, Berlin, Germany",180,20,1,-20.978,-20.689,0,0.1105,181,0.4062,0.4581,-21.081,0.0,"registrado, contigua, hueco 0; G1=g15:194 G2=g16:192 G3=g18:220 G4=g19:123 G6=g17:158 G7=g20:109"
+160,KH0037,QU0036,1,,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",15,8,1,-20.996,-20.344,0,1.0,20,1.0,0.8045,-18.431,0.0,"registrado, contigua, hueco 0; G1=g2:6 G2=g3:2 G3=g5-6:4 G4=g7:5 G6=g4:2* G7=g8:1"
+161,KH0492,QU0477,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",118,24,1,-21.5,-21.467,0,0.7143,28,0.9551,0.5307,-21.419,0.0,"registrado, modelo, hueco 2; G1=g13:1202* G2=g14:1070 G3=g15:1206 G4=g16:743 G6=g19:681 G7=g20:788"
+162,KH0550,QU0535,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",28,9,1,-21.643,-21.168,0,0.5263,38,0.8553,0.1899,-24.383,0.0,"invertido, contigua, hueco 0; G1=g9:3* G2=g8:46 G3=g6:107 G4=g4-5:18* G6=g7:34 G7=g3:36"
+163,KH0049,QU0048,1,Costa Sur,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",108,7,1,-21.938,-22.237,0,0.0896,200,0.3881,0.0447,-26.439,0.0,"registrado, modelo, hueco 1; G1=g1:56545* G2=g2:44575* G3=g3:65729* G4=g4:45246 G6=g6:29075 G7=g7:28151"
+164,KH0251,QU0244,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",62,8,1,-21.988,-22.88,0,0.2941,68,0.6432,0.5475,-21.235,0.0,"invertido, contigua, hueco 0; G1=g8:5500 G2=g7:8566 G3=g4:2018 G4=g3:5994* G6=g5-6:2981 G7=g2:2249"
+165,KH0570,QU0555,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",22,10,1,-22.164,-21.375,0,0.8333,24,1.0,0.8994,-19.633,0.0,"registrado, contigua, hueco 0; G1=g5:8 G2=g6:6 G3=g8:18 G4=g9:3* G6=g7:9 G7=g10:6"
+166,KH0218,QU0212,1,probably Central Coast Late Period,"American Museum of Natural History, New York, NY, USA",37,17,1,-22.254,-21.693,0,0.3226,62,0.6452,0.3966,-23.122,0.0,"invertido, modelo, hueco 1; G1=g17:2 G2=g16:6 G3=g15:4 G4=g14:2 G6=g12:2 G7=g11:4"
+167,KH0080,QU0077,1,,"Óscar Núñez del Prado, Cuzco, Peru",140,13,1,-22.332,-20.405,0,,0,,0.7933,-19.838,0.0,"invertido, contigua, hueco 0; G1=g12:92 G2=g11:158 G3=g9:163 G4=g8:98 G6=g10:70 G7=g7:196"
+168,KH0471,QU0456,1,,"Ethnologisches Museum, Berlin, Germany",98,14,1,-22.603,-22.935,0,0.5405,37,0.8605,0.8715,-21.201,0.0,"invertido, modelo, hueco 1; G1=g12-13:8512* G2=g11:12166 G3=g8-10:12307* G4=g7:7070* G6=g5:5242* G7=g4:4896*"
+169,KH0165,QU0161,1,Ocucaje,"Ethnologisches Museum, Berlin, Germany",112,25,1,-22.619,-22.661,0,0.7692,26,0.989,0.5084,-22.57,0.0,"invertido, contigua, hueco 0; G1=g13:6444 G2=g12:6354 G3=g10:6773 G4=g8-9:6613* G6=g11:5947 G7=g7:6330"
+170,KH0106,QU0103,1,,"Museum Fünf Kontinente, Munich, Germany",70,10,1,-22.632,-22.166,0,0.5128,39,0.8511,0.6927,-22.225,0.0,"registrado, modelo, hueco 3; G1=g2:12* G2=g3:31* G3=g4:70 G4=g5:32 G6=g9:30 G7=g10:13*"
+171,KH0229,QU0223,1,,"Royal Ontario Museum, Toronto, Ontario, Canada",56,7,1,-22.632,-22.958,0,0.4348,46,0.7826,0.0168,-33.266,0.0,"invertido, contigua, hueco 0; G1=g7:16195 G2=g6:13542 G3=g4:8519 G4=g3:7214* G6=g5:1776 G7=g1-2:5276"
+172,KH0088,QU0085,1,Pachacamac,"Musée du quai Branly - Jacques Chirac, Paris, France",181,34,1,-22.875,-20.665,0,0.274,73,0.6373,0.8436,-21.633,0.0,"invertido, modelo, hueco 3; G1=g20:31 G2=g19:36 G3=g18:5* G4=g16-17:22* G6=g12:15* G7=g11:15*"
+173,KH0147,QU0143,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",146,18,1,-23.184,-23.309,0,0.3125,64,0.6452,0.6257,-22.802,0.0,"invertido, modelo, hueco 1; G1=g18:649* G2=g16-17:708* G3=g15:865* G4=g13-14:798* G6=g11:335* G7=g10:489*"
+174,KH0245,QU0238,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",143,15,1,-23.374,-25.814,0,0.6061,33,0.8864,0.5196,-22.959,0.0,"registrado, modelo, hueco 1; G1=g2:0* G2=g3:20 G3=g4:9 G4=g5:3 G6=g7:0* G7=g8:0*"
+175,KH0046,QU0045,1,,"Brooklyn Museum, Brooklyn, NY, USA",37,8,1,-23.686,-23.386,0,0.0348,200,0.2547,0.8212,-18.543,0.0,"invertido, contigua, hueco 0; G1=g7:26* G2=g6:11* G3=g3-4:13* G4=g2:91 G6=g5:13* G7=g1:43"
+176,KH0372,QU0356,1,Lluta Valley,"Museo Chileno de Arte Precolombino, Santiago, Chile",59,10,1,-23.846,-inf,0,0.2198,91,0.5778,0.0503,-30.829,0.0,"registrado, modelo, hueco 2; G1=g1:766 G2=g2:42* G3=g3:1100* G4=g4:750* G6=g7:264* G7=g8-10:658*"
+177,KH0294,QU0281,1,"Playa Miller #6, Arica, Chile","Museo Arqueológico San Miguel de Azapa, Arica, Chile",58,9,1,-24.153,-24.227,0,0.2778,72,0.6373,0.2849,-27.072,0.0,"registrado, contigua, hueco 0; G1=g1:2* G2=g2-3:25* G3=g5-6:29* G4=g7:13* G6=g4:1* G7=g8:10*"
+178,KH0191,QU0186,1,Between Ica and Pisco,"Ethnologisches Museum, Berlin, Germany",13,7,1,-24.166,-23.261,0,0.0846,200,0.3734,0.2123,-27.491,0.0,"registrado, contigua, hueco 0; G1=g2:28 G2=g3:27 G3=g5:16 G4=g6:13 G6=g4:19 G7=g7:7"
+179,KH0160,QU0156,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",60,15,1,-24.192,-24.264,0,0.8696,23,1.0,0.8492,-23.145,0.0,"registrado, modelo, hueco 3; G1=g1:665 G2=g2:504 G3=g3:691 G4=g4:385 G6=g8:627 G7=g9:346"
+180,KH0298,QU0285,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",41,10,1,-24.43,-24.242,0,0.8,25,1.0,0.2067,-25.669,0.0,"invertido, modelo, hueco 1; G1=g10:190 G2=g8-9:195 G3=g7:304 G4=g5-6:86* G6=g3:153 G7=g2:90*"
+181,KH0559,QU0544,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",53,6,1,-24.847,-22.254,0,0.1212,165,0.4233,0.4469,-25.249,0.0,"registrado, contigua, hueco 0; G1=g1:29606* G2=g2:63238* G3=g4:18248 G4=g5:12826* G6=g3:14944* G7=g6:16302*"
+182,KH0441,QU0426,1,,"Ethnologisches Museum, Berlin, Germany",113,12,1,-24.976,-24.935,0,0.3125,64,0.6452,0.7709,-22.957,0.0,"invertido, contigua, hueco 0; G1=g9:412 G2=g7-8:340 G3=g3-5:208 G4=g2:262* G6=g6:271 G7=g1:124"
+183,KH0463,QU0448,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",36,13,1,-25.248,-23.362,0,0.9091,22,1.0,0.6816,-22.344,0.0,"invertido, contigua, hueco 0; G1=g11:435* G2=g10:647 G3=g8:513 G4=g6-7:164 G6=g9:462* G7=g4-5:142"
+184,KH0087,QU0084,1,,"Musée du quai Branly - Jacques Chirac, Paris, France",93,21,1,-25.266,-42.078,0,,0,,0.1117,-32.727,0.0,"registrado, modelo, hueco 1; G1=g15:29 G2=g16:24* G3=g17:21 G4=g18:6* G6=g20:10 G7=g21:14"
+185,KH0263,QU0256,1,Atarco,"Museum Fünf Kontinente, Munich, Germany",74,6,1,-25.881,-21.621,0,0.0249,200,0.2079,0.1061,-35.472,8.3,"invertido, contigua, hueco 0; G1=g6:38* G2=g5:23* G3=g3:31* G4=g2:54 G6=g4:8* G7=g1:102"
+186,KH0305,QU0292,1,Puruchuco,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",73,17,1,-26.232,-25.917,0,0.625,32,0.9028,0.8268,-23.018,0.0,"invertido, modelo, hueco 3; G1=g15-17:615* G2=g12-14:1357* G3=g9-11:96* G4=g6-8:1416 G6=g2:1* G7=g1:1*"
+187,KH0476,QU0461,1,,"Ethnologisches Museum, Berlin, Germany",67,9,1,-26.53,-24.64,0,0.339,59,0.661,0.2458,-31.315,0.0,"registrado, modelo, hueco 1; G1=g2:945 G2=g3:1287* G3=g4:867* G4=g5:107* G6=g7:371 G7=g8-9:281"
+188,KH0235,QU0229,1,Nazca,"Hood Museum of Art, Hanover, NH, USA",27,10,1,-27.232,-40.198,0,0.6667,30,0.9176,0.0726,-41.847,0.0,"invertido, modelo, hueco 2; G1=g10:16 G2=g9:14 G3=g8:8 G4=g7:14 G6=g4:1 G7=g1-3:3"
+189,KH0296,QU0283,1,,"Lowe Art Museum, Miami, FL, USA",133,8,1,-27.319,-29.365,0,0.3175,63,0.6452,0.8827,-18.997,0.0,"invertido, modelo, hueco 1; G1=g8:78 G2=g7:344* G3=g5-6:44* G4=g4:173* G6=g2:45* G7=g1:2*"
+190,KH0473,QU0458,1,,"Ethnologisches Museum, Berlin, Germany",26,9,1,-27.357,-26.982,0,0.6667,30,0.9176,0.0615,-40.112,0.0,"registrado, contigua, hueco 0; G1=g4:443 G2=g5:637 G3=g7:880 G4=g8:151* G6=g6:34* G7=g9:70"
+191,KH0138,QU0135,1,Marquez,"Ethnologisches Museum, Berlin, Germany",34,6,1,-28.013,-27.06,0,0.2857,70,0.6399,0.7263,-25.0,0.0,"invertido, contigua, hueco 0; G1=g6:204 G2=g5:495* G3=g3:122* G4=g2:128* G6=g4:237 G7=g1:140*"
+192,KH0521,QU0506,1,"Huaca San Pedro, Armatambo","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",183,16,1,-28.271,-29.859,0,0.5556,36,0.8667,0.486,-28.597,0.0,"registrado, modelo, hueco 2; G1=g1:65* G2=g2-4:29* G3=g5:128 G4=g6:65 G6=g9:15 G7=g10:99*"
+193,KH0573,QU0558,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",15,8,1,-28.344,-29.939,0,0.7407,27,0.9848,0.8994,-22.34,0.0,"registrado, modelo, hueco 1; G1=g1:4* G2=g2:22 G3=g3:32 G4=g4:3* G6=g6:5 G7=g7:0*"
+194,KH0195,QU0190,1,near Lima,"Ethnologisches Museum, Berlin, Germany",29,8,1,-28.441,-26.692,0,0.5882,34,0.8767,0.7151,-26.176,0.0,"registrado, modelo, hueco 1; G1=g1:335 G2=g2:110 G3=g3:130 G4=g4-5:104* G6=g7:27* G7=g8:26"
+195,KH0127,QU0124,1,Between Ica and Pisco,"Ethnologisches Museum, Berlin, Germany",161,15,1,-28.571,-28.253,0,0.8696,23,1.0,0.7765,-27.527,0.0,"invertido, contigua, hueco 0; G1=g8:869* G2=g7:816* G3=g4-5:1087* G4=g3:937 G6=g6:424* G7=g2:634"
+196,KH0189,QU0184,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",32,12,1,-29.476,-28.215,0,0.6061,33,0.8864,0.419,-30.77,0.0,"registrado, contigua, hueco 0; G1=g2:1000 G2=g3:2320 G3=g5:4140 G4=g6-8:3600 G6=g4:2020 G7=g9-11:96*"
+197,KH0360,QU0344,1,Huacho,"Världskulturmuseet, Gothenburg, Sweden",69,8,1,-29.488,-28.925,0,0.3043,45,0.6452,0.4358,-30.956,0.0,"registrado, contigua, hueco 0; G1=g3:189 G2=g4:142* G3=g6:392* G4=g7:148* G6=g5:65* G7=g8:30"
+198,KH0533,QU0518,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",14,6,1,-30.296,-24.375,0,0.5714,35,0.8683,0.6145,-29.32,0.0,"registrado, contigua, hueco 0; G1=g1:2973* G2=g2:3756 G3=g4:7452 G4=g5:2273 G6=g3:6494 G7=g6:3442"
+199,KH0527,QU0512,1,"Armatambo, Huaca San Pedro","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",35,6,1,-30.344,-29.936,0,0.2,100,0.5442,0.3855,-32.145,0.0,"registrado, contigua, hueco 0; G1=g1:13 G2=g2:13* G3=g4:12* G4=g5:35* G6=g3:17* G7=g6:0*"
+200,KH0196,QU0191,1,Ica,"Ethnologisches Museum, Berlin, Germany",27,10,1,-31.692,-31.254,0,0.9524,21,1.0,0.1397,-38.338,0.0,"registrado, modelo, hueco 1; G1=g1:6344 G2=g2:8360 G3=g3:4750 G4=g4-5:2692 G6=g7-8:1083* G7=g9:50*"
+201,KH0498,QU0483,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",138,9,1,-31.994,-30.831,0,0.5405,37,0.8605,0.9721,-26.519,0.0,"registrado, contigua, hueco 0; G1=g1:6025 G2=g2:10112 G3=g4-5:2149* G4=g6:3530* G6=g3:0* G7=g7-8:3466*"
+202,KH0407,QU0391,1,Ica,"American Museum of Natural History, New York, NY, USA",17,6,1,-32.345,-25.015,0,0.1613,124,0.4816,0.8045,-23.048,0.0,"registrado, contigua, hueco 0; G1=g1:11 G2=g2:50 G3=g4:98 G4=g5:0* G6=g3:23* G7=g6:0*"
+203,KH0316,QU0303,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",30,7,1,-32.722,-28.137,0,0.5882,34,0.8767,0.4022,-35.018,0.0,"invertido, contigua, hueco 0; G1=g6:26* G2=g5:30* G3=g3:18 G4=g2:6* G6=g4:3 G7=g1:27"
+204,KH0256,QU0249,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",22,7,1,-33.257,-33.657,0,0.198,101,0.5442,0.6983,-29.422,0.0,"registrado, contigua, hueco 0; G1=g1:2210 G2=g2-3:8116 G3=g5:2616 G4=g6:6834 G6=g4:1004 G7=g7:4765"
+205,KH0563,QU0548,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",43,6,1,-34.995,-34.526,0,0.8696,23,1.0,0.0615,-53.389,0.0,"invertido, contigua, hueco 0; G1=g6:34 G2=g5:5 G3=g3:18* G4=g2:4* G6=g4:5 G7=g1:5"
+206,KH0427,QU0412,1,,"Musée du quai Branly - Jacques Chirac, Paris, France",49,6,1,-37.331,-36.545,0,0.1429,140,0.4517,0.3743,-43.681,0.0,"invertido, contigua, hueco 0; G1=g6:132 G2=g5:40* G3=g3:228* G4=g2:364 G6=g4:279* G7=g1:12"
+207,KH0131,QU0128,1,Ica,"Ethnologisches Museum, Berlin, Germany",11,7,1,-37.507,-28.436,0,0.0149,200,0.1588,0.4972,-37.872,0.0,"registrado, contigua, hueco 0; G1=g2:7 G2=g3:5 G3=g5:3 G4=g6:1 G6=g4:7 G7=g7:1"
+208,KH0014,QU0013,1,,"Niedersächsisches Landesmuseum, Hannover, Germany",89,10,1,-37.523,-inf,0,,0,,0.8659,-28.105,0.0,"registrado, modelo, hueco 1; G1=g1-2:51* G2=g3:0* G3=g4:33* G4=g5:36 G6=g7:40* G7=g8:105*"
+209,KH0204,QU0198,1,,"Ethnologisches Museum, Berlin, Germany",32,7,1,-39.139,-32.002,0,0.9524,21,1.0,0.5866,-37.671,0.0,"registrado, contigua, hueco 0; G1=g1:22* G2=g2:18* G3=g4:12* G4=g5:24* G6=g3:64* G7=g6-7:6"
+210,KH0274,QU0266,1,,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",25,6,1,-39.64,-40.213,0,0.1325,151,0.4365,0.1564,-50.261,0.0,"registrado, contigua, hueco 0; G1=g1:0* G2=g2:430 G3=g4:51* G4=g5:40 G6=g3:92 G7=g6:367*"
+211,KH0522,QU0507,1,"Armatambo, Huaca San Pedro","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",22,6,1,-41.234,-42.455,0,0.5882,34,0.8767,0.581,-39.104,0.0,"invertido, contigua, hueco 0; G1=g6:96 G2=g5:70 G3=g3:30 G4=g2:28 G6=g4:26 G7=g1:129*"
+212,KH0103,QU0100,1,Peru,"Museum Fünf Kontinente, Munich, Germany",56,8,1,-41.397,-40.333,0,1.0,20,1.0,0.4749,-41.872,0.0,"registrado, contigua, hueco 0; G1=g1:2068 G2=g2:1618 G3=g4:3110 G4=g5:2583 G6=g3:3053 G7=g6-8:470"
+213,KH0392,QU0376,1,Hacienda Ullujalla y Callengo,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",24,9,1,-43.415,-inf,0,0.1,179,0.4034,0.5251,-43.055,0.0,"invertido, modelo, hueco 1; G1=g8:60* G2=g7:490 G3=g6:120* G4=g4-5:58* G6=g2:101* G7=g1:70"
+214,KH0108,QU0105,1,Pachacamac,"Museum Fünf Kontinente, Munich, Germany",146,10,1,-43.596,-41.385,0,0.1093,183,0.4062,0.5642,-42.413,0.0,"invertido, contigua, hueco 0; G1=g10:0* G2=g7-9:1214* G3=g5:1674 G4=g4:474 G6=g6:2171 G7=g3:418"
+215,KH0356,QU0340,1,Paracas,"Världskulturmuseet, Gothenburg, Sweden",9,6,1,-43.879,-43.267,0,1.0,20,1.0,0.5251,-42.908,0.0,"registrado, contigua, hueco 0; G1=g1:18 G2=g2:5* G3=g4:1 G4=g5:0* G6=g3:2 G7=g6:3"
+216,KH0250,QU0243,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",20,7,1,-47.537,-45.903,0,0.2262,83,0.5881,0.4916,-47.744,0.0,"invertido, contigua, hueco 0; G1=g7:9 G2=g6:62 G3=g4:53* G4=g3:21 G6=g5:65* G7=g2:14"
+217,KH0405,QU0389,1,"Huando, Chancay, Peru (Gaffron Collection)","American Museum of Natural History, New York, NY, USA",24,6,1,-48.077,-44.689,0,1.0,20,1.0,0.8268,-42.303,0.0,"registrado, contigua, hueco 0; G1=g1:658 G2=g2:87* G3=g4:805 G4=g5:1517 G6=g3:612 G7=g6:17*"
+218,KH0477,QU0462,1,,"Ethnologisches Museum, Berlin, Germany",40,6,1,-49.201,-40.122,0,0.0597,200,0.3104,0.5196,-48.707,0.0,"registrado, contigua, hueco 0; G1=g1:18* G2=g2:9 G3=g4:31* G4=g5:16* G6=g3:17 G7=g6:43*"
+219,KH0068,QU0067,1,,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",508,50,1,-50.931,-inf,0,,0,,0.6816,-48.026,0.0,"registrado, modelo, hueco 2; G1=g6:5* G2=g7:11* G3=g8-9:96* G4=g10:53 G6=g13:26* G7=g14:281"
+220,KH0277,QU0269,1,"Pueblo Libre, Lima, Peru","Museo Larco, Lima, Peru",43,6,1,-51.71,-38.169,0,0.6897,29,0.9275,0.7095,-44.11,0.0,"invertido, contigua, hueco 0; G1=g6:112 G2=g5:100 G3=g3:100 G4=g2:4 G6=g4:100 G7=g1:60"
+221,KH0422,QU0407,1,,"American Museum of Natural History, New York, NY, USA",21,8,1,-52.423,-52.251,0,0.6897,29,0.9275,0.5028,-52.127,0.0,"registrado, modelo, hueco 2; G1=g1:14* G2=g2:3 G3=g3:19 G4=g4:4 G6=g7:5 G7=g8:34"
+222,KH0325,QU0312,1,Santa,"Biblioteca Museo Temple Radicati, Lima, Peru",204,7,1,-52.675,-46.105,0,0.25,80,0.629,0.4972,-53.054,0.0,"invertido, modelo, hueco 1; G1=g7:817* G2=g6:720* G3=g5:474* G4=g4:97 G6=g2:81 G7=g1:96*"
+223,KH0539,QU0524,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",24,6,1,-60.86,-51.181,0,0.2778,72,0.6373,0.7039,-54.562,0.0,"registrado, contigua, hueco 0; G1=g1:2015* G2=g2:30* G3=g4:801 G4=g5:499 G6=g3:3226* G7=g6:147"
+224,KH0299,QU0286,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",22,6,1,-63.325,-60.125,0,0.1,200,0.4034,0.5642,-61.539,0.0,"registrado, contigua, hueco 0; G1=g1:301 G2=g2:328 G3=g4:1043 G4=g5:110 G6=g3:203 G7=g6:1257*"
+225,KH0404,QU0388,1,La Molina,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",84,17,1,-64.586,-54.903,0,0.1269,133,0.4302,0.7207,-60.529,0.0,"registrado, modelo, hueco 3; G1=g1:53* G2=g2:63268* G3=g3-4:192215* G4=g5-7:54265 G6=g11:27571* G7=g12-13:254075*"
+226,KH0330,QU0317,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",25,7,1,-66.542,-59.363,0,0.9524,21,1.0,0.5698,-64.741,0.0,"registrado, contigua, hueco 0; G1=g1-2:45* G2=g3:1414 G3=g5:81* G4=g6:4625* G6=g4:2590 G7=g7:308"
+227,KH0567,QU0552,1,"Costa Central, Huacho","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",26,7,1,-67.342,-69.103,0,1.0,20,1.0,0.3799,-70.308,0.0,"registrado, contigua, hueco 0; G1=g1:1867 G2=g2:1474 G3=g4:160 G4=g5:400 G6=g3:153 G7=g6:532"
+228,KH0137,QU0134,1,Ica,"Ethnologisches Museum, Berlin, Germany",70,7,1,-68.462,-67.141,0,1.0,20,1.0,0.7877,-63.614,0.0,"invertido, contigua, hueco 0; G1=g7:140* G2=g5-6:4131* G3=g3:7484* G4=g2:400* G6=g4:2527* G7=g1:965*"
+229,KH0363,QU0347,1,Pachacamac,"Världskulturmuseet, Gothenburg, Sweden",59,6,1,-69.3,-65.823,0,0.9091,22,1.0,0.3352,-75.348,0.0,"registrado, contigua, hueco 0; G1=g1:103* G2=g2:802* G3=g4:31* G4=g5:0* G6=g3:29* G7=g6:195*"
+230,KH0467,QU0452,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",35,6,1,-77.009,-68.668,0,0.6452,31,0.915,0.5754,-72.882,0.0,"registrado, contigua, hueco 0; G1=g1:39* G2=g2:426 G3=g4:103 G4=g5:26* G6=g3:153* G7=g6:6"
+231,KH0331,QU0318,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",26,6,1,-79.924,-78.846,0,0.0448,200,0.2832,0.2346,-89.518,0.0,"invertido, contigua, hueco 0; G1=g6:77* G2=g5:49 G3=g3:1256 G4=g2:131 G6=g4:158 G7=g1:0*"
+232,KH0005,QU0004,1,,"National Museum of the American Indian, New York, NY; Washington D.C., USA",18,6,1,-87.626,-87.832,0,0.2778,72,0.6373,0.324,-93.851,0.0,"registrado, contigua, hueco 0; G1=g1:312 G2=g2:2534 G3=g4:932 G4=g5:101 G6=g3:412 G7=g6:82"
+233,KH0238,QU0231,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",69,7,1,-89.541,-92.389,0,0.3125,64,0.6452,0.6648,-83.279,0.0,"invertido, modelo, hueco 1; G1=g7:1455 G2=g6:520 G3=g5:1802 G4=g4:1706 G6=g2:8374 G7=g1:587"
+234,KH0161,QU0157,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",88,9,1,-94.389,-92.377,0,1.0,20,1.0,0.7263,-85.911,0.0,"registrado, contigua, hueco 0; G1=g1-2:34* G2=g3-5:409 G3=g7:6920 G4=g8:1417* G6=g6:5310* G7=g9:4987*"
+235,KH0420,QU0405,1,Chuquitanta,"American Museum of Natural History, New York, NY, USA",30,7,1,-98.071,-96.871,0,1.0,20,1.0,0.4302,-101.605,0.0,"registrado, contigua, hueco 0; G1=g1:208 G2=g2:401* G3=g4:410* G4=g5-6:1761* G6=g3:8 G7=g7:236*"
+236,KH0357,QU0341,1,Paracas,"Världskulturmuseet, Gothenburg, Sweden",24,6,1,-98.21,-96.07,0,0.4545,44,0.7997,0.1732,-103.689,0.0,"registrado, contigua, hueco 0; G1=g1:9 G2=g2:8 G3=g4:127* G4=g5:5 G6=g3:14 G7=g6:5"
+237,KH0159,QU0155,1,Ica,"Ethnologisches Museum, Berlin, Germany",30,9,1,-102.291,-101.604,0,1.0,20,1.0,0.0894,-116.004,0.0,"registrado, contigua, hueco 0; G1=g1:180345 G2=g2:19793 G3=g4:78417 G4=g5-7:41419 G6=g3:41062 G7=g8-9:1122"
+238,KH0474,QU0459,1,Ica,"Ethnologisches Museum, Berlin, Germany",38,6,1,-104.878,-103.943,0,0.0348,200,0.2547,0.8994,-87.445,0.0,"registrado, contigua, hueco 0; G1=g1:0* G2=g2:1003 G3=g4:23* G4=g5:53* G6=g3:85 G7=g6:105*"
+239,KH0187,QU0182,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",100,16,1,-133.771,-133.943,0,1.0,20,1.0,0.7542,-122.015,0.0,"invertido, contigua, hueco 0; G1=g6:1161* G2=g5:149* G3=g3:1389 G4=g2:19619 G6=g4:1498 G7=g1:400*"
+240,KH0409,QU0393,1,,"American Museum of Natural History, New York, NY, USA",67,6,1,-145.587,-137.028,0,0.3922,51,0.7226,0.3352,-155.123,0.0,"invertido, contigua, hueco 0; G1=g6:301* G2=g5:8* G3=g3:17 G4=g2:0* G6=g4:28* G7=g1:0*"
+241,KH0484,QU0469,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",21,6,1,-146.89,-145.089,0,0.8333,24,1.0,0.2291,-166.613,0.0,"invertido, contigua, hueco 0; G1=g6:1039 G2=g5:130* G3=g3:12390 G4=g2:27627 G6=g4:1830 G7=g1:80"
+242,KH0451,QU0436,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",99,6,1,-154.802,-154.584,0,0.9091,22,1.0,0.3073,-165.777,0.0,"registrado, contigua, hueco 0; G1=g1:2344* G2=g2:169 G3=g4:381 G4=g5:2772* G6=g3:2 G7=g6:633*"
+,KH0001,QU0399,1,Chuquitanta,"American Museum of Natural History, New York, NY, USA",96,4,0,,,,,,,,,,
+,KH0002,QU0001,1,,"National Museum of the American Indian, New York, NY; Washington D.C., USA",12,2,0,,,,,,,,,,
+,KH0003,QU0002,1,,"National Museum of the American Indian, New York, NY; Washington D.C., USA",6,1,0,,,,,,,,,,
+,KH0004,QU0003,1,,"National Museum of the American Indian, New York, NY; Washington D.C., USA",6,1,0,,,,,,,,,,
+,KH0010,QU0009,1,,"Pitt Rivers Museum, University of Oxford, Oxford, England",28,5,0,,,,,,,,,,
+,KH0012,QU0011,1,,"Niedersächsisches Landesmuseum, Hannover, Germany",15,2,0,,,,,,,,,,
+,KH0013,QU0012,1,,"Niedersächsisches Landesmuseum, Hannover, Germany",85,6,0,,,,,,,,,,
+,KH0015,QU0014,1,,"British Museum, London, England",42,1,0,,,,,,,,,,
+,KH0016,QU0015,1,,"Penn Museum, Philadelphia, PA, USA",12,3,0,,,,,,,,,,
+,KH0017,QU0016,1,,"Penn Museum, Philadelphia, PA, USA",7,1,0,,,,,,,,,,
+,KH0018,QU0017,1,,"Penn Museum, Philadelphia, PA, USA",20,2,0,,,,,,,,,,
+,KH0019,QU0018,1,,"Penn Museum, Philadelphia, PA, USA",9,1,0,,,,,,,,,,
+,KH0020,QU0019,1,,"Penn Museum, Philadelphia, PA, USA",9,2,0,,,,,,,,,,
+,KH0021,QU0020,1,,"Penn Museum, Philadelphia, PA, USA",10,2,0,,,,,,,,,,
+,KH0024,QU0023,1,,"Penn Museum, Philadelphia, PA, USA",7,1,0,,,,,,,,,,
+,KH0025,QU0024,1,,"Penn Museum, Philadelphia, PA, USA",3,1,0,,,,,,,,,,
+,KH0026,QU0025,1,,"Penn Museum, Philadelphia, PA, USA",2,2,0,,,,,,,,,,
+,KH0027,QU0026,1,,"Penn Museum, Philadelphia, PA, USA",54,6,0,,,,,,,,,,
+,KH0029,QU0028,1,,"Penn Museum, Philadelphia, PA, USA",19,4,0,,,,,,,,,,
+,KH0030,QU0029,1,,"Penn Museum, Philadelphia, PA, USA",49,8,0,,,,,,,,,,
+,KH0032,QU0031,1,"La puntilla, between Paracas and Pisco","Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",21,4,0,,,,,,,,,,
+,KH0034,QU0033,1,Nazca,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",410,103,0,,,,,,,,,,
+,KH0035,QU0034,1,,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",12,1,0,,,,,,,,,,
+,KH0039,QU0038,1,,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",4,2,0,,,,,,,,,,
+,KH0040,QU0039,1,,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",21,3,0,,,,,,,,,,
+,KH0041,QU0040,1,,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",9,3,0,,,,,,,,,,
+,KH0043,QU0042,1,,"Brooklyn Museum, Brooklyn, NY, USA",16,4,0,,,,,,,,,,
+,KH0044,QU0043,1,,"Brooklyn Museum, Brooklyn, NY, USA",4,1,0,,,,,,,,,,
+,KH0045,QU0044,1,,"Brooklyn Museum, Brooklyn, NY, USA",8,4,0,,,,,,,,,,
+,KH0048,QU0047,1,,"Museo Jacinto Jijón y Caamaño, Quito, Ecuador",78,7,0,,,,,,,,,,
+,KH0051,QU0050,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",27,3,0,,,,,,,,,,
+,KH0053,QU0052,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",11,3,0,,,,,,,,,,
+,KH0054,QU0053,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",27,3,0,,,,,,,,,,
+,KH0060,QU0059,1,,"Museo Amano, Lima, Peru",61,3,0,,,,,,,,,,
+,KH0061,QU0060,1,,"Ana Maria Soldi, Lima, Peru",313,17,0,,,,,,,,,,
+,KH0062,QU0061,1,Hacienda Ullujalla y Callengo,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",30,5,0,,,,,,,,,,
+,KH0063,QU0062,1,Hacienda Ullujalla y Callengo,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",20,4,0,,,,,,,,,,
+,KH0064,QU0063,1,Hacienda Ullujalla y Callengo,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",20,2,0,,,,,,,,,,
+,KH0065,QU0064,1,Hacienda Ullujalla y Callengo,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",21,4,0,,,,,,,,,,
+,KH0066,QU0065,1,Hacienda Ullujalla y Callengo,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",3,1,0,,,,,,,,,,
+,KH0067,QU0066,1,,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",8,2,0,,,,,,,,,,
+,KH0069,QU0068,1,,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",38,9,0,,,,,,,,,,
+,KH0070,QU0069,1,,"Óscar Núñez del Prado, Cuzco, Peru",8,2,0,,,,,,,,,,
+,KH0071,QU0070,1,,"Óscar Núñez del Prado, Cuzco, Peru",15,4,0,,,,,,,,,,
+,KH0072,QU0071,1,,"Óscar Núñez del Prado, Cuzco, Peru",8,2,0,,,,,,,,,,
+,KH0074,QU0073,1,,"Óscar Núñez del Prado, Cuzco, Peru",9,3,0,,,,,,,,,,
+,KH0075,QU0073,2,,"Óscar Núñez del Prado, Cuzco, Peru",24,3,0,,,,,,,,,,
+,KH0076,QU0074,1,,"Óscar Núñez del Prado, Cuzco, Peru",7,2,0,,,,,,,,,,
+,KH0077,QU0075,1,,"Óscar Núñez del Prado, Cuzco, Peru",5,2,0,,,,,,,,,,
+,KH0078,QU0075,2,,"Óscar Núñez del Prado, Cuzco, Peru",5,2,0,,,,,,,,,,
+,KH0082,QU0079,1,Lluta Valley,"Percy Dauelsberg, Arica, Chile",1404,212,0,,,,,,,,,,
+,KH0084,QU0081,1,,"Percy Dauelsberg, Arica, Chile",251,24,0,,,,,,,,,,
+,KH0086,QU0083,1,"Rancho San Juan, Ica Valley","Rancho San Juan, Ica, Peru",25,5,0,,,,,,,,,,
+,KH0089,QU0086,1,,"Musée du quai Branly - Jacques Chirac, Paris, France",15,2,0,,,,,,,,,,
+,KH0093,QU0090,1,,"Musée du quai Branly - Jacques Chirac, Paris, France",16,3,0,,,,,,,,,,
+,KH0094,QU0091,1,,"Musée du quai Branly - Jacques Chirac, Paris, France",5,2,0,,,,,,,,,,
+,KH0095,QU0092,1,,"Musée du quai Branly - Jacques Chirac, Paris, France",6,3,0,,,,,,,,,,
+,KH0096,QU0093,1,,"Musée du quai Branly - Jacques Chirac, Paris, France",3,1,0,,,,,,,,,,
+,KH0098,QU0095,1,,"Musée d’ethnographie de Genève, Geneva, Switzerland",42,5,0,,,,,,,,,,
+,KH0099,QU0096,1,Huacho,"Museum der Kulturen, Basel, Switzerland",45,1,0,,,,,,,,,,
+,KH0100,QU0097,1,Peru,"Museum Fünf Kontinente, Munich, Germany",89,2,0,,,,,,,,,,
+,KH0102,QU0099,1,Peru,"Museum Fünf Kontinente, Munich, Germany",27,10,0,,,,,,,,,,
+,KH0107,QU0104,1,Peru,"Museum Fünf Kontinente, Munich, Germany",6,1,0,,,,,,,,,,
+,KH0110,QU0107,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",64,5,0,,,,,,,,,,
+,KH0111,QU0108,1,Between Ica and Pisco,"Ethnologisches Museum, Berlin, Germany",80,15,0,,,,,,,,,,
+,KH0114,QU0111,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",9,2,0,,,,,,,,,,
+,KH0115,QU0112,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",16,2,0,,,,,,,,,,
+,KH0116,QU0113,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",18,3,0,,,,,,,,,,
+,KH0117,QU0114,1,Ica,"Ethnologisches Museum, Berlin, Germany",43,5,0,,,,,,,,,,
+,KH0118,QU0115,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",21,4,0,,,,,,,,,,
+,KH0119,QU0116,1,Ica,"Ethnologisches Museum, Berlin, Germany",12,2,0,,,,,,,,,,
+,KH0121,QU0118,1,Marquez,"Ethnologisches Museum, Berlin, Germany",26,5,0,,,,,,,,,,
+,KH0124,QU0121,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",20,2,0,,,,,,,,,,
+,KH0125,QU0122,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",7,3,0,,,,,,,,,,
+,KH0126,QU0123,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",39,8,0,,,,,,,,,,
+,KH0128,QU0125,1,Between Ica and Pisco,"Ethnologisches Museum, Berlin, Germany",339,4,0,,,,,,,,,,
+,KH0130,QU0127,1,Ica,"Ethnologisches Museum, Berlin, Germany",13,2,0,,,,,,,,,,
+,KH0132,QU0129,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",15,3,0,,,,,,,,,,
+,KH0133,QU0130,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",7,1,0,,,,,,,,,,
+,KH0134,QU0131,1,Ica,"Ethnologisches Museum, Berlin, Germany",32,4,0,,,,,,,,,,
+,KH0135,QU0132,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",280,80,0,,,,,,,,,,
+,KH0136,QU0133,1,Lima,"Ethnologisches Museum, Berlin, Germany",6,2,0,,,,,,,,,,
+,KH0139,QU0136,1,Marquez,"Ethnologisches Museum, Berlin, Germany",23,4,0,,,,,,,,,,
+,KH0140,QU0137,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",16,5,0,,,,,,,,,,
+,KH0142,QU0139,1,Nazca,"Ethnologisches Museum, Berlin, Germany",6,2,0,,,,,,,,,,
+,KH0144,QU0141,1,Ica,"Ethnologisches Museum, Berlin, Germany",14,2,0,,,,,,,,,,
+,KH0145,QU0142,1,near Lima,"Ethnologisches Museum, Berlin, Germany",16,2,0,,,,,,,,,,
+,KH0148,QU0144,1,Marquez,"Ethnologisches Museum, Berlin, Germany",11,2,0,,,,,,,,,,
+,KH0150,QU0146,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",13,6,0,,,,,,,,,,
+,KH0151,QU0147,1,Ica,"Ethnologisches Museum, Berlin, Germany",22,3,0,,,,,,,,,,
+,KH0153,QU0149,1,Chuquitanta,"Ethnologisches Museum, Berlin, Germany",4,2,0,,,,,,,,,,
+,KH0154,QU0150,1,Ica,"Ethnologisches Museum, Berlin, Germany",35,5,0,,,,,,,,,,
+,KH0155,QU0151,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",12,2,0,,,,,,,,,,
+,KH0158,QU0154,1,Ica,"Ethnologisches Museum, Berlin, Germany",12,2,0,,,,,,,,,,
+,KH0162,QU0158,1,Ica,"Ethnologisches Museum, Berlin, Germany",108,3,0,,,,,,,,,,
+,KH0166,QU0162,1,Ica,"Ethnologisches Museum, Berlin, Germany",27,4,0,,,,,,,,,,
+,KH0167,QU0163,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",23,4,0,,,,,,,,,,
+,KH0169,QU0165,1,,"Ethnologisches Museum, Berlin, Germany",21,3,0,,,,,,,,,,
+,KH0170,QU0166,1,near Lima,"Ethnologisches Museum, Berlin, Germany",3,2,0,,,,,,,,,,
+,KH0171,QU0167,1,near Lima,"Ethnologisches Museum, Berlin, Germany",6,2,0,,,,,,,,,,
+,KH0173,QU0169,1,,"Ethnologisches Museum, Berlin, Germany",18,5,0,,,,,,,,,,
+,KH0174,QU0170,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",18,2,0,,,,,,,,,,
+,KH0176,QU0172,1,Between Ica and Pisco,"Ethnologisches Museum, Berlin, Germany",23,4,0,,,,,,,,,,
+,KH0177,QU0173,1,Ica,"Ethnologisches Museum, Berlin, Germany",8,1,0,,,,,,,,,,
+,KH0178,QU0174,1,Ica,"Ethnologisches Museum, Berlin, Germany",16,4,0,,,,,,,,,,
+,KH0179,QU0174,2,Ica,"Ethnologisches Museum, Berlin, Germany",5,1,0,,,,,,,,,,
+,KH0180,QU0175,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",26,4,0,,,,,,,,,,
+,KH0181,QU0176,1,Ica,"Ethnologisches Museum, Berlin, Germany",22,4,0,,,,,,,,,,
+,KH0182,QU0177,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",19,6,0,,,,,,,,,,
+,KH0183,QU0178,1,Ica,"Ethnologisches Museum, Berlin, Germany",222,21,0,,,,,,,,,,
+,KH0184,QU0179,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",9,1,0,,,,,,,,,,
+,KH0190,QU0185,1,Between Ica and Pisco,"Ethnologisches Museum, Berlin, Germany",13,3,0,,,,,,,,,,
+,KH0193,QU0188,1,Nazca,"Ethnologisches Museum, Berlin, Germany",219,26,0,,,,,,,,,,
+,KH0194,QU0189,1,near Lima,"Ethnologisches Museum, Berlin, Germany",12,3,0,,,,,,,,,,
+,KH0197,QU0192,1,Ica,"Ethnologisches Museum, Berlin, Germany",27,3,0,,,,,,,,,,
+,KH0199,QU0194,1,,"Ethnologisches Museum, Berlin, Germany",5,1,0,,,,,,,,,,
+,KH0201,QU0195,1,,"Ethnologisches Museum, Berlin, Germany",4,2,0,,,,,,,,,,
+,KH0203,QU0197,1,,"Ethnologisches Museum, Berlin, Germany",23,5,0,,,,,,,,,,
+,KH0205,QU0199,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",3,1,0,,,,,,,,,,
+,KH0206,QU0200,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",12,2,0,,,,,,,,,,
+,KH0207,QU0201,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",23,5,0,,,,,,,,,,
+,KH0208,QU0202,1,Ica,"American Museum of Natural History, New York, NY, USA",101,1,0,,,,,,,,,,
+,KH0209,QU0203,1,Ica,"American Museum of Natural History, New York, NY, USA",7,2,0,,,,,,,,,,
+,KH0210,QU0204,1,Ica,"American Museum of Natural History, New York, NY, USA",10,1,0,,,,,,,,,,
+,KH0211,QU0205,1,Ica,"American Museum of Natural History, New York, NY, USA",8,1,0,,,,,,,,,,
+,KH0212,QU0206,1,Ica,"American Museum of Natural History, New York, NY, USA",2,2,0,,,,,,,,,,
+,KH0213,QU0207,1,Ica,"American Museum of Natural History, New York, NY, USA",1,1,0,,,,,,,,,,
+,KH0214,QU0208,1,Ica,"American Museum of Natural History, New York, NY, USA",5,1,0,,,,,,,,,,
+,KH0215,QU0209,1,Ica,"American Museum of Natural History, New York, NY, USA",9,1,0,,,,,,,,,,
+,KH0216,QU0210,1,,"American Museum of Natural History, New York, NY, USA",19,2,0,,,,,,,,,,
+,KH0219,QU0213,1,Ica,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",10,3,0,,,,,,,,,,
+,KH0220,QU0214,1,,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",30,14,0,,,,,,,,,,
+,KH0221,QU0215,1,,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",37,10,0,,,,,,,,,,
+,KH0222,QU0216,1,Ica,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",11,5,0,,,,,,,,,,
+,KH0223,QU0217,1,,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",9,1,0,,,,,,,,,,
+,KH0224,QU0218,1,,"Fowler Museum, UCLA, Los Angeles, CA, USA",29,5,0,,,,,,,,,,
+,KH0226,QU0220,1,,"Museum of Science, Buffalo, NY, USA",17,1,0,,,,,,,,,,
+,KH0227,QU0221,1,,"Museum of Science, Buffalo, NY, USA",14,3,0,,,,,,,,,,
+,KH0230,QU0224,1,,"Field Museum, Chicago, IL, USA",30,5,0,,,,,,,,,,
+,KH0231,QU0225,1,,"Náprstek Museum, Prague, Czech Republic",50,3,0,,,,,,,,,,
+,KH0233,QU0227,1,,"Leo J. Harris, St. Paul, MN, USA",18,1,0,,,,,,,,,,
+,KH0236,QU0229,2,Nazca,"Hood Museum of Art, Hanover, NH, USA",2,1,0,,,,,,,,,,
+,KH0237,QU0230,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",388,29,0,,,,,,,,,,
+,KH0239,QU0232,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",279,13,0,,,,,,,,,,
+,KH0241,QU0234,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",47,2,0,,,,,,,,,,
+,KH0242,QU0235,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",539,31,0,,,,,,,,,,
+,KH0244,QU0237,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",6,2,0,,,,,,,,,,
+,KH0249,QU0242,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",22,5,0,,,,,,,,,,
+,KH0252,QU0245,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",220,5,0,,,,,,,,,,
+,KH0254,QU0247,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",27,4,0,,,,,,,,,,
+,KH0255,QU0248,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",13,4,0,,,,,,,,,,
+,KH0258,QU0251,1,Leymebamba,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",3,3,0,,,,,,,,,,
+,KH0259,QU0252,1,Atarco,"Museum Fünf Kontinente, Munich, Germany",10,2,0,,,,,,,,,,
+,KH0260,QU0253,1,Atarco,"Museum Fünf Kontinente, Munich, Germany",10,2,0,,,,,,,,,,
+,KH0261,QU0254,1,,"Museum Fünf Kontinente, Munich, Germany",46,7,0,,,,,,,,,,
+,KH0262,QU0255,1,Atarco,"Museum Fünf Kontinente, Munich, Germany",14,4,0,,,,,,,,,,
+,KH0266,QU0259,1,,"Phoebe Hearst Museum of Anthropology, Berkeley, CA, USA",7,1,0,,,,,,,,,,
+,KH0270,QU0263,1,,"Museo Amano, Lima, Peru",38,3,0,,,,,,,,,,
+,KH0272,QU0264,1,Nazca,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",33,4,0,,,,,,,,,,
+,KH0276,QU0268,1,"Pueblo Libre, Lima, Peru","Museo Larco, Lima, Peru",75,6,0,,,,,,,,,,
+,KH0283,QU0272,1,,"Banco Central de Reserva del Perú, Lima, Peru",49,3,0,,,,,,,,,,
+,KH0284,QU0273,1,,"Banco Central de Reserva del Perú, Lima, Peru",36,1,0,,,,,,,,,,
+,KH0285,QU0274,1,,"Banco Central de Reserva del Perú, Lima, Peru",61,1,0,,,,,,,,,,
+,KH0286,QU0275,1,,"Banco Central de Reserva del Perú, Lima, Peru",72,2,0,,,,,,,,,,
+,KH0287,QU0276,1,,"Banco Central de Reserva del Perú, Lima, Peru",70,4,0,,,,,,,,,,
+,KH0290,QU0277,1,,"Rijksmuseum voor Volkenkunde, Leiden, Netherlands",28,5,0,,,,,,,,,,
+,KH0292,QU0279,1,,"Rijksmuseum voor Volkenkunde, Leiden, Netherlands",24,5,0,,,,,,,,,,
+,KH0293,QU0280,1,Atarco,"Museum Fünf Kontinente, Munich, Germany",21,4,0,,,,,,,,,,
+,KH0295,QU0282,1,,"Museo Arqueológico San Miguel de Azapa, Arica, Chile",48,12,0,,,,,,,,,,
+,KH0300,QU0287,1,Puruchuco,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",111,8,0,,,,,,,,,,
+,KH0301,QU0288,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",71,7,0,,,,,,,,,,
+,KH0302,QU0289,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",6,1,0,,,,,,,,,,
+,KH0303,QU0290,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",32,6,0,,,,,,,,,,
+,KH0304,QU0291,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",32,4,0,,,,,,,,,,
+,KH0306,QU0293,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",32,5,0,,,,,,,,,,
+,KH0307,QU0294,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",26,7,0,,,,,,,,,,
+,KH0308,QU0295,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",26,4,0,,,,,,,,,,
+,KH0310,QU0297,1,Puruchuco,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",69,11,0,,,,,,,,,,
+,KH0313,QU0300,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",24,5,0,,,,,,,,,,
+,KH0314,QU0301,1,Puruchuco,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",12,6,0,,,,,,,,,,
+,KH0315,QU0302,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",11,1,0,,,,,,,,,,
+,KH0317,QU0304,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",14,8,0,,,,,,,,,,
+,KH0318,QU0305,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",6,4,0,,,,,,,,,,
+,KH0319,QU0306,1,Huaquerones,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",44,6,0,,,,,,,,,,
+,KH0320,QU0307,1,"Playa Miller #6, Arica, Chile","Museo Chileno de Arte Precolombino, Santiago, Chile",6,6,0,,,,,,,,,,
+,KH0324,QU0311,1,Santa,"Biblioteca Museo Temple Radicati, Lima, Peru",54,1,0,,,,,,,,,,
+,KH0326,QU0313,1,Santa,"Biblioteca Museo Temple Radicati, Lima, Peru",108,4,0,,,,,,,,,,
+,KH0327,QU0314,1,Santa,"Biblioteca Museo Temple Radicati, Lima, Peru",90,3,0,,,,,,,,,,
+,KH0328,QU0315,1,Santa,"Biblioteca Museo Temple Radicati, Lima, Peru",60,1,0,,,,,,,,,,
+,KH0332,QU0319,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",4,3,0,,,,,,,,,,
+,KH0333,QU0320,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",80,9,0,,,,,,,,,,
+,KH0334,QU0321,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",5,2,0,,,,,,,,,,
+,KH0335,QU0322,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",4,2,0,,,,,,,,,,
+,KH0336,QU0323,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",4,2,0,,,,,,,,,,
+,KH0337,QU0324,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",3,1,0,,,,,,,,,,
+,KH0340,QU0326,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",16,1,0,,,,,,,,,,
+,KH0341,QU0327,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",4,3,0,,,,,,,,,,
+,KH0342,QU0328,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",7,1,0,,,,,,,,,,
+,KH0344,QU0330,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",7,1,0,,,,,,,,,,
+,KH0345,QU0331,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",10,2,0,,,,,,,,,,
+,KH0347,QU0332,1,,"Biblioteca Museo Temple Radicati, Lima, Peru",149,9,0,,,,,,,,,,
+,KH0350,QU0334,1,Nazca,"Världskulturmuseet, Gothenburg, Sweden",219,16,0,,,,,,,,,,
+,KH0351,QU0335,1,Pachacamac,"Världskulturmuseet, Gothenburg, Sweden",28,3,0,,,,,,,,,,
+,KH0353,QU0337,1,,"Världskulturmuseet, Gothenburg, Sweden",22,2,0,,,,,,,,,,
+,KH0354,QU0338,1,Paracas,"Världskulturmuseet, Gothenburg, Sweden",13,7,0,,,,,,,,,,
+,KH0355,QU0339,1,Paracas,"Världskulturmuseet, Gothenburg, Sweden",11,4,0,,,,,,,,,,
+,KH0361,QU0345,1,Nazca,"Världskulturmuseet, Gothenburg, Sweden",23,5,0,,,,,,,,,,
+,KH0362,QU0346,1,Nazca,"Världskulturmuseet, Gothenburg, Sweden",72,4,0,,,,,,,,,,
+,KH0364,QU0348,1,Pachacamac,"Världskulturmuseet, Gothenburg, Sweden",43,5,0,,,,,,,,,,
+,KH0365,QU0349,1,Paracas,"Världskulturmuseet, Gothenburg, Sweden",8,2,0,,,,,,,,,,
+,KH0366,QU0350,1,,"Världskulturmuseet, Gothenburg, Sweden",22,4,0,,,,,,,,,,
+,KH0367,QU0351,1,,"Världskulturmuseet, Gothenburg, Sweden",41,6,0,,,,,,,,,,
+,KH0368,QU0352,1,,"Världskulturmuseet, Gothenburg, Sweden",14,2,0,,,,,,,,,,
+,KH0369,QU0353,1,"Playa Miller #6, Arica, Chile","Museo Chileno de Arte Precolombino, Santiago, Chile",56,4,0,,,,,,,,,,
+,KH0373,QU0357,1,"Playa Miller #6, Arica, Chile","Museo Chileno de Arte Precolombino, Santiago, Chile",9,1,0,,,,,,,,,,
+,KH0374,QU0358,1,"Chancay, Central Coast","Lowe Art Museum, Miami, FL, USA",12,1,0,,,,,,,,,,
+,KH0375,QU0359,1,"Chancay, Central Coast","Lowe Art Museum, Miami, FL, USA",5,2,0,,,,,,,,,,
+,KH0376,QU0360,1,"Chancay, Central Coast","Lowe Art Museum, Miami, FL, USA",2,2,0,,,,,,,,,,
+,KH0377,QU0361,1,"Chancay, Central Coast","Lowe Art Museum, Miami, FL, USA",20,2,0,,,,,,,,,,
+,KH0378,QU0362,1,Cuzco,"Lowe Art Museum, Miami, FL, USA",22,4,0,,,,,,,,,,
+,KH0379,QU0363,1,Valle de Ica Hacienda Callango Ocucaje,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",102,7,0,,,,,,,,,,
+,KH0380,QU0364,1,Valle de Ica Hacienda Callango Ocucaje,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",38,4,0,,,,,,,,,,
+,KH0381,QU0365,1,,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",24,3,0,,,,,,,,,,
+,KH0382,QU0366,1,Valle de Ica Hacienda Callango Ocucaje,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",21,1,0,,,,,,,,,,
+,KH0383,QU0367,1,Valle de Ica Hacienda Callango Ocucaje,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",22,2,0,,,,,,,,,,
+,KH0387,QU0371,1,,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",43,11,0,,,,,,,,,,
+,KH0388,QU0372,1,,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",7,3,0,,,,,,,,,,
+,KH0390,QU0374,1,,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",17,2,0,,,,,,,,,,
+,KH0391,QU0375,1,Valle de Ica Hacienda Callango Ocucaje,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",12,2,0,,,,,,,,,,
+,KH0394,QU0378,1,Valle de Ica Hacienda Callango Ocucaje,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",20,2,0,,,,,,,,,,
+,KH0395,QU0379,1,Valle de Ica Hacienda Callango Ocucaje,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",30,4,0,,,,,,,,,,
+,KH0396,QU0380,1,Tambo Colorado,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",5,2,0,,,,,,,,,,
+,KH0397,QU0381,1,Tambo Colorado,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",10,1,0,,,,,,,,,,
+,KH0398,QU0382,1,Tambo Colorado,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",17,8,0,,,,,,,,,,
+,KH0399,QU0383,1,Tambo Colorado,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",5,1,0,,,,,,,,,,
+,KH0400,QU0384,1,,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",18,2,0,,,,,,,,,,
+,KH0401,QU0385,1,,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",15,2,0,,,,,,,,,,
+,KH0402,QU0386,1,Valle de Ica Hacienda Callango Ocucaje,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",17,4,0,,,,,,,,,,
+,KH0403,QU0387,1,,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",7,1,0,,,,,,,,,,
+,KH0406,QU0390,1,Ica,"American Museum of Natural History, New York, NY, USA",37,4,0,,,,,,,,,,
+,KH0410,QU0394,1,,"American Museum of Natural History, New York, NY, USA",40,10,0,,,,,,,,,,
+,KH0412,QU0396,1,,"American Museum of Natural History, New York, NY, USA",7,4,0,,,,,,,,,,
+,KH0413,QU0397,1,,"American Museum of Natural History, New York, NY, USA",8,1,0,,,,,,,,,,
+,KH0414,QU0398,1,,"American Museum of Natural History, New York, NY, USA",6,2,0,,,,,,,,,,
+,KH0415,QU0400,1,Chuquitanta,"American Museum of Natural History, New York, NY, USA",31,1,0,,,,,,,,,,
+,KH0416,QU0401,1,Cajamarquilla,"American Museum of Natural History, New York, NY, USA",14,1,0,,,,,,,,,,
+,KH0417,QU0402,1,Cajamarquilla,"American Museum of Natural History, New York, NY, USA",18,1,0,,,,,,,,,,
+,KH0418,QU0403,1,Cajamarquilla,"American Museum of Natural History, New York, NY, USA",12,1,0,,,,,,,,,,
+,KH0419,QU0404,1,Cajamarquilla,"American Museum of Natural History, New York, NY, USA",8,1,0,,,,,,,,,,
+,KH0421,QU0406,1,"Chancay, Central Coast","American Museum of Natural History, New York, NY, USA",33,4,0,,,,,,,,,,
+,KH0425,QU0410,1,"Ica Valley, near Callango","American Museum of Natural History, New York, NY, USA",53,5,0,,,,,,,,,,
+,KH0429,QU0414,1,"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)","Musée du quai Branly - Jacques Chirac, Paris, France",23,3,0,,,,,,,,,,
+,KH0430,QU0415,1,"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)","Musée du quai Branly - Jacques Chirac, Paris, France",57,5,0,,,,,,,,,,
+,KH0431,QU0416,1,"Peru, Fundort: Pachacmac","Ethnologisches Museum, Berlin, Germany",96,4,0,,,,,,,,,,
+,KH0432,QU0417,1,Ica,"Ethnologisches Museum, Berlin, Germany",35,4,0,,,,,,,,,,
+,KH0434,QU0419,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",78,8,0,,,,,,,,,,
+,KH0444,QU0429,1,,"Ethnologisches Museum, Berlin, Germany",8,1,0,,,,,,,,,,
+,KH0447,QU0432,1,Pisco,"Ethnologisches Museum, Berlin, Germany",71,10,0,,,,,,,,,,
+,KH0448,QU0433,1,Ica/Pisco,"Ethnologisches Museum, Berlin, Germany",69,6,0,,,,,,,,,,
+,KH0452,QU0437,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",16,5,0,,,,,,,,,,
+,KH0453,QU0438,1,,"Ethnologisches Museum, Berlin, Germany",135,1,0,,,,,,,,,,
+,KH0454,QU0439,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",32,2,0,,,,,,,,,,
+,KH0455,QU0440,1,Ocucaje,"Ethnologisches Museum, Berlin, Germany",86,4,0,,,,,,,,,,
+,KH0456,QU0441,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",62,5,0,,,,,,,,,,
+,KH0457,QU0442,1,Ica,"Ethnologisches Museum, Berlin, Germany",65,4,0,,,,,,,,,,
+,KH0458,QU0443,1,Ica,"Ethnologisches Museum, Berlin, Germany",9,2,0,,,,,,,,,,
+,KH0459,QU0444,1,Ica,"Ethnologisches Museum, Berlin, Germany",10,2,0,,,,,,,,,,
+,KH0462,QU0447,1,,"Ethnologisches Museum, Berlin, Germany",23,2,0,,,,,,,,,,
+,KH0468,QU0453,1,Ica/Pisco,"Ethnologisches Museum, Berlin, Germany",864,80,0,,,,,,,,,,
+,KH0475,QU0460,1,,"Ethnologisches Museum, Berlin, Germany",50,4,0,,,,,,,,,,
+,KH0481,QU0466,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",7,2,0,,,,,,,,,,
+,KH0482,QU0467,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",30,4,0,,,,,,,,,,
+,KH0483,QU0468,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",15,4,0,,,,,,,,,,
+,KH0485,QU0470,1,Pachacamac,"Ethnologisches Museum, Berlin, Germany",14,4,0,,,,,,,,,,
+,KH0486,QU0471,1,Ica,"Ethnologisches Museum, Berlin, Germany",19,4,0,,,,,,,,,,
+,KH0487,QU0472,1,,"GRASSI Museum für Völkerkunde, Leipzig, Germany",30,4,0,,,,,,,,,,
+,KH0488,QU0473,1,,"GRASSI Museum für Völkerkunde, Leipzig, Germany",62,6,0,,,,,,,,,,
+,KH0490,QU0475,1,Pachacamac,"GRASSI Museum für Völkerkunde, Leipzig, Germany",16,4,0,,,,,,,,,,
+,KH0493,QU0478,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",10,3,0,,,,,,,,,,
+,KH0495,QU0480,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",13,1,0,,,,,,,,,,
+,KH0496,QU0481,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",24,2,0,,,,,,,,,,
+,KH0497,QU0482,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",12,2,0,,,,,,,,,,
+,KH0501,QU0486,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",14,5,0,,,,,,,,,,
+,KH0508,QU0493,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",32,4,0,,,,,,,,,,
+,KH0510,QU0495,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",78,29,0,,,,,,,,,,
+,KH0511,QU0496,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",109,27,0,,,,,,,,,,
+,KH0515,QU0500,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",5,1,0,,,,,,,,,,
+,KH0518,QU0503,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",12,1,0,,,,,,,,,,
+,KH0519,QU0504,1,Incahuasi,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",37,6,0,,,,,,,,,,
+,KH0520,QU0505,1,"Huaca San Pedro, Armatambo","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",32,5,0,,,,,,,,,,
+,KH0523,QU0508,1,"Armatambo, Huaca San Pedro","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",14,1,0,,,,,,,,,,
+,KH0524,QU0509,1,"Armatambo, Huaca San Pedro","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",6,1,0,,,,,,,,,,
+,KH0525,QU0510,1,"Armatambo, Huaca San Pedro","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",55,5,0,,,,,,,,,,
+,KH0526,QU0511,1,"Armatambo, Huaca San Pedro","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",29,2,0,,,,,,,,,,
+,KH0528,QU0513,1,"Armatambo, Huaca San Pedro","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",8,2,0,,,,,,,,,,
+,KH0529,QU0514,1,"Armatambo, Huaca San Pedro","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",166,15,0,,,,,,,,,,
+,KH0530,QU0515,1,"Armatambo, Huaca San Pedro","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",51,8,0,,,,,,,,,,
+,KH0531,QU0516,1,"Armatambo, Huaca San Pedro","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",4,1,0,,,,,,,,,,
+,KH0532,QU0517,1,"Armatambo, Huaca San Pedro","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",5,1,0,,,,,,,,,,
+,KH0534,QU0519,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",30,2,0,,,,,,,,,,
+,KH0537,QU0522,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",21,5,0,,,,,,,,,,
+,KH0538,QU0523,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",8,2,0,,,,,,,,,,
+,KH0540,QU0525,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",12,1,0,,,,,,,,,,
+,KH0541,QU0526,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",9,1,0,,,,,,,,,,
+,KH0542,QU0527,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",27,3,0,,,,,,,,,,
+,KH0543,QU0528,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",28,3,0,,,,,,,,,,
+,KH0544,QU0529,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",51,9,0,,,,,,,,,,
+,KH0545,QU0530,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",12,2,0,,,,,,,,,,
+,KH0547,QU0532,1,"Cieneguilla, Valle de Lurin","Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",9,3,0,,,,,,,,,,
+,KH0548,QU0533,1,"Cieneguilla, Valle de Lurin","Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",4,1,0,,,,,,,,,,
+,KH0551,QU0536,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",22,4,0,,,,,,,,,,
+,KH0552,QU0537,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",26,5,0,,,,,,,,,,
+,KH0553,QU0538,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",8,1,0,,,,,,,,,,
+,KH0554,QU0539,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",18,2,0,,,,,,,,,,
+,KH0555,QU0540,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",20,4,0,,,,,,,,,,
+,KH0556,QU0541,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",4,2,0,,,,,,,,,,
+,KH0557,QU0542,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",55,12,0,,,,,,,,,,
+,KH0558,QU0543,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",17,4,0,,,,,,,,,,
+,KH0560,QU0545,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",10,1,0,,,,,,,,,,
+,KH0564,QU0549,1,Pachacamac,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",15,4,0,,,,,,,,,,
+,KH0565,QU0550,1,"Ullujaya, Ocucaje, Ica","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",24,3,0,,,,,,,,,,
+,KH0566,QU0551,1,"Ullujaya, Ocucaje, Ica","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",82,7,0,,,,,,,,,,
+,KH0571,QU0556,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",53,8,0,,,,,,,,,,
+,KH0572,QU0557,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",11,3,0,,,,,,,,,,
+,KH0574,QU0559,1,"Región Sur, Quillagua, Valle de Loa","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",45,9,0,,,,,,,,,,
+,KH0575,QU0560,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",54,10,0,,,,,,,,,,
+,KH0577,QU0562,1,"Armatambo, Lima, Central Coast","Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",29,6,0,,,,,,,,,,
+,KH0578,QU0563,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",8,2,0,,,,,,,,,,
+,KH0579,QU0564,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",7,1,0,,,,,,,,,,
+,KH0584,QU0569,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",50,8,0,,,,,,,,,,
+,KH0585,QU0570,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",19,4,0,,,,,,,,,,
+,KH0588,QU0573,1,,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",32,2,0,,,,,,,,,,
+,KH0589,QU0574,1,,"Dallas Museum of Art, Dallas, TX, USA",32,11,0,,,,,,,,,,
+,KH0591,QU0576,1,,"Dallas Museum of Art, Dallas, TX, USA",39,5,0,,,,,,,,,,
+,KH0592,QU0577,1,,"Dallas Museum of Art, Dallas, TX, USA",58,4,0,,,,,,,,,,
+,KH0593,QU0578,1,,"Dallas Museum of Art, Dallas, TX, USA",57,2,0,,,,,,,,,,
+,KH0594,QU0579,1,,"Dallas Museum of Art, Dallas, TX, USA",18,5,0,,,,,,,,,,
+,KH0595,QU0580,1,,"Dallas Museum of Art, Dallas, TX, USA",89,23,0,,,,,,,,,,
+,KH0596,QU0581,1,,"Dallas Museum of Art, Dallas, TX, USA",21,2,0,,,,,,,,,,
+,KH0597,QU0582,1,,"Dallas Museum of Art, Dallas, TX, USA",159,10,0,,,,,,,,,,
+,KH0598,QU0583,1,,"Dallas Museum of Art, Dallas, TX, USA",45,2,0,,,,,,,,,,
+,KH0599,QU0584,1,,"Dallas Museum of Art, Dallas, TX, USA",119,23,0,,,,,,,,,,

@@ -13,7 +13,7 @@ results/fichas/<KH>.md con:
   - una «Lectura» de 3 líneas que no sobreafirma, con el punto débil de loop/FINDINGS.md.
 Además results/fichas/QU1001.md (el modelo, misma forma) y results/fichas/comparacion_5_6.md
 (5.º KH0408 frente a 6.º KH0321 del ranking por robustez, loop/robustez_iter3.md).
-Exporta las mismas coincidencias a src/coincidencias.json para el visor.
+Exporta las coincidencias para el visor original y para la API de la plataforma.
 
 Las cifras de los ataques (p, p_esp, z) se citan de loop/robustez_iter3.md y FINDINGS F14, F18,
 F20 y F21; las ventanas, sumas y proporciones se calculan aquí con el corpus.
@@ -559,9 +559,12 @@ def main():
         f.write(comparison(bests, by_kh))
     example = next(row for row in coincidencias if row["kh"] == "KH0408")
     example["tramo"]["pruebas"] = window_trace(by_kh["KH0408"]["cords"], bests["KH0408"]["groups"])
-    with open(os.path.join(os.path.dirname(ROOT), "src", "coincidencias.json"), "w", encoding="utf-8") as f:
-        json.dump(coincidencias, f, ensure_ascii=False, indent=2)
-        f.write("\n")
+    repo = os.path.dirname(ROOT)
+    for directory in (("src",), ("plataforma", "datos")):
+        path = os.path.join(repo, *directory, "coincidencias.json")
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(coincidencias, f, ensure_ascii=False, indent=2)
+            f.write("\n")
     print(f"escrito en {os.path.relpath(OUT, ROOT)} en {time.time() - t0:.1f} s")
 
 

@@ -1,0 +1,136 @@
+<!-- Portado de plataforma/glosario.html -->
+<main class="page">
+  <header class="prose">
+    <h1>Glosario del quipu y del proyecto</h1>
+    <p class="lead">Para quien viene de la arqueología pero no ha trabajado con quipus. Va de lo material a lo estadístico: cada término dice qué es y por qué importa en este reto.</p>
+  </header>
+  <p class="ctx"><b>Contexto desde Colombia.</b> No hay quipus arqueológicos conocidos en territorio colombiano. El Tawantinsuyu (el Estado inca) llegó por el norte hasta la frontera de Pasto, en el actual Nariño, y su archivo de quipus está en Perú, Bolivia, Chile y en museos de Europa y Estados Unidos. Lo más cercano en tu práctica es pensar el quipu como un <b>artefacto textil con información codificada</b>: se registra como un textil (fibra, torsión, color) y se lee como un documento contable.</p>
+  <div class="glayout">
+    <aside class="gside">
+      <div class="search">
+        <label for="q">Buscar un término</label>
+        <input id="q" type="search" placeholder="Ej.: subsidiaria, p_esp, waranqa" autocomplete="off">
+        <span class="note" id="qcount" aria-live="polite"></span>
+      </div>
+<nav class="gindex card" aria-label="Secciones del glosario"><h3>Secciones</h3><ol>
+<li><a href="#s-el-objeto">1. El objeto</a> <span class="cnt">10</span></li>
+<li><a href="#s-como-se-leen-los-numeros">2. Cómo se leen los números</a> <span class="cnt">8</span></li>
+<li><a href="#s-color-y-manufactura">3. Color y manufactura</a> <span class="cnt">7</span></li>
+<li><a href="#s-contexto-andino">4. Contexto andino</a> <span class="cnt">12</span></li>
+<li><a href="#s-los-datos">5. Los datos</a> <span class="cnt">8</span></li>
+<li><a href="#s-el-metodo-del-proyecto">6. El método del proyecto</a> <span class="cnt">11</span></li>
+<li><a href="#s-estadistica-en-palabras-simples">7. Estadística, en palabras simples</a> <span class="cnt">12</span></li>
+<li><a href="#s-palabras-que-conviene-evitar-ante-el-jurado">8. Palabras que conviene evitar ante el jurado</a> <span class="cnt">3</span></li>
+</ol></nav>
+    </aside>
+    <div>
+      <p class="empty" id="empty" hidden>Ningún término coincide con la búsqueda.</p>
+<div class="gbody">
+<section class="gsec" id="s-el-objeto"><h2><span class="num">1</span> El objeto</h2>
+<dl>
+<div class="term" id="quipu"><dt><a href="#quipu">Quipu (khipu)</a></dt><dd>Dispositivo andino de registro hecho de cuerdas anudadas. Guardaba sobre todo cuentas (censos, tributo, almacenes) y, según las crónicas, también relatos. No se ha descifrado como escritura. Se conocen unos 700 con datos publicados (registro KH).</dd></div>
+<div class="term" id="cuerda-principal"><dt><a href="#cuerda-principal">Cuerda principal</a></dt><dd>La cuerda horizontal de la que cuelga todo. Casi nunca lleva nudos de valor. A veces termina en un remate o en una borla.</dd></div>
+<div class="term" id="cuerda-colgante"><dt><a href="#cuerda-colgante">Cuerda colgante (pendant)</a></dt><dd>Cuerda que cuelga de la principal hacia abajo. Es la unidad básica de lectura: cada una suele llevar un número. En los datos es el <b>nivel 1</b>.</dd></div>
+<div class="term" id="cuerda-subsidiaria"><dt><a href="#cuerda-subsidiaria">Cuerda subsidiaria</a></dt><dd>Cuerda atada a otra cuerda, no a la principal. Puede haber subsidiarias de subsidiarias (niveles 2, 3, …). Suelen precisar o desglosar el valor de su madre. En Huánuco hay dos: 10 y 20, colgadas de las cuerdas de 150.</dd></div>
+<div class="term" id="cuerda-superior"><dt><a href="#cuerda-superior">Cuerda superior (top cord)</a></dt><dd>Sale de la principal <b>hacia arriba</b>, en sentido contrario a las colgantes. Muchas veces vale la <b>suma</b> de un grupo de colgantes. Código <b>T</b> en los datos. En el reto las sacamos de la firma porque repetían sumas y la inflaban (hallazgo F2).</dd></div>
+<div class="term" id="grupo"><dt><a href="#grupo">Grupo (cluster)</a></dt><dd>Conjunto de colgantes contiguas separadas de las demás por un espacio vacío en la cuerda principal. Es la unidad de organización y de suma. En la ficha de Huánuco hay 7 grupos, y dentro de ellos el autor del modelo distingue 12 categorías de servicio (por ejemplo, el grupo 3 reúne a extractores y tejedores). En los datos: <code>okr_group_id</code>.</dd></div>
+<div class="term" id="espaciado"><dt><a href="#espaciado">Espaciado</a></dt><dd>Distancia en centímetros entre grupos (<code>group_spacing_cm</code>). En la ficha de Huánuco es ilustrativo: el testimonio de 1549 no da medidas.</dd></div>
+<div class="term" id="marcador-lazo-extension"><dt><a href="#marcador-lazo-extension">Marcador, lazo, extensión</a></dt><dd>Elementos atados a la principal que no son colgantes normales: borlas o marcadores (M), nudos de unión (K), colgantes atadas por los dos extremos (PA), extensiones (X). También los excluimos de la firma.</dd></div>
+<div class="term" id="recto-verso"><dt><a href="#recto-verso">Recto / verso</a></dt><dd>Cara por la que la colgante se ata a la principal (el nudo de unión mira hacia adelante o hacia atrás). Algunos investigadores creen que codifica una distinción binaria, como mitades (<i>hanan</i> / <i>hurin</i>).</dd></div>
+<div class="term" id="canuto"><dt><a href="#canuto">Canuto</a></dt><dd>Pequeño tubo o envoltura que agrupa varias cuerdas. Es raro.</dd></div>
+</dl>
+</section>
+<section class="gsec" id="s-como-se-leen-los-numeros"><h2><span class="num">2</span> Cómo se leen los números</h2>
+<dl>
+<div class="term" id="sistema-decimal-posicional"><dt><a href="#sistema-decimal-posicional">Sistema decimal posicional</a></dt><dd>Cada cuerda lleva su número en grupos de nudos a distintas alturas. Lo más cerca de la principal son las potencias mayores: millares, luego centenas, luego decenas. Las unidades van abajo, cerca del extremo libre.</dd></div>
+<div class="term" id="nudo-simple"><dt><a href="#nudo-simple">Nudo simple (S)</a></dt><dd>Nudo de una vuelta. Se usa para decenas, centenas y millares: tres nudos simples a la altura de las centenas = 300.</dd></div>
+<div class="term" id="nudo-largo"><dt><a href="#nudo-largo">Nudo largo (L)</a></dt><dd>Nudo con varias vueltas. Solo va en las unidades: un nudo largo de 7 vueltas = 7.</dd></div>
+<div class="term" id="nudo-en-ocho"><dt><a href="#nudo-en-ocho">Nudo en ocho (E)</a></dt><dd>Forma normal de escribir el 1 en las unidades, porque un nudo largo de una sola vuelta no se distingue de uno simple.</dd></div>
+<div class="term" id="cero"><dt><a href="#cero">Cero</a></dt><dd>Es un espacio vacío en la posición que correspondía. Ojo: una cuerda <b>sin ningún nudo</b> no es necesariamente un cero. Puede ser un dato perdido o una cuerda que no llevaba número. Por eso en todo el proyecto <b>un vacío no es cero</b>.</dd></div>
+<div class="term" id="direccion-del-nudo"><dt><a href="#direccion-del-nudo">Dirección del nudo (S / Z)</a></dt><dd>Hacia qué lado se inclina el eje del nudo. Se registra y algunos piensan que significa algo; no está claro.</dd></div>
+<div class="term" id="relaciones-de-suma"><dt><a href="#relaciones-de-suma">Relaciones de suma</a></dt><dd>Una cuerda (o un grupo) cuyo valor es la suma de otras del mismo quipu o de otro quipu. Marcia y Robert Ascher las documentaron en detalle. Son el indicio más claro de contabilidad.</dd></div>
+<div class="term" id="quipus-pareados-o-match"><dt><a href="#quipus-pareados-o-match">Quipus pareados o «match»</a></dt><dd>Dos quipus que repiten casi los mismos datos, como copias de control. En Incahuasi hay varios pares.</dd></div>
+</dl>
+</section>
+<section class="gsec" id="s-color-y-manufactura"><h2><span class="num">3</span> Color y manufactura</h2>
+<dl>
+<div class="term" id="codigo-de-color-ascher"><dt><a href="#codigo-de-color-ascher">Código de color Ascher</a></dt><dd>Abreviaturas de dos letras con que se registra el color a ojo: W (blanco), AB (marrón claro), MB (marrón medio), KB (marrón oscuro), BL (azul pálido), GG (verde grisáceo), etc. Hay unos 60 códigos. Dependen de quien registra: dos investigadores pueden llamar distinto al mismo color.</dd></div>
+<div class="term" id="familia-de-color"><dt><a href="#familia-de-color">Familia de color</a></dt><dd>Agrupación de códigos parecidos (claros, marrones oscuros, azules…). La usamos para probar si un resultado depende de matices finos de color (hallazgo F20).</dd></div>
+<div class="term" id="jaspeado"><dt><a href="#jaspeado">Jaspeado (<code>:</code>) y torcido (<code>-</code>)</a></dt><dd>Cuerdas con dos colores. Jaspeado: las fibras se hilaron mezcladas (W:KB). Torcido o «barber pole»: dos cabos de distinto color torcidos juntos (W-KB).</dd></div>
+<div class="term" id="fibra"><dt><a href="#fibra">Fibra</a></dt><dd>Algodón o camélido (alpaca, llama; vicuña y guanaco son más raros). Se identifica a ojo o al microscopio. Distinguir especies de camélido exige proteómica, que destruye muestra.</dd></div>
+<div class="term" id="hilado-y-torsion"><dt><a href="#hilado-y-torsion">Hilado y torsión (S / Z)</a></dt><dd>Dirección en que se tuercen las fibras al hilar y luego al plegar los cabos. Lo típico andino es hilado en Z y plegado en S. Se registra en la mayoría de quipus; un 20 % no tiene ese dato.</dd></div>
+<div class="term" id="tenido"><dt><a href="#tenido">Teñido</a></dt><dd>Los colores pueden ser naturales del camélido o tintes: cochinilla (rojos), índigo (azules), <i>Relbunium</i> (rojizos). Para saberlo hace falta análisis químico (HPLC). Solo hay un estudio reciente de tintes en quipus (Milillo et al. 2023, sobre dos quipus wari).</dd></div>
+<div class="term" id="degradacion"><dt><a href="#degradacion">Degradación</a></dt><dd>Decoloración, suciedad y tratamientos de conservación cambian el color observado. Los códigos registran el aspecto actual, no el original.</dd></div>
+</dl>
+</section>
+<section class="gsec" id="s-contexto-andino"><h2><span class="num">4</span> Contexto andino</h2>
+<dl>
+<div class="term" id="quipucamayoc"><dt><a href="#quipucamayoc">Quipucamayoc</a></dt><dd>Especialista que hacía y leía quipus. En la visita de 1549 fueron ellos quienes «leyeron» el quipu ante los españoles.</dd></div>
+<div class="term" id="visita"><dt><a href="#visita">Visita</a></dt><dd>Inspección colonial de una provincia para contar población y tributo. Las respuestas se tomaban a menudo de los quipus locales.</dd></div>
+<div class="term" id="visita-de-huanuco"><dt><a href="#visita-de-huanuco">Visita de Huánuco (1549)</a></dt><dd>La hicieron Juan de Mori y Hernando Alonso Malpartida. Los señores chupaychu declararon, ante escribano e intérprete, los servicios que daban al Inca; el testimonio tiene 23 entradas. Que cada entrada corresponda a una cuerda es la lectura del autor del modelo. La transcribió Marie Helmer (1955–56). No confundir con la visita de Íñigo Ortiz de Zúñiga (1562), que es casa por casa.</dd></div>
+<div class="term" id="chupaychu"><dt><a href="#chupaychu">Chupaychu (chupachos)</a></dt><dd>Grupo étnico de la provincia inca de Huánuco, en la sierra central del Perú.</dd></div>
+<div class="term" id="mit-a"><dt><a href="#mit-a">Mit'a</a></dt><dd>Trabajo debido al Estado inca. El testimonio de Huánuco habla de contingentes fijos («a la continua»; «si se moría alguno daban otro»), no de turnos rotativos, así que conviene usar el término con cautela. El quipu de Huánuco sería un registro de cómo se repartía ese trabajo.</dd></div>
+<div class="term" id="waranqa"><dt><a href="#waranqa">Waranqa</a></dt><dd>Agrupación nominal de mil unidades domésticas (hogares, no trabajadores) en la administración inca. Los chupaychu tenían cuatro. La idea de un total de 4.000 viene de ahí: el testimonio no lo da, pero la reconstrucción lo usa (el oro, «3 de cada 100», se fija en 120, que es el 3 % de 4.000).</dd></div>
+<div class="term" id="yanacona-mitmaq"><dt><a href="#yanacona-mitmaq">Yanacona, mitmaq (mitimaes)</a></dt><dd>Yanacona: servidor permanente, sacado de su comunidad. Mitmaq: colono trasladado por el Estado a otra región. En el testimonio de Huánuco solo los 150 «para yanaconas de Guaynacaba» se nombran así; las guardias del cuerpo de Topa Inca y de Chachapoyas y Quito se rotulan «yanaconas» y «mitmas» en la lectura del autor del modelo.</dd></div>
+<div class="term" id="genero"><dt><a href="#genero">Género (del modelo)</a></dt><dd>Término de las bases del reto: la clase hipotética de quipus que se parecerían al de Huánuco en su organización. No es un género documentado por la arqueología; es lo que se pone a prueba.</dd></div>
+<div class="term" id="cumbi"><dt><a href="#cumbi">Cumbi</a></dt><dd>Tejido fino, de prestigio, producido para el Estado. En Huánuco hay 400 personas «para hacer cumbi».</dd></div>
+<div class="term" id="tambo"><dt><a href="#tambo">Tambo</a></dt><dd>Posada y depósito estatal en los caminos incas.</dd></div>
+<div class="term" id="incahuasi"><dt><a href="#incahuasi">Incahuasi</a></dt><dd>Centro administrativo inca en el valle de Cañete, con depósitos. Sus quipus, hallados entre maní, ají y frijol, son cuentas de almacén (Urton y Chu). De ahí sale KH0494, uno de nuestros candidatos.</dd></div>
+<div class="term" id="puruchuco-pachacamac-santa"><dt><a href="#puruchuco-pachacamac-santa">Puruchuco, Pachacamac, Santa</a></dt><dd>Otros conjuntos importantes. Puruchuco: jerarquía contable (Urton y Brezine). Pachacamac: santuario costero con muchos quipus. Santa: quipus coloniales ligados a documentos de tributo (Medrano y Urton).</dd></div>
+<div class="term" id="horizonte-tardio"><dt><a href="#horizonte-tardio">Horizonte Tardío</a></dt><dd>Período del dominio inca, entre c. 1450 y 1532.</dd></div>
+</dl>
+</section>
+<section class="gsec" id="s-los-datos"><h2><span class="num">5</span> Los datos</h2>
+<dl>
+<div class="term" id="open-khipu-repository"><dt><a href="#open-khipu-repository">Open Khipu Repository (OKR)</a></dt><dd>Base de datos abierta de quipus, heredera de la base de Harvard (Urton y Brezine). Registra cuerda por cuerda y nudo por nudo.</dd></div>
+<div class="term" id="open-quipu"><dt><a href="#open-quipu">Open Quipu</a></dt><dd>Versión curada del OKR que dio la organización: el corpus oficial del reto. Tres ediciones: Small (una tabla simple), Medium (600 fichas y 52.706 cuerdas, la que usamos) y Large (todas las tablas originales y las medidas).</dd></div>
+<div class="term" id="ficha"><dt><a href="#ficha">Ficha</a></dt><dd>Registro de un quipu. Un mismo quipu físico puede tener varias fichas.</dd></div>
+<div class="term" id="codigo-qu"><dt><a href="#codigo-qu">Código QU</a></dt><dd>Identificador de inventario de Open Quipu (QU0001…).</dd></div>
+<div class="term" id="codigo-kh"><dt><a href="#codigo-kh">Código KH</a></dt><dd>Identificador estable del OKR (KH0001…). Un QU puede reunir varios KH; por eso trabajamos por KH.</dd></div>
+<div class="term" id="qu1001"><dt><a href="#qu1001">QU1001</a></dt><dd>La ficha de referencia del reto: la reconstrucción moderna de Alejo Rojas del quipu de Huánuco de 1549. No es un quipu arqueológico. Tiene 26 colgantes y 2 subsidiarias en 7 grupos. Estatal (800 + 700) + 500 = 2.000; local (800 + 580) + 500 = 1.880. Sus colores son elecciones de la reconstrucción.</dd></div>
+<div class="term" id="registrador"><dt><a href="#registrador">Registrador</a></dt><dd>Quien documentó el quipu (prefijo del alias: AS = Ascher, UR = Urton/base de Harvard). Cada uno usó su propio vocabulario de colores.</dd></div>
+<div class="term" id="value-status"><dt><a href="#value-status"><code>value_status</code></a></dt><dd>Si el valor de una cuerda se pudo calcular: «available» (disponible), «no_knots» (sin nudos) y otros. Solo «available» cuenta como número.</dd></div>
+</dl>
+</section>
+<section class="gsec" id="s-el-metodo-del-proyecto"><h2><span class="num">6</span> El método del proyecto</h2>
+<dl>
+<div class="term" id="firma"><dt><a href="#firma">Firma</a></dt><dd>La regla con que medimos cuánto se parece un quipu a Huánuco. Busca seis grupos seguidos cuyas sumas tengan las proporciones del modelo (800 : 700 : 800 : 580 : 500 : 500) y suma rasgos de patrón y de color. Da un <b>puntaje</b> de 0 a 1. Esta es la firma v2; la v3 mide el parecido con una razón de verosimilitud.</dd></div>
+<div class="term" id="ventana"><dt><a href="#ventana">Ventana</a></dt><dd>El tramo de grupos contiguos del quipu donde la firma encaja mejor.</dd></div>
+<div class="term" id="categoria"><dt><a href="#categoria">Categoría</a></dt><dd>En la firma, cada uno de los 6 grupos del modelo que se suman, con su rótulo (albañiles y agricultores, yanaconas y mitmas, extractores y tejedores…); los rótulos y la división estatal/local son del autor del modelo. Un grupo «coincide» si su proporción queda a ±5 puntos de la del modelo. El protocolo del modelo distingue además 12 categorías dentro de los grupos, que la firma no compara (ver Método, «Grupos y categorías»).</dd></div>
+<div class="term" id="registro-evaluable"><dt><a href="#registro-evaluable">Registro evaluable</a></dt><dd>Ficha que tiene al menos una ventana completa: 6 grupos o más, sin valores vacíos en los grupos que se suman. En la firma v2, solo 103 de 584 lo son; en v3, 242, y en v3.1, 328, porque la alineación flexible y la imputación de vacíos dejan entrar más registros.</dd></div>
+<div class="term" id="candidato-condicional"><dt><a href="#candidato-condicional">Candidato condicional</a></dt><dd>Quipu que supera varias pruebas pero no todas. Lo presentamos con su punto débil a la vista.</dd></div>
+<div class="term" id="razon-de-verosimilitud"><dt><a href="#razon-de-verosimilitud">Razón de verosimilitud (LR)</a></dt><dd>Puntaje de la firma v3: cuánto más probable es el quipu si siguiera la gramática de Huánuco que si fuera un quipu típico del corpus. Cada rasgo aporta según lo raro que es, sin pesos puestos a mano.</dd></div>
+<div class="term" id="modelo-de-fondo"><dt><a href="#modelo-de-fondo">Modelo de fondo</a></dt><dd>Descripción de cómo es un quipu típico del propio corpus (valores, tamaños de grupo, colores, vacíos). Se ajusta con los museos de un pliegue y se usa en los del otro, para que un registro nunca se compare con su propio museo.</dd></div>
+<div class="term" id="variante"><dt><a href="#variante">Variante documental</a></dt><dd>Una de las 24 lecturas del modelo que permite el material oficial: plata, sal y oro con sus cifras alternativas, y el grupo 5 presente o ausente. La original de QU1001 es una más.</dd></div>
+<div class="term" id="alineacion-flexible"><dt><a href="#alineacion-flexible">Alineación flexible</a></dt><dd>En v3, un grupo del modelo puede caer en uno, dos o tres grupos registrados seguidos. Tolera que distintos registradores partan o unan grupos.</dd></div>
+<div class="term" id="preregistro"><dt><a href="#preregistro">Preregistro</a></dt><dd>Texto con el modelo, las pruebas y los criterios de éxito escrito antes de correr sobre el corpus. Si un criterio falla, se informa como resultado. Lo que se cambia después (v3.1) se declara como corrección posterior.</dd></div>
+<div class="term" id="consenso"><dt><a href="#consenso">Consenso</a></dt><dd>Regla para juntar métodos: un quipu entra si está entre los diez primeros de al menos 3 de 4 familias (alineamiento global, por atributos, v2 y v3). Ninguno lo cumple.</dd></div>
+</dl>
+</section>
+<section class="gsec" id="s-estadistica-en-palabras-simples"><h2><span class="num">7</span> Estadística, en palabras simples</h2>
+<dl>
+<div class="term" id="mezcla"><dt><a href="#mezcla">Mezcla (permutación)</a></dt><dd>Reordenar al azar las cuerdas dentro del mismo quipu, sin cambiar sus valores ni colores. Si el puntaje real casi nunca lo alcanzan las mezclas, el orden importa.</dd></div>
+<div class="term" id="p"><dt><a href="#p">p</a></dt><dd>De cada 100 mezclas, cuántas igualan o superan el puntaje real. p = 0,01 significa que el azar del propio quipu lo alcanza 1 de cada 100 veces. Por convención, menos de 0,05 se toma como «no es casualidad».</dd></div>
+<div class="term" id="p-condicional"><dt><a href="#p-condicional">p condicional</a></dt><dd>El mismo p, pero contando solo las mezclas que se pueden puntuar. Corregir esto bajó los validados de 35 a 13.</dd></div>
+<div class="term" id="comparaciones-multiples"><dt><a href="#comparaciones-multiples">Comparaciones múltiples (BH, q)</a></dt><dd>Si pruebas 90 quipus, unos 4 o 5 saldrán con p &lt; 0,05 por pura suerte. La corrección de Benjamini-Hochberg da un <b>q</b> que tiene eso en cuenta. Usamos q &lt; 0,1.</dd></div>
+<div class="term" id="modelo-nulo"><dt><a href="#modelo-nulo">Modelo nulo</a></dt><dd>Lo que esperaríamos si no hubiera nada: aquí, las mezclas.</dd></div>
+<div class="term" id="control-negativo"><dt><a href="#control-negativo">Control negativo (modelos falsos)</a></dt><dd>Correr el mismo método con modelos inventados, con las mismas sumas en otro orden. Si los falsos rinden igual que Huánuco, la coincidencia no es propia de Huánuco.</dd></div>
+<div class="term" id="p-esp"><dt><a href="#p-esp">p_esp (especificidad)</a></dt><dd>De los 179 modelos falsos, qué parte iguala o supera a Huánuco en ese quipu. Menos de 0,05 significa que Huánuco encaja mejor que casi cualquier reordenamiento.</dd></div>
+<div class="term" id="control-positivo"><dt><a href="#control-positivo">Control positivo</a></dt><dd>Probar el método con casos donde ya sabemos la respuesta: los quipus administrativos conocidos deberían puntuar más. No pasó.</dd></div>
+<div class="term" id="ataque"><dt><a href="#ataque">Ataque</a></dt><dd>Una prueba que intenta romper un resultado: leer el quipu al revés, cambiar los pesos, agrupar los colores, mezclar grupos enteros. La matriz de ataques junta 8.</dd></div>
+<div class="term" id="esceptico"><dt><a href="#esceptico">Escéptico (en el loop)</a></dt><dd>El rol de subagente que intentaba romper cada hallazgo antes de aceptarlo.</dd></div>
+<div class="term" id="huanuco-plantado"><dt><a href="#huanuco-plantado">Huánuco plantado</a></dt><dd>Copia dañada del modelo (otra escala, ruido, vacíos, grupos fusionados) metida dentro de un quipu real. Si el método no la encuentra, tampoco encontraría un Huánuco real igual de dañado. Mide la sensibilidad.</dd></div>
+<div class="term" id="multiverso"><dt><a href="#multiverso">Multiverso</a></dt><dd>Correr el método con todas las combinaciones razonables de decisiones (κ, color sí o no, variantes, cierres): 288 universos. Un candidato estable aparece en la mayoría.</dd></div>
+</dl>
+</section>
+<section class="gsec" id="s-palabras-que-conviene-evitar-ante-el-jurado"><h2><span class="num">8</span> Palabras que conviene evitar ante el jurado</h2>
+<dl>
+<div class="term avoid" id="evitar-1"><dt>«Desciframos» o «traducimos»</dt><dd>no se descifró nada.</dd></div>
+<div class="term avoid" id="evitar-2"><dt>«Registra lo mismo que Huánuco»</dt><dd>solo hay estructuras numéricas compatibles.</dd></div>
+<div class="term avoid" id="evitar-3"><dt>«Prueba»</dt><dd>hablamos de evidencia y de pruebas estadísticas, con sus límites.</dd></div>
+</dl>
+</section>
+</div>
+    </div>
+  </div>
+</main>

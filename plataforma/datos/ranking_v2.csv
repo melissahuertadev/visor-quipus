@@ -1,0 +1,585 @@
+puesto,registro,quipu_id,kh,procedencia,cuerdas_nivel1,estado,puntaje_firma,estructura,patrones,color,disposicion,estatal,local,p_mezcla,q_bh,puntaje_secuencia,p_secuencia,escala_secuencia
+1,QU0007#1,QU0007,KH0008,,136,evaluado,0.6959,0.593,0.602,0.997,modelo,182,197,0.0066,0.1087,0.1846,0.048,0.1
+2,QU0342#1,QU0342,KH0358,Paracas,145,evaluado,0.6875,0.609,0.632,0.901,modelo,1322,1471,0.0419,0.3241,0.0769,0.476,0.1
+3,QU0120#1,QU0120,KH0123,Ica,287,evaluado,0.6785,0.681,0.631,0.721,modelo,1662,1412,0.0343,0.3241,0.0923,0.619,1.0
+4,QU0521#1,QU0521,KH0536,Pachacamac,13,evaluado,0.6741,0.807,0.554,0.527,modelo,45,31,0.0379,0.3241,0.0385,1.000,0.1
+5,QU0465#1,QU0465,KH0480,Pachacamac,72,evaluado,0.6667,0.563,0.614,0.926,modelo,145,114,0.0072,0.1087,0.0923,0.333,0.1
+6,QU0164#1,QU0164,KH0168,Ica,80,evaluado,0.6549,0.616,0.577,0.811,modelo,2293,2638,0.0257,0.3241,0.0615,0.571,0.1
+7,QU0308#1,QU0308,KH0321,,146,evaluado,0.6410,0.552,0.727,0.733,contigua,14528,15895,0.0045,0.1018,0.0615,0.619,1.0
+8,QU0392#1,QU0392,KH0408,"Ica Valley, near Callango",41,evaluado,0.6385,0.700,0.626,0.527,modelo,83,64,0.0020,0.0599,0.1692,0.381,0.1
+9,QU0428#1,QU0428,KH0443,,21,evaluado,0.6311,0.467,0.778,0.813,modelo,50,53,0.0446,0.3241,0.0615,0.905,0.1
+10,QU0479#1,QU0479,KH0494,Incahuasi,41,evaluado,0.6182,0.621,0.471,0.761,modelo,1267,726,0.0020,0.0599,0.1000,0.048,0.1
+11,QU0128#1,QU0128,KH0131,Ica,11,evaluado,0.6109,0.742,0.383,0.577,modelo,13,11,0.0020,0.0599,0.0538,0.333,0.1
+12,QU0078#1,QU0078,KH0081,"Monte de Cacatilla, Valle de Nazca",215,evaluado,0.6002,0.509,0.483,0.899,contigua,4609,6335,0.0468,0.3241,0.0692,0.619,0.1
+13,QU0492#1,QU0492,KH0507,Incahuasi,158,evaluado,0.5737,0.609,0.544,0.533,modelo,3426,3166,0.0298,0.3241,0.0923,0.524,1.0
+14,QU0568#1,QU0568,KH0583,,40,evaluado,0.7326,0.664,0.842,0.761,modelo,140,140,0.3453,0.8879,0.1231,0.857,1.0
+15,QU0565#1,QU0565,KH0580,foothills of Cerro Solar,20,evaluado,0.6815,0.683,0.834,0.527,modelo,38,30,0.5309,0.9405,0.0385,1.000,0.1
+16,QU0260#1,QU0260,KH0267,,85,evaluado,0.6756,0.555,0.686,0.906,contigua,92,42,0.1058,0.5289,0.0615,1.000,0.1
+17,QU0369#1,QU0369,KH0385,Acari,32,evaluado,0.6538,0.501,0.688,0.926,modelo,681,779,0.3892,0.8994,0.0538,0.905,1.0
+18,QU0299#1,QU0299,KH0312,Huaquerones,13,evaluado,0.6460,0.793,0.471,0.527,contigua,11,11,0.6128,0.9880,0.1846,0.286,0.1
+19,QU0427#1,QU0427,KH0442,,29,evaluado,0.6373,0.597,0.658,0.698,modelo,33,54,0.4534,0.8994,0.0692,0.762,0.1
+20,QU0490#1,QU0490,KH0505,Incahuasi,128,evaluado,0.6366,0.578,0.655,0.736,contigua,47854,72589,0.2367,0.8090,0.0538,0.429,10.0
+21,QU0450#1,QU0450,KH0465,Pisco,73,evaluado,0.6329,0.593,0.673,0.673,modelo,233,350,0.1860,0.7611,0.0769,0.619,1.0
+22,QU0180#1,QU0180,KH0185,,18,evaluado,0.6304,0.558,0.620,0.786,modelo,254,143,0.2517,0.8090,0.0462,1.000,1.0
+23,QU0343#1,QU0343,KH0359,Paracas,149,evaluado,0.6300,0.584,0.451,0.901,contigua,1411,1379,0.2216,0.8090,0.0846,0.619,1.0
+24,QU0098#1,QU0098,KH0101,Huacho,87,evaluado,0.6266,0.703,0.617,0.483,modelo,46,45,0.4511,0.8994,0.1692,0.048,0.1
+25,QU0168#1,QU0168,KH0172,Pachacamac,64,evaluado,0.6254,0.716,0.512,0.558,modelo,240,240,0.8902,0.9880,0.1077,0.476,1.0
+26,QU0006#1,QU0006,KH0007,,36,evaluado,0.6215,0.604,0.655,0.624,contigua,343,374,0.2435,0.8090,0.0769,0.286,0.1
+27,QU0148#1,QU0148,KH0152,Nazca,180,evaluado,0.6211,0.617,0.685,0.566,modelo,1251,938,0.0870,0.4987,0.1231,0.048,0.1
+28,QU0152#1,QU0152,KH0156,Nazca,180,evaluado,0.6179,0.614,0.710,0.533,modelo,631,745,0.0938,0.4987,0.1077,0.524,0.1
+29,QU0035#1,QU0035,KH0036,,18,evaluado,0.6087,0.604,0.637,0.589,modelo,58,49,0.6687,0.9880,0.0385,0.190,0.1
+30,QU0212#1,QU0212,KH0218,probably Central Coast Late Period,37,evaluado,0.6080,0.619,0.662,0.533,modelo,232,240,0.6607,0.9880,0.1154,0.048,0.1
+31,QU0183#1,QU0183,KH0188,Ica,23,evaluado,0.6064,0.583,0.519,0.741,modelo,157,102,0.9381,0.9880,0.1077,0.190,0.1
+32,QU0171#1,QU0171,KH0175,Between Ica and Pisco,35,evaluado,0.6053,0.504,0.620,0.794,modelo,130,206,0.2794,0.8383,0.1769,0.048,0.1
+33,QU0138#1,QU0138,KH0141,Ica,93,evaluado,0.6025,0.567,0.778,0.497,modelo,535,534,0.9361,0.9880,0.1231,0.524,0.1
+34,QU0226#1,QU0226,KH0232,,65,evaluado,0.6023,0.588,0.693,0.539,modelo,101,82,0.5569,0.9638,0.1462,0.286,0.1
+35,QU0489#1,QU0489,KH0504,Incahuasi,103,evaluado,0.5969,0.615,0.364,0.794,contigua,2416,2532,0.3298,0.8824,0.0462,0.952,10.0
+36,QU0270#1,QU0270,KH0278,"Pueblo Libre, Lima, Peru",45,evaluado,0.5958,0.686,0.500,0.511,modelo,35,61,0.4597,0.8994,0.0538,0.810,0.1
+37,QU0567#1,QU0567,KH0582,,34,evaluado,0.5927,0.700,0.538,0.433,modelo,45,45,0.7126,0.9880,0.0385,1.000,0.1
+38,QU0087#1,QU0087,KH0090,,33,evaluado,0.5926,0.610,0.418,0.733,modelo,47,41,0.2308,0.8090,0.0615,0.286,0.1
+39,QU0160#1,QU0160,KH0164,Ocucaje,20,evaluado,0.5925,0.628,0.463,0.651,contigua,2187,2022,0.2914,0.8460,0.0462,0.524,10.0
+40,QU0161#1,QU0161,KH0165,Ocucaje,112,evaluado,0.5923,0.609,0.594,0.558,modelo,18607,18155,0.5320,0.9405,0.0615,0.381,1.0
+41,QU0502#1,QU0502,KH0517,Incahuasi,297,evaluado,0.5900,0.575,0.309,0.901,modelo,8625,5947,0.0942,0.4987,0.1000,0.048,10.0
+42,QU0547#1,QU0547,KH0562,Pachacamac,107,evaluado,0.5898,0.591,0.538,0.639,modelo,12475,15634,0.2500,0.8090,0.0692,0.333,1.0
+43,QU0488#1,QU0488,KH0503,Incahuasi,79,evaluado,0.5874,0.634,0.315,0.766,modelo,998,876,0.7206,0.9880,0.0769,0.810,0.1
+44,QU0076#1,QU0076,KH0079,,147,evaluado,0.5857,0.673,0.330,0.667,modelo,128,153,0.7645,0.9880,0.3000,0.048,0.1
+45,QU0310#1,QU0310,KH0323,Santa,288,evaluado,0.5837,0.586,0.403,0.761,modelo,49,48,0.3036,0.8538,0.0462,1.000,0.1
+46,QU0101#1,QU0101,KH0104,,89,evaluado,0.5825,0.597,0.467,0.669,modelo,92,165,0.0751,0.4829,0.1231,0.190,0.1
+47,QU0499#1,QU0499,KH0514,Incahuasi,112,evaluado,0.5821,0.590,0.642,0.506,contigua,14654,18406,0.9661,0.9880,0.0538,0.381,10.0
+48,QU0057#1,QU0057,KH0058,,81,evaluado,0.5811,0.584,0.596,0.560,modelo,762,785,0.7209,0.9880,0.0769,0.619,0.1
+49,QU0156#1,QU0156,KH0160,Pachacamac,60,evaluado,0.5795,0.611,0.539,0.558,modelo,1603,1755,0.2619,0.8126,0.0692,0.952,1.0
+50,QU0229#1,QU0229,KH0235,Nazca,27,evaluado,0.5786,0.493,0.652,0.676,modelo,16,91,0.7485,0.9880,0.0385,0.524,0.1
+51,QU0041#1,QU0041,KH0042,Pachacamac,108,evaluado,0.5783,0.418,0.667,0.811,modelo,319,610,0.3333,0.8824,0.1615,0.095,0.1
+52,QU0370#1,QU0370,KH0386,Donation from the collection Belli,46,evaluado,0.5765,0.579,0.480,0.667,modelo,4480,1584,0.1396,0.6284,0.0385,1.000,1.0
+53,QU0261#1,QU0261,KH0268,"Playa Miller #6, Arica, Chile",7,evaluado,0.5754,0.668,0.438,0.527,modelo,10,8,0.4431,0.8994,0.0308,1.000,0.1
+54,QU0228#1,QU0228,KH0234,,20,evaluado,0.5752,0.584,0.599,0.533,modelo,106,82,0.3812,0.8994,0.0692,0.381,0.1
+55,QU0159#1,QU0159,KH0163,Ocucaje,18,evaluado,0.5737,0.616,0.536,0.527,contigua,216,236,0.1836,0.7611,0.0923,0.095,1.0
+56,QU0153#1,QU0153,KH0157,Ica,20,evaluado,0.5672,0.700,0.341,0.527,contigua,131,133,0.4411,0.8994,0.0769,0.095,0.1
+57,QU0072#1,QU0072,KH0073,,16,evaluado,0.5665,0.624,0.535,0.483,modelo,60,55,0.9308,0.9880,0.0846,0.048,0.1
+58,QU0249#1,QU0249,KH0256,Leymebamba,22,evaluado,0.5624,0.461,0.649,0.679,contigua,10326,10454,0.4531,0.8994,0.0462,0.476,1.0
+59,QU0109#1,QU0109,KH0112,Pachacamac,48,evaluado,0.5593,0.616,0.471,0.533,modelo,3401,3828,1.0000,1.0000,0.0692,0.333,10.0
+60,QU0250#1,QU0250,KH0257,Leymebamba,133,evaluado,0.5570,0.410,0.686,0.722,contigua,76,47,0.4126,0.8994,0.0462,0.905,0.1
+61,QU0269#1,QU0269,KH0277,"Pueblo Libre, Lima, Peru",43,evaluado,0.5566,0.511,0.586,0.619,modelo,164,312,0.5329,0.9405,0.0308,1.000,0.1
+62,QU0004#1,QU0004,KH0005,,18,evaluado,0.5563,0.496,0.707,0.527,contigua,3258,1115,0.6028,0.9880,0.0462,0.667,0.1
+63,QU0184#1,QU0184,KH0189,Pachacamac,32,evaluado,0.5530,0.507,0.697,0.501,modelo,6223,3568,0.8363,0.9880,0.0769,0.381,1.0
+64,QU0058#1,QU0058,KH0059,,52,evaluado,0.5519,0.517,0.609,0.564,modelo,93,52,0.7212,0.9880,0.0769,0.952,0.1
+65,QU0329#1,QU0329,KH0343,,25,evaluado,0.5507,0.542,0.455,0.664,modelo,48,17,0.7964,0.9880,0.0692,0.714,0.1
+66,QU0239#1,QU0239,KH0246,Leymebamba,157,evaluado,0.5493,0.664,0.327,0.542,modelo,337,298,0.6460,0.9880,0.0769,1.000,0.1
+67,QU0246#1,QU0246,KH0253,Leymebamba,84,evaluado,0.5447,0.565,0.366,0.683,modelo,178,104,0.4566,0.8994,0.0615,0.762,0.1
+68,QU0051#1,QU0051,KH0052,,32,evaluado,0.5426,0.554,0.617,0.444,contigua,294,346,0.9317,0.9880,0.0385,1.000,1.0
+69,QU0474#1,QU0474,KH0489,Pachacamac,55,evaluado,0.5403,0.459,0.623,0.620,modelo,72,175,0.6383,0.9880,0.1000,0.429,0.1
+70,QU0186#1,QU0186,KH0191,Between Ica and Pisco,13,evaluado,0.5392,0.589,0.497,0.483,modelo,68,42,0.5250,0.9405,0.0462,0.476,0.1
+71,QU0552#1,QU0552,KH0567,"Costa Central, Huacho",26,evaluado,0.5366,0.463,0.622,0.598,contigua,3494,1092,0.9222,0.9880,0.1385,0.095,1.0
+72,QU0296#1,QU0296,KH0309,Huaquerones,61,evaluado,0.5352,0.559,0.545,0.478,modelo,126,100,0.9182,0.9880,0.1231,0.238,0.1
+73,QU0491#1,QU0491,KH0506,Incahuasi,273,evaluado,0.5341,0.505,0.478,0.648,modelo,9891,10517,0.6950,0.9880,0.0692,0.476,0.1
+74,QU0193#1,QU0193,KH0198,,41,evaluado,0.5331,0.565,0.557,0.444,modelo,3450,1772,0.6728,0.9880,0.0692,0.714,10.0
+75,QU0181#1,QU0181,KH0186,,30,evaluado,0.5296,0.613,0.367,0.524,modelo,27,34,0.7893,0.9880,0.1000,0.667,0.1
+76,QU0476#1,QU0476,KH0491,Incahuasi,84,evaluado,0.5291,0.590,0.410,0.527,contigua,756,838,0.1176,0.5573,0.0462,1.000,0.1
+77,QU0445#1,QU0445,KH0460,Ica,44,evaluado,0.5199,0.504,0.404,0.667,modelo,92,81,0.5000,0.9405,0.0769,0.810,0.1
+78,QU0196#1,QU0196,KH0202,,9,evaluado,0.5159,0.530,0.383,0.621,modelo,40,27,0.8962,0.9880,0.0538,0.714,0.1
+79,QU0477#1,QU0477,KH0492,Incahuasi,118,evaluado,0.5139,0.589,0.335,0.544,modelo,2661,1752,0.6771,0.9880,0.0462,0.571,1.0
+80,QU0155#1,QU0155,KH0159,Ica,30,evaluado,0.5115,0.490,0.491,0.575,contigua,241200,119720,0.9301,0.9880,0.0231,1.000,1.0
+81,QU0055#1,QU0055,KH0056,,40,evaluado,0.5096,0.453,0.487,0.646,modelo,195,133,0.4595,0.8994,0.0692,0.476,0.1
+82,QU0407#1,QU0407,KH0422,,21,evaluado,0.5092,0.498,0.512,0.528,modelo,28,274,0.8916,0.9880,0.0462,0.381,0.1
+83,QU0037#1,QU0037,KH0038,,25,evaluado,0.4881,0.564,0.342,0.483,modelo,14,16,0.7598,0.9880,0.0462,0.476,1.0
+84,QU0231#1,QU0231,KH0238,Leymebamba,69,evaluado,0.4877,0.435,0.609,0.472,modelo,29206,4963,0.8942,0.9880,0.0538,0.571,0.1
+85,QU0100#1,QU0100,KH0103,Peru,56,evaluado,0.4857,0.534,0.347,0.527,modelo,6269,6273,0.9940,1.0000,0.2154,0.048,1.0
+86,QU0309#1,QU0309,KH0322,,107,evaluado,0.4689,0.398,0.544,0.536,modelo,293,190,0.9483,0.9880,0.0769,0.476,0.1
+87,QU0298#1,QU0298,KH0311,Huaquerones,66,evaluado,0.4449,0.315,0.430,0.719,modelo,6,247,0.9150,0.9880,0.0231,1.000,1.0
+88,QU0448#1,QU0448,KH0463,Pachacamac,36,evaluado,0.4427,0.433,0.436,0.469,modelo,188,644,0.9551,0.9880,0.0462,0.667,0.1
+89,QU0506#1,QU0506,KH0521,"Huaca San Pedro, Armatambo",183,evaluado,0.4378,0.188,0.703,0.672,modelo,45830,208,0.7583,0.9880,0.2000,0.048,10.0
+90,QU0464#1,QU0464,KH0479,Pachacamac,28,evaluado,0.4093,0.433,0.290,0.481,modelo,283,81,0.9372,0.9880,0.0769,0.429,0.1
+91,QU0236#1,QU0236,KH0243,Leymebamba,45,mezclas insuficientes,0.6753,0.703,0.348,0.948,modelo,13,14,,,0.0077,1.000,0.1
+92,QU0267#1,QU0267,KH0275,,120,mezclas insuficientes,0.6662,0.700,0.504,0.761,modelo,53,53,,,0.0615,0.619,0.1
+93,QU0451#1,QU0451,KH0466,Ica,189,mezclas insuficientes,0.6435,0.601,0.648,0.725,modelo,1371,1003,,,0.1077,0.048,1.0
+94,QU0431#1,QU0431,KH0446,Pachacamac,148,mezclas insuficientes,0.6303,0.616,0.836,0.453,modelo,844,615,,,0.0692,0.571,0.1
+95,QU0553#1,QU0553,KH0568,,30,mezclas insuficientes,0.6207,0.560,0.742,0.621,modelo,6,15,,,0.0077,1.000,0.1
+96,QU0501#1,QU0501,KH0516,Incahuasi,150,mezclas insuficientes,0.6047,0.564,0.504,0.786,modelo,686,697,,,0.0923,0.714,0.1
+97,QU0426#1,QU0426,KH0441,,113,mezclas insuficientes,0.6025,0.608,0.595,0.598,contigua,436,742,,,0.0769,0.619,0.1
+98,QU0240#1,QU0240,KH0247,Leymebamba,176,mezclas insuficientes,0.5967,0.621,0.652,0.493,modelo,60228,45356,,,0.0615,0.190,1.0
+99,QU0032#1,QU0032,KH0033,,54,mezclas insuficientes,0.5926,0.555,0.500,0.761,contigua,879,695,,,0.0615,0.619,0.1
+100,QU0077#1,QU0077,KH0080,,140,mezclas insuficientes,0.5502,0.583,0.390,0.646,modelo,452,325,,,0.0538,0.238,0.1
+101,QU0265#1,QU0265,KH0273,,43,mezclas insuficientes,0.5191,0.610,0.404,0.451,contigua,117,133,,,0.1231,0.095,0.1
+102,QU0027#1,QU0027,KH0028,,105,mezclas insuficientes,0.4865,0.401,0.477,0.667,contigua,491,119,,,0.2769,0.048,0.1
+103,QU0105#1,QU0105,KH0108,Pachacamac,146,mezclas insuficientes,0.4752,0.441,0.488,0.531,contigua,909,4803,,,0.0923,0.429,0.1
+,QU0001#1,QU0001,KH0002,,12,menos de 6 grupos,,,,,,,,,,0.0769,0.810,0.1
+,QU0002#1,QU0002,KH0003,,6,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0003#1,QU0003,KH0004,,6,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0005#1,QU0005,KH0006,,40,grupos con valores vacíos,,,,,,,,,,0.0462,0.429,0.1
+,QU0008#1,QU0008,KH0009,,225,grupos con valores vacíos,,,,,,,,,,0.0462,0.952,1.0
+,QU0009#1,QU0009,KH0010,,28,menos de 6 grupos,,,,,,,,,,0.0462,0.905,1.0
+,QU0010#1,QU0010,KH0011,,23,grupos con valores vacíos,,,,,,,,,,0.0923,0.571,0.1
+,QU0011#1,QU0011,KH0012,,15,menos de 6 grupos,,,,,,,,,,0.0538,0.190,1.0
+,QU0012#1,QU0012,KH0013,,85,grupos con valores vacíos,,,,,,,,,,0.0538,0.524,0.1
+,QU0013#1,QU0013,KH0014,,89,grupos con valores vacíos,,,,,,,,,,0.1538,0.190,0.1
+,QU0014#1,QU0014,KH0015,,42,menos de 6 grupos,,,,,,,,,,0.0538,0.190,0.1
+,QU0015#1,QU0015,KH0016,,12,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0016#1,QU0016,KH0017,,7,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0017#1,QU0017,KH0018,,20,menos de 6 grupos,,,,,,,,,,0.0462,0.762,0.1
+,QU0018#1,QU0018,KH0019,,9,menos de 6 grupos,,,,,,,,,,0.0154,1.000,1.0
+,QU0019#1,QU0019,KH0020,,9,menos de 6 grupos,,,,,,,,,,0.0154,1.000,1.0
+,QU0020#1,QU0020,KH0021,,10,menos de 6 grupos,,,,,,,,,,0.0769,0.238,1.0
+,QU0021#1,QU0021,KH0022,,53,grupos con valores vacíos,,,,,,,,,,0.0769,0.476,0.1
+,QU0023#1,QU0023,KH0024,,7,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0024#1,QU0024,KH0025,,3,menos de 6 grupos,,,,,,,,,,0.0077,1.000,1.0
+,QU0025#1,QU0025,KH0026,,2,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0026#1,QU0026,KH0027,,54,grupos con valores vacíos,,,,,,,,,,0.1077,0.143,0.1
+,QU0028#1,QU0028,KH0029,,19,menos de 6 grupos,,,,,,,,,,0.1385,0.095,0.1
+,QU0029#1,QU0029,KH0030,,49,grupos con valores vacíos,,,,,,,,,,0.1231,0.048,1.0
+,QU0030#1,QU0030,KH0031,Aankoop,87,grupos con valores vacíos,,,,,,,,,,0.0769,0.190,1.0
+,QU0031#1,QU0031,KH0032,"La puntilla, between Paracas and Pisco",21,menos de 6 grupos,,,,,,,,,,0.0615,0.762,0.1
+,QU0033#1,QU0033,KH0034,Nazca,410,grupos con valores vacíos,,,,,,,,,,0.0615,0.190,0.1
+,QU0034#1,QU0034,KH0035,,12,menos de 6 grupos,,,,,,,,,,0.0538,0.333,0.1
+,QU0036#1,QU0036,KH0037,,15,grupos con valores vacíos,,,,,,,,,,0.0077,1.000,0.1
+,QU0038#1,QU0038,KH0039,,4,menos de 6 grupos,,,,,,,,,,0.0231,1.000,0.1
+,QU0039#1,QU0039,KH0040,,21,menos de 6 grupos,,,,,,,,,,0.1077,0.952,0.1
+,QU0040#1,QU0040,KH0041,,9,menos de 6 grupos,,,,,,,,,,0.0231,1.000,1.0
+,QU0042#1,QU0042,KH0043,,16,menos de 6 grupos,,,,,,,,,,0.0154,1.000,0.1
+,QU0043#1,QU0043,KH0044,,4,menos de 6 grupos,,,,,,,,,,0.0231,1.000,0.1
+,QU0044#1,QU0044,KH0045,,8,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0045#1,QU0045,KH0046,,37,grupos con valores vacíos,,,,,,,,,,0.0538,0.571,0.1
+,QU0046#1,QU0046,KH0047,"Maranga, Huaca 1",74,grupos con valores vacíos,,,,,,,,,,0.1231,0.095,0.1
+,QU0047#1,QU0047,KH0048,,78,grupos con valores vacíos,,,,,,,,,,0.0615,0.667,1.0
+,QU0048#1,QU0048,KH0049,Costa Sur,108,grupos con valores vacíos,,,,,,,,,,0.0692,0.190,10.0
+,QU0049#1,QU0049,KH0050,,36,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,0.1
+,QU0050#1,QU0050,KH0051,,27,menos de 6 grupos,,,,,,,,,,0.1077,0.048,1.0
+,QU0052#1,QU0052,KH0053,,11,menos de 6 grupos,,,,,,,,,,0.0231,1.000,1.0
+,QU0053#1,QU0053,KH0054,,27,menos de 6 grupos,,,,,,,,,,0.1154,0.238,0.1
+,QU0054#1,QU0054,KH0055,,87,grupos con valores vacíos,,,,,,,,,,0.0615,0.810,0.1
+,QU0056#1,QU0056,KH0057,,79,grupos con valores vacíos,,,,,,,,,,0.0615,0.762,0.1
+,QU0059#1,QU0059,KH0060,,61,menos de 6 grupos,,,,,,,,,,0.0769,0.190,0.1
+,QU0060#1,QU0060,KH0061,,313,grupos con valores vacíos,,,,,,,,,,0.0462,0.952,1.0
+,QU0061#1,QU0061,KH0062,Hacienda Ullujalla y Callengo,30,menos de 6 grupos,,,,,,,,,,0.0615,0.810,0.1
+,QU0062#1,QU0062,KH0063,Hacienda Ullujalla y Callengo,20,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0063#1,QU0063,KH0064,Hacienda Ullujalla y Callengo,20,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0064#1,QU0064,KH0065,Hacienda Ullujalla y Callengo,21,menos de 6 grupos,,,,,,,,,,0.0615,0.619,0.1
+,QU0065#1,QU0065,KH0066,Hacienda Ullujalla y Callengo,3,menos de 6 grupos,,,,,,,,,,0.0231,1.000,10.0
+,QU0066#1,QU0066,KH0067,,8,menos de 6 grupos,,,,,,,,,,0.0231,1.000,10.0
+,QU0067#1,QU0067,KH0068,,508,grupos con valores vacíos,,,,,,,,,,0.0615,0.714,0.1
+,QU0068#1,QU0068,KH0069,,38,grupos con valores vacíos,,,,,,,,,,0.0154,1.000,10.0
+,QU0069#1,QU0069,KH0070,,8,menos de 6 grupos,,,,,,,,,,0.0154,1.000,0.1
+,QU0070#1,QU0070,KH0071,,15,menos de 6 grupos,,,,,,,,,,0.0846,0.381,0.1
+,QU0071#1,QU0071,KH0072,,8,menos de 6 grupos,,,,,,,,,,0.0615,0.333,0.1
+,QU0073#1,QU0073,KH0074,,9,menos de 6 grupos,,,,,,,,,,0.0385,0.476,1.0
+,QU0073#2,QU0073,KH0075,,24,menos de 6 grupos,,,,,,,,,,0.0769,0.524,0.1
+,QU0074#1,QU0074,KH0076,,7,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0075#1,QU0075,KH0077,,5,menos de 6 grupos,,,,,,,,,,0.0385,0.048,1.0
+,QU0075#2,QU0075,KH0078,,5,menos de 6 grupos,,,,,,,,,,0.0154,1.000,0.1
+,QU0079#1,QU0079,KH0082,Lluta Valley,1404,grupos con valores vacíos,,,,,,,,,,0.0769,0.762,0.1
+,QU0080#1,QU0080,KH0083,Mollepampa,88,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,1.0
+,QU0081#1,QU0081,KH0084,,251,grupos con valores vacíos,,,,,,,,,,0.0462,0.048,0.1
+,QU0083#1,QU0083,KH0086,"Rancho San Juan, Ica Valley",25,menos de 6 grupos,,,,,,,,,,0.0462,0.190,1.0
+,QU0084#1,QU0084,KH0087,,93,grupos con valores vacíos,,,,,,,,,,0.1154,0.238,0.1
+,QU0085#1,QU0085,KH0088,Pachacamac,181,grupos con valores vacíos,,,,,,,,,,0.0692,0.143,0.1
+,QU0086#1,QU0086,KH0089,,15,menos de 6 grupos,,,,,,,,,,0.0692,0.857,0.1
+,QU0088#1,QU0088,KH0091,"Hacienda Copara, Nazca",27,grupos con valores vacíos,,,,,,,,,,0.1154,0.333,0.1
+,QU0089#1,QU0089,KH0092,,74,grupos con valores vacíos,,,,,,,,,,0.1538,0.048,0.1
+,QU0090#1,QU0090,KH0093,,16,menos de 6 grupos,,,,,,,,,,0.0769,0.524,0.1
+,QU0091#1,QU0091,KH0094,,5,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0092#1,QU0092,KH0095,,6,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0093#1,QU0093,KH0096,,3,menos de 6 grupos,,,,,,,,,,0.0154,1.000,0.1
+,QU0094#1,QU0094,KH0097,,318,grupos con valores vacíos,,,,,,,,,,0.0769,0.857,1.0
+,QU0095#1,QU0095,KH0098,,42,menos de 6 grupos,,,,,,,,,,0.0462,0.143,0.1
+,QU0096#1,QU0096,KH0099,Huacho,45,menos de 6 grupos,,,,,,,,,,0.0385,0.905,0.1
+,QU0097#1,QU0097,KH0100,Peru,89,menos de 6 grupos,,,,,,,,,,0.1077,0.476,0.1
+,QU0099#1,QU0099,KH0102,Peru,27,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,1.0
+,QU0102#1,QU0102,KH0105,Peru,56,grupos con valores vacíos,,,,,,,,,,0.2154,0.095,0.1
+,QU0103#1,QU0103,KH0106,,70,grupos con valores vacíos,,,,,,,,,,0.1077,0.619,0.1
+,QU0104#1,QU0104,KH0107,Peru,6,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0106#1,QU0106,KH0109,Pachacamac,66,grupos con valores vacíos,,,,,,,,,,0.1077,0.095,0.1
+,QU0107#1,QU0107,KH0110,Pachacamac,64,menos de 6 grupos,,,,,,,,,,0.0385,0.143,0.1
+,QU0108#1,QU0108,KH0111,Between Ica and Pisco,80,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,1.0
+,QU0110#1,QU0110,KH0113,Ica,66,grupos con valores vacíos,,,,,,,,,,0.1385,0.143,0.1
+,QU0111#1,QU0111,KH0114,Pachacamac,9,menos de 6 grupos,,,,,,,,,,0.0692,0.429,1.0
+,QU0112#1,QU0112,KH0115,Pachacamac,16,menos de 6 grupos,,,,,,,,,,0.0923,0.048,1.0
+,QU0113#1,QU0113,KH0116,Pachacamac,18,menos de 6 grupos,,,,,,,,,,0.1231,0.190,1.0
+,QU0114#1,QU0114,KH0117,Ica,43,menos de 6 grupos,,,,,,,,,,0.0462,0.619,1.0
+,QU0115#1,QU0115,KH0118,Pachacamac,21,menos de 6 grupos,,,,,,,,,,0.0615,0.238,10.0
+,QU0116#1,QU0116,KH0119,Ica,12,menos de 6 grupos,,,,,,,,,,0.0385,0.952,0.1
+,QU0117#1,QU0117,KH0120,Marquez,49,grupos con valores vacíos,,,,,,,,,,0.0615,0.286,1.0
+,QU0118#1,QU0118,KH0121,Marquez,26,menos de 6 grupos,,,,,,,,,,0.0615,0.667,1.0
+,QU0119#1,QU0119,KH0122,Between Ica and Pisco,34,grupos con valores vacíos,,,,,,,,,,0.0692,0.143,0.1
+,QU0121#1,QU0121,KH0124,Pachacamac,20,menos de 6 grupos,,,,,,,,,,0.0615,0.857,0.1
+,QU0122#1,QU0122,KH0125,Pachacamac,7,menos de 6 grupos,,,,,,,,,,0.0615,0.476,1.0
+,QU0123#1,QU0123,KH0126,Pachacamac,39,grupos con valores vacíos,,,,,,,,,,0.0000,1.000,
+,QU0124#1,QU0124,KH0127,Between Ica and Pisco,161,grupos con valores vacíos,,,,,,,,,,0.1154,0.333,1.0
+,QU0125#1,QU0125,KH0128,Between Ica and Pisco,339,menos de 6 grupos,,,,,,,,,,0.1231,0.048,0.1
+,QU0126#1,QU0126,KH0129,Ica,48,grupos con valores vacíos,,,,,,,,,,0.0462,0.571,1.0
+,QU0127#1,QU0127,KH0130,Ica,13,menos de 6 grupos,,,,,,,,,,0.0231,1.000,1.0
+,QU0129#1,QU0129,KH0132,Pachacamac,15,menos de 6 grupos,,,,,,,,,,0.0923,0.190,10.0
+,QU0130#1,QU0130,KH0133,Pachacamac,7,menos de 6 grupos,,,,,,,,,,0.0154,1.000,10.0
+,QU0131#1,QU0131,KH0134,Ica,32,menos de 6 grupos,,,,,,,,,,0.0308,0.524,10.0
+,QU0132#1,QU0132,KH0135,Pachacamac,280,grupos con valores vacíos,,,,,,,,,,0.0923,0.048,0.1
+,QU0133#1,QU0133,KH0136,Lima,6,menos de 6 grupos,,,,,,,,,,0.0308,1.000,1.0
+,QU0134#1,QU0134,KH0137,Ica,70,grupos con valores vacíos,,,,,,,,,,0.0615,0.524,1.0
+,QU0135#1,QU0135,KH0138,Marquez,34,grupos con valores vacíos,,,,,,,,,,0.0923,0.238,0.1
+,QU0136#1,QU0136,KH0139,Marquez,23,menos de 6 grupos,,,,,,,,,,0.0615,0.238,10.0
+,QU0137#1,QU0137,KH0140,Pachacamac,16,menos de 6 grupos,,,,,,,,,,0.0385,0.905,10.0
+,QU0139#1,QU0139,KH0142,Nazca,6,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0140#1,QU0140,KH0143,Nazca,269,grupos con valores vacíos,,,,,,,,,,0.1538,0.048,0.1
+,QU0141#1,QU0141,KH0144,Ica,14,menos de 6 grupos,,,,,,,,,,0.0538,0.714,10.0
+,QU0142#1,QU0142,KH0145,near Lima,16,menos de 6 grupos,,,,,,,,,,0.0923,0.095,0.1
+,QU0143#1,QU0143,KH0147,Pachacamac,146,grupos con valores vacíos,,,,,,,,,,0.1154,0.143,0.1
+,QU0144#1,QU0144,KH0148,Marquez,11,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0145#1,QU0145,KH0149,Marquez,45,grupos con valores vacíos,,,,,,,,,,0.0769,0.524,0.1
+,QU0146#1,QU0146,KH0150,Pachacamac,13,grupos con valores vacíos,,,,,,,,,,0.0538,0.238,0.1
+,QU0147#1,QU0147,KH0151,Ica,22,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0149#1,QU0149,KH0153,Chuquitanta,4,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0150#1,QU0150,KH0154,Ica,35,menos de 6 grupos,,,,,,,,,,0.0769,0.714,1.0
+,QU0151#1,QU0151,KH0155,Pachacamac,12,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0154#1,QU0154,KH0158,Ica,12,menos de 6 grupos,,,,,,,,,,0.0615,0.571,0.1
+,QU0157#1,QU0157,KH0161,Pachacamac,88,grupos con valores vacíos,,,,,,,,,,0.0769,0.143,0.1
+,QU0158#1,QU0158,KH0162,Ica,108,menos de 6 grupos,,,,,,,,,,0.0769,0.857,0.1
+,QU0162#1,QU0162,KH0166,Ica,27,menos de 6 grupos,,,,,,,,,,0.0462,0.429,1.0
+,QU0163#1,QU0163,KH0167,Pachacamac,23,menos de 6 grupos,,,,,,,,,,0.0615,0.143,0.1
+,QU0165#1,QU0165,KH0169,,21,menos de 6 grupos,,,,,,,,,,0.1000,0.476,0.1
+,QU0166#1,QU0166,KH0170,near Lima,3,menos de 6 grupos,,,,,,,,,,0.0154,1.000,0.1
+,QU0167#1,QU0167,KH0171,near Lima,6,menos de 6 grupos,,,,,,,,,,0.0538,0.524,0.1
+,QU0169#1,QU0169,KH0173,,18,menos de 6 grupos,,,,,,,,,,0.0615,0.143,0.1
+,QU0170#1,QU0170,KH0174,Pachacamac,18,menos de 6 grupos,,,,,,,,,,0.0385,0.048,0.1
+,QU0172#1,QU0172,KH0176,Between Ica and Pisco,23,menos de 6 grupos,,,,,,,,,,0.0846,0.238,0.1
+,QU0173#1,QU0173,KH0177,Ica,8,menos de 6 grupos,,,,,,,,,,0.0615,0.286,0.1
+,QU0174#1,QU0174,KH0178,Ica,16,menos de 6 grupos,,,,,,,,,,0.0769,0.095,0.1
+,QU0174#2,QU0174,KH0179,Ica,5,menos de 6 grupos,,,,,,,,,,0.0154,1.000,1.0
+,QU0175#1,QU0175,KH0180,Pachacamac,26,menos de 6 grupos,,,,,,,,,,0.0692,0.238,0.1
+,QU0176#1,QU0176,KH0181,Ica,22,menos de 6 grupos,,,,,,,,,,0.0538,0.429,0.1
+,QU0177#1,QU0177,KH0182,Pachacamac,19,grupos con valores vacíos,,,,,,,,,,0.0538,0.095,0.1
+,QU0178#1,QU0178,KH0183,Ica,222,grupos con valores vacíos,,,,,,,,,,0.0769,0.238,0.1
+,QU0179#1,QU0179,KH0184,Pachacamac,9,menos de 6 grupos,,,,,,,,,,0.0308,0.857,1.0
+,QU0182#1,QU0182,KH0187,Pachacamac,100,grupos con valores vacíos,,,,,,,,,,0.0615,0.238,1.0
+,QU0185#1,QU0185,KH0190,Between Ica and Pisco,13,menos de 6 grupos,,,,,,,,,,0.0769,0.333,0.1
+,QU0187#1,QU0187,KH0192,Pachacamac,224,grupos con valores vacíos,,,,,,,,,,0.0692,0.857,0.1
+,QU0188#1,QU0188,KH0193,Nazca,219,grupos con valores vacíos,,,,,,,,,,0.0615,0.857,1.0
+,QU0189#1,QU0189,KH0194,near Lima,12,menos de 6 grupos,,,,,,,,,,0.0308,1.000,1.0
+,QU0190#1,QU0190,KH0195,near Lima,29,grupos con valores vacíos,,,,,,,,,,0.0615,0.238,0.1
+,QU0191#1,QU0191,KH0196,Ica,27,grupos con valores vacíos,,,,,,,,,,0.0385,0.524,10.0
+,QU0192#1,QU0192,KH0197,Ica,27,menos de 6 grupos,,,,,,,,,,0.0462,0.476,1.0
+,QU0194#1,QU0194,KH0199,,5,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0195#1,QU0195,KH0201,,4,menos de 6 grupos,,,,,,,,,,0.0462,0.667,0.1
+,QU0197#1,QU0197,KH0203,,23,menos de 6 grupos,,,,,,,,,,0.0385,1.000,1.0
+,QU0198#1,QU0198,KH0204,,32,grupos con valores vacíos,,,,,,,,,,0.0308,1.000,0.1
+,QU0199#1,QU0199,KH0205,Pachacamac,3,menos de 6 grupos,,,,,,,,,,0.0154,1.000,1.0
+,QU0200#1,QU0200,KH0206,Pachacamac,12,menos de 6 grupos,,,,,,,,,,0.0385,0.238,1.0
+,QU0201#1,QU0201,KH0207,Pachacamac,23,menos de 6 grupos,,,,,,,,,,0.0692,0.619,0.1
+,QU0202#1,QU0202,KH0208,Ica,101,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0203#1,QU0203,KH0209,Ica,7,menos de 6 grupos,,,,,,,,,,0.0154,1.000,0.1
+,QU0204#1,QU0204,KH0210,Ica,10,menos de 6 grupos,,,,,,,,,,0.0385,0.524,0.1
+,QU0205#1,QU0205,KH0211,Ica,8,menos de 6 grupos,,,,,,,,,,0.0462,0.619,0.1
+,QU0206#1,QU0206,KH0212,Ica,2,menos de 6 grupos,,,,,,,,,,0.0308,1.000,1.0
+,QU0207#1,QU0207,KH0213,Ica,1,menos de 6 grupos,,,,,,,,,,0.0308,1.000,1.0
+,QU0208#1,QU0208,KH0214,Ica,5,menos de 6 grupos,,,,,,,,,,0.0538,0.190,1.0
+,QU0209#1,QU0209,KH0215,Ica,9,menos de 6 grupos,,,,,,,,,,0.0231,1.000,1.0
+,QU0210#1,QU0210,KH0216,,19,menos de 6 grupos,,,,,,,,,,0.2923,0.905,0.1
+,QU0211#1,QU0211,KH0217,,73,grupos con valores vacíos,,,,,,,,,,0.0769,0.333,1.0
+,QU0213#1,QU0213,KH0219,Ica,10,menos de 6 grupos,,,,,,,,,,0.0462,0.952,0.1
+,QU0214#1,QU0214,KH0220,,30,grupos con valores vacíos,,,,,,,,,,0.0692,0.095,0.1
+,QU0215#1,QU0215,KH0221,,37,grupos con valores vacíos,,,,,,,,,,0.1000,0.143,0.1
+,QU0216#1,QU0216,KH0222,Ica,11,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0217#1,QU0217,KH0223,,9,menos de 6 grupos,,,,,,,,,,0.0692,0.524,0.1
+,QU0218#1,QU0218,KH0224,,29,menos de 6 grupos,,,,,,,,,,0.0538,0.286,0.1
+,QU0219#1,QU0219,KH0225,,195,grupos con valores vacíos,,,,,,,,,,0.0538,0.286,0.1
+,QU0220#1,QU0220,KH0226,,17,menos de 6 grupos,,,,,,,,,,0.0385,0.095,0.1
+,QU0221#1,QU0221,KH0227,,14,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0222#1,QU0222,KH0228,"Huaura Valley, near Lima, on Santa Rosalia Hacienda",168,grupos con valores vacíos,,,,,,,,,,0.1769,0.048,0.1
+,QU0223#1,QU0223,KH0229,,56,grupos con valores vacíos,,,,,,,,,,0.0615,0.095,1.0
+,QU0224#1,QU0224,KH0230,,30,menos de 6 grupos,,,,,,,,,,0.0692,0.667,0.1
+,QU0225#1,QU0225,KH0231,,50,menos de 6 grupos,,,,,,,,,,0.1231,0.190,0.1
+,QU0227#1,QU0227,KH0233,,18,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0229#2,QU0229,KH0236,Nazca,2,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0230#1,QU0230,KH0237,Leymebamba,388,grupos con valores vacíos,,,,,,,,,,0.0615,0.476,0.1
+,QU0232#1,QU0232,KH0239,Leymebamba,279,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,0.1
+,QU0233#1,QU0233,KH0240,Leymebamba,441,grupos con valores vacíos,,,,,,,,,,0.0615,0.857,0.1
+,QU0234#1,QU0234,KH0241,Leymebamba,47,menos de 6 grupos,,,,,,,,,,0.0462,0.952,0.1
+,QU0235#1,QU0235,KH0242,Leymebamba,539,grupos con valores vacíos,,,,,,,,,,0.0692,0.571,0.1
+,QU0237#1,QU0237,KH0244,Leymebamba,6,menos de 6 grupos,,,,,,,,,,0.0615,0.524,1.0
+,QU0238#1,QU0238,KH0245,Leymebamba,143,grupos con valores vacíos,,,,,,,,,,0.0462,0.905,0.1
+,QU0241#1,QU0241,KH0248,Leymebamba,45,grupos con valores vacíos,,,,,,,,,,0.0692,0.524,0.1
+,QU0242#1,QU0242,KH0249,Leymebamba,22,menos de 6 grupos,,,,,,,,,,0.0615,0.190,0.1
+,QU0243#1,QU0243,KH0250,Leymebamba,20,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,0.1
+,QU0244#1,QU0244,KH0251,Leymebamba,62,grupos con valores vacíos,,,,,,,,,,0.0615,0.190,1.0
+,QU0245#1,QU0245,KH0252,Leymebamba,220,menos de 6 grupos,,,,,,,,,,0.0769,0.571,0.1
+,QU0247#1,QU0247,KH0254,Leymebamba,27,menos de 6 grupos,,,,,,,,,,0.0692,0.333,0.1
+,QU0248#1,QU0248,KH0255,Leymebamba,13,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0251#1,QU0251,KH0258,Leymebamba,3,menos de 6 grupos,,,,,,,,,,0.0231,0.714,0.1
+,QU0252#1,QU0252,KH0259,Atarco,10,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0253#1,QU0253,KH0260,Atarco,10,menos de 6 grupos,,,,,,,,,,0.0077,1.000,0.1
+,QU0254#1,QU0254,KH0261,,46,grupos con valores vacíos,,,,,,,,,,0.0692,0.476,0.1
+,QU0255#1,QU0255,KH0262,Atarco,14,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0256#1,QU0256,KH0263,Atarco,74,grupos con valores vacíos,,,,,,,,,,0.0846,0.048,0.1
+,QU0257#1,QU0257,KH0264,Atarco,35,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,0.1
+,QU0258#1,QU0258,KH0265,,38,grupos con valores vacíos,,,,,,,,,,0.0692,0.238,0.1
+,QU0259#1,QU0259,KH0266,,7,menos de 6 grupos,,,,,,,,,,0.0385,0.524,1.0
+,QU0262#1,QU0262,KH0269,,164,grupos con valores vacíos,,,,,,,,,,0.1000,0.238,0.1
+,QU0263#1,QU0263,KH0270,,38,menos de 6 grupos,,,,,,,,,,0.0846,0.190,0.1
+,QU0264#1,QU0264,KH0272,Nazca,33,menos de 6 grupos,,,,,,,,,,0.0538,0.048,0.1
+,QU0266#1,QU0266,KH0274,,25,grupos con valores vacíos,,,,,,,,,,0.1077,0.286,0.1
+,QU0268#1,QU0268,KH0276,"Pueblo Libre, Lima, Peru",75,grupos con valores vacíos,,,,,,,,,,0.0231,1.000,1.0
+,QU0271#1,QU0271,KH0279,,238,grupos con valores vacíos,,,,,,,,,,0.1077,0.048,0.1
+,QU0272#1,QU0272,KH0283,,49,menos de 6 grupos,,,,,,,,,,0.0462,0.333,10.0
+,QU0273#1,QU0273,KH0284,,36,menos de 6 grupos,,,,,,,,,,0.0846,0.286,0.1
+,QU0274#1,QU0274,KH0285,,61,menos de 6 grupos,,,,,,,,,,0.0615,0.952,0.1
+,QU0275#1,QU0275,KH0286,,72,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0276#1,QU0276,KH0287,,70,menos de 6 grupos,,,,,,,,,,0.0769,0.762,0.1
+,QU0277#1,QU0277,KH0290,,28,menos de 6 grupos,,,,,,,,,,0.1231,0.143,0.1
+,QU0278#1,QU0278,KH0291,,38,grupos con valores vacíos,,,,,,,,,,0.0846,0.619,0.1
+,QU0279#1,QU0279,KH0292,,24,menos de 6 grupos,,,,,,,,,,0.1000,0.238,0.1
+,QU0280#1,QU0280,KH0293,Atarco,21,menos de 6 grupos,,,,,,,,,,0.0615,0.095,0.1
+,QU0281#1,QU0281,KH0294,"Playa Miller #6, Arica, Chile",58,grupos con valores vacíos,,,,,,,,,,0.0308,1.000,0.1
+,QU0282#1,QU0282,KH0295,,48,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,0.1
+,QU0283#1,QU0283,KH0296,,133,grupos con valores vacíos,,,,,,,,,,0.0923,0.571,0.1
+,QU0284#1,QU0284,KH0297,Huaquerones,112,grupos con valores vacíos,,,,,,,,,,0.0308,1.000,0.1
+,QU0285#1,QU0285,KH0298,Huaquerones,41,grupos con valores vacíos,,,,,,,,,,0.0615,0.238,1.0
+,QU0286#1,QU0286,KH0299,Huaquerones,22,grupos con valores vacíos,,,,,,,,,,0.0615,0.619,0.1
+,QU0287#1,QU0287,KH0300,Puruchuco,111,grupos con valores vacíos,,,,,,,,,,0.0538,0.381,0.1
+,QU0288#1,QU0288,KH0301,Huaquerones,71,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,1.0
+,QU0289#1,QU0289,KH0302,Huaquerones,6,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0290#1,QU0290,KH0303,Huaquerones,32,grupos con valores vacíos,,,,,,,,,,0.0462,0.810,0.1
+,QU0291#1,QU0291,KH0304,Huaquerones,32,menos de 6 grupos,,,,,,,,,,0.0385,0.714,0.1
+,QU0292#1,QU0292,KH0305,Puruchuco,73,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,1.0
+,QU0293#1,QU0293,KH0306,Huaquerones,32,menos de 6 grupos,,,,,,,,,,0.0615,0.048,0.1
+,QU0294#1,QU0294,KH0307,Huaquerones,26,grupos con valores vacíos,,,,,,,,,,0.0000,1.000,
+,QU0295#1,QU0295,KH0308,Huaquerones,26,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0297#1,QU0297,KH0310,Puruchuco,69,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,0.1
+,QU0300#1,QU0300,KH0313,Huaquerones,24,menos de 6 grupos,,,,,,,,,,0.0769,0.381,0.1
+,QU0301#1,QU0301,KH0314,Puruchuco,12,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,0.1
+,QU0302#1,QU0302,KH0315,Huaquerones,11,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0303#1,QU0303,KH0316,Huaquerones,30,grupos con valores vacíos,,,,,,,,,,0.0846,0.143,0.1
+,QU0304#1,QU0304,KH0317,Huaquerones,14,grupos con valores vacíos,,,,,,,,,,0.0154,1.000,0.1
+,QU0305#1,QU0305,KH0318,Huaquerones,6,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0306#1,QU0306,KH0319,Huaquerones,44,grupos con valores vacíos,,,,,,,,,,0.0000,1.000,
+,QU0307#1,QU0307,KH0320,"Playa Miller #6, Arica, Chile",6,grupos con valores vacíos,,,,,,,,,,0.0000,1.000,
+,QU0311#1,QU0311,KH0324,Santa,54,menos de 6 grupos,,,,,,,,,,0.0615,0.619,0.1
+,QU0312#1,QU0312,KH0325,Santa,204,grupos con valores vacíos,,,,,,,,,,0.2231,0.190,0.1
+,QU0313#1,QU0313,KH0326,Santa,108,menos de 6 grupos,,,,,,,,,,0.0692,0.524,0.1
+,QU0314#1,QU0314,KH0327,Santa,90,menos de 6 grupos,,,,,,,,,,0.1385,0.333,0.1
+,QU0315#1,QU0315,KH0328,Santa,60,menos de 6 grupos,,,,,,,,,,0.0692,0.286,0.1
+,QU0316#1,QU0316,KH0329,,223,grupos con valores vacíos,,,,,,,,,,0.0462,0.571,0.1
+,QU0317#1,QU0317,KH0330,,25,grupos con valores vacíos,,,,,,,,,,0.0538,0.429,1.0
+,QU0318#1,QU0318,KH0331,,26,grupos con valores vacíos,,,,,,,,,,0.0615,0.476,0.1
+,QU0319#1,QU0319,KH0332,,4,menos de 6 grupos,,,,,,,,,,0.0231,1.000,0.1
+,QU0320#1,QU0320,KH0333,,80,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,0.1
+,QU0321#1,QU0321,KH0334,,5,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0322#1,QU0322,KH0335,,4,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0323#1,QU0323,KH0336,,4,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0324#1,QU0324,KH0337,,3,menos de 6 grupos,,,,,,,,,,0.0231,1.000,0.1
+,QU0325#1,QU0325,KH0338,,63,grupos con valores vacíos,,,,,,,,,,0.0846,0.286,0.1
+,QU0326#1,QU0326,KH0340,,16,menos de 6 grupos,,,,,,,,,,0.0692,0.143,0.1
+,QU0327#1,QU0327,KH0341,,4,menos de 6 grupos,,,,,,,,,,0.0231,1.000,1.0
+,QU0328#1,QU0328,KH0342,,7,menos de 6 grupos,,,,,,,,,,0.0462,0.381,0.1
+,QU0330#1,QU0330,KH0344,,7,menos de 6 grupos,,,,,,,,,,0.0231,1.000,10.0
+,QU0331#1,QU0331,KH0345,,10,menos de 6 grupos,,,,,,,,,,0.0308,1.000,1.0
+,QU0332#1,QU0332,KH0347,,149,grupos con valores vacíos,,,,,,,,,,0.0923,0.048,0.1
+,QU0333#1,QU0333,KH0349,Nazca,332,grupos con valores vacíos,,,,,,,,,,0.1154,0.190,0.1
+,QU0334#1,QU0334,KH0350,Nazca,219,grupos con valores vacíos,,,,,,,,,,0.0923,0.333,0.1
+,QU0335#1,QU0335,KH0351,Pachacamac,28,menos de 6 grupos,,,,,,,,,,0.0385,1.000,1.0
+,QU0336#1,QU0336,KH0352,,80,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,0.1
+,QU0337#1,QU0337,KH0353,,22,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0338#1,QU0338,KH0354,Paracas,13,grupos con valores vacíos,,,,,,,,,,0.0462,0.429,0.1
+,QU0339#1,QU0339,KH0355,Paracas,11,menos de 6 grupos,,,,,,,,,,0.0077,1.000,0.1
+,QU0340#1,QU0340,KH0356,Paracas,9,grupos con valores vacíos,,,,,,,,,,0.0154,1.000,0.1
+,QU0341#1,QU0341,KH0357,Paracas,24,grupos con valores vacíos,,,,,,,,,,0.0538,0.762,0.1
+,QU0344#1,QU0344,KH0360,Huacho,69,grupos con valores vacíos,,,,,,,,,,0.1154,0.286,0.1
+,QU0345#1,QU0345,KH0361,Nazca,23,menos de 6 grupos,,,,,,,,,,0.0615,0.238,0.1
+,QU0346#1,QU0346,KH0362,Nazca,72,menos de 6 grupos,,,,,,,,,,0.0615,0.190,10.0
+,QU0347#1,QU0347,KH0363,Pachacamac,59,grupos con valores vacíos,,,,,,,,,,0.2231,0.190,0.1
+,QU0348#1,QU0348,KH0364,Pachacamac,43,menos de 6 grupos,,,,,,,,,,0.0462,0.143,0.1
+,QU0349#1,QU0349,KH0365,Paracas,8,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0350#1,QU0350,KH0366,,22,menos de 6 grupos,,,,,,,,,,0.0231,1.000,1.0
+,QU0351#1,QU0351,KH0367,,41,grupos con valores vacíos,,,,,,,,,,0.0769,0.190,0.1
+,QU0352#1,QU0352,KH0368,,14,menos de 6 grupos,,,,,,,,,,0.0385,0.190,0.1
+,QU0353#1,QU0353,KH0369,"Playa Miller #6, Arica, Chile",56,menos de 6 grupos,,,,,,,,,,0.0615,0.762,1.0
+,QU0354#1,QU0354,KH0370,Lluta Valley,55,grupos con valores vacíos,,,,,,,,,,0.0615,0.810,0.1
+,QU0355#1,QU0355,KH0371,Lluta Valley,64,grupos con valores vacíos,,,,,,,,,,0.0692,0.238,0.1
+,QU0356#1,QU0356,KH0372,Lluta Valley,59,grupos con valores vacíos,,,,,,,,,,0.0462,1.000,0.1
+,QU0357#1,QU0357,KH0373,"Playa Miller #6, Arica, Chile",9,menos de 6 grupos,,,,,,,,,,0.0846,0.381,0.1
+,QU0358#1,QU0358,KH0374,"Chancay, Central Coast",12,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0359#1,QU0359,KH0375,"Chancay, Central Coast",5,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0360#1,QU0360,KH0376,"Chancay, Central Coast",2,menos de 6 grupos,,,,,,,,,,0.0308,0.524,1.0
+,QU0361#1,QU0361,KH0377,"Chancay, Central Coast",20,menos de 6 grupos,,,,,,,,,,0.1308,0.095,0.1
+,QU0362#1,QU0362,KH0378,Cuzco,22,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0363#1,QU0363,KH0379,Valle de Ica Hacienda Callango Ocucaje,102,grupos con valores vacíos,,,,,,,,,,0.0692,0.095,0.1
+,QU0364#1,QU0364,KH0380,Valle de Ica Hacienda Callango Ocucaje,38,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0365#1,QU0365,KH0381,,24,menos de 6 grupos,,,,,,,,,,0.0385,1.000,1.0
+,QU0366#1,QU0366,KH0382,Valle de Ica Hacienda Callango Ocucaje,21,menos de 6 grupos,,,,,,,,,,0.0308,1.000,1.0
+,QU0367#1,QU0367,KH0383,Valle de Ica Hacienda Callango Ocucaje,22,menos de 6 grupos,,,,,,,,,,0.0385,0.619,1.0
+,QU0371#1,QU0371,KH0387,,43,grupos con valores vacíos,,,,,,,,,,0.0538,0.095,10.0
+,QU0372#1,QU0372,KH0388,,7,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0373#1,QU0373,KH0389,Hacienda Ullujalla y Callengo,131,grupos con valores vacíos,,,,,,,,,,0.0846,0.381,0.1
+,QU0374#1,QU0374,KH0390,,17,menos de 6 grupos,,,,,,,,,,0.0462,0.905,0.1
+,QU0375#1,QU0375,KH0391,Valle de Ica Hacienda Callango Ocucaje,12,menos de 6 grupos,,,,,,,,,,0.0769,0.143,0.1
+,QU0376#1,QU0376,KH0392,Hacienda Ullujalla y Callengo,24,grupos con valores vacíos,,,,,,,,,,0.0538,0.333,1.0
+,QU0377#1,QU0377,KH0393,,51,grupos con valores vacíos,,,,,,,,,,0.0692,0.381,1.0
+,QU0378#1,QU0378,KH0394,Valle de Ica Hacienda Callango Ocucaje,20,menos de 6 grupos,,,,,,,,,,0.0308,1.000,1.0
+,QU0379#1,QU0379,KH0395,Valle de Ica Hacienda Callango Ocucaje,30,menos de 6 grupos,,,,,,,,,,0.0692,0.524,0.1
+,QU0380#1,QU0380,KH0396,Tambo Colorado,5,menos de 6 grupos,,,,,,,,,,0.0231,0.429,0.1
+,QU0381#1,QU0381,KH0397,Tambo Colorado,10,menos de 6 grupos,,,,,,,,,,0.1077,0.190,0.1
+,QU0382#1,QU0382,KH0398,Tambo Colorado,17,grupos con valores vacíos,,,,,,,,,,0.0000,1.000,
+,QU0383#1,QU0383,KH0399,Tambo Colorado,5,menos de 6 grupos,,,,,,,,,,0.0154,1.000,0.1
+,QU0384#1,QU0384,KH0400,,18,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0385#1,QU0385,KH0401,,15,menos de 6 grupos,,,,,,,,,,0.0077,1.000,10.0
+,QU0386#1,QU0386,KH0402,Valle de Ica Hacienda Callango Ocucaje,17,menos de 6 grupos,,,,,,,,,,0.0462,0.905,1.0
+,QU0387#1,QU0387,KH0403,,7,menos de 6 grupos,,,,,,,,,,0.0231,1.000,10.0
+,QU0388#1,QU0388,KH0404,La Molina,84,grupos con valores vacíos,,,,,,,,,,0.0231,1.000,0.1
+,QU0389#1,QU0389,KH0405,"Huando, Chancay, Peru (Gaffron Collection)",24,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,0.1
+,QU0390#1,QU0390,KH0406,Ica,37,menos de 6 grupos,,,,,,,,,,0.0615,0.048,0.1
+,QU0391#1,QU0391,KH0407,Ica,17,grupos con valores vacíos,,,,,,,,,,0.0769,0.524,0.1
+,QU0393#1,QU0393,KH0409,,67,grupos con valores vacíos,,,,,,,,,,0.0308,1.000,0.1
+,QU0394#1,QU0394,KH0410,,40,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,0.1
+,QU0395#1,QU0395,KH0411,,28,grupos con valores vacíos,,,,,,,,,,0.0692,0.381,0.1
+,QU0396#1,QU0396,KH0412,,7,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0397#1,QU0397,KH0413,,8,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0398#1,QU0398,KH0414,,6,menos de 6 grupos,,,,,,,,,,0.0462,0.619,0.1
+,QU0399#1,QU0399,KH0001,Chuquitanta,96,menos de 6 grupos,,,,,,,,,,0.0538,1.000,1.0
+,QU0400#1,QU0400,KH0415,Chuquitanta,31,menos de 6 grupos,,,,,,,,,,0.0538,0.429,0.1
+,QU0401#1,QU0401,KH0416,Cajamarquilla,14,menos de 6 grupos,,,,,,,,,,0.2769,0.905,0.1
+,QU0402#1,QU0402,KH0417,Cajamarquilla,18,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0403#1,QU0403,KH0418,Cajamarquilla,12,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0404#1,QU0404,KH0419,Cajamarquilla,8,menos de 6 grupos,,,,,,,,,,0.0462,1.000,0.1
+,QU0405#1,QU0405,KH0420,Chuquitanta,30,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,1.0
+,QU0406#1,QU0406,KH0421,"Chancay, Central Coast",33,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0409#1,QU0409,KH0424,"Hda. Huando, Chancay",51,grupos con valores vacíos,,,,,,,,,,0.0615,0.476,0.1
+,QU0410#1,QU0410,KH0425,"Ica Valley, near Callango",53,menos de 6 grupos,,,,,,,,,,0.0308,1.000,1.0
+,QU0411#1,QU0411,KH0426,,64,grupos con valores vacíos,,,,,,,,,,0.0308,0.238,1.0
+,QU0412#1,QU0412,KH0427,,49,grupos con valores vacíos,,,,,,,,,,0.1077,0.571,0.1
+,QU0413#1,QU0413,KH0428,"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",394,grupos con valores vacíos,,,,,,,,,,0.0923,0.286,0.1
+,QU0414#1,QU0414,KH0429,"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",23,menos de 6 grupos,,,,,,,,,,0.0615,0.143,0.1
+,QU0415#1,QU0415,KH0430,"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",57,menos de 6 grupos,,,,,,,,,,0.0615,0.286,1.0
+,QU0416#1,QU0416,KH0431,"Peru, Fundort: Pachacmac",96,menos de 6 grupos,,,,,,,,,,0.0846,0.857,0.1
+,QU0417#1,QU0417,KH0432,Ica,35,menos de 6 grupos,,,,,,,,,,0.0923,0.048,0.1
+,QU0418#1,QU0418,KH0433,Huacho,133,grupos con valores vacíos,,,,,,,,,,0.0846,0.190,0.1
+,QU0419#1,QU0419,KH0434,Pachacamac,78,grupos con valores vacíos,,,,,,,,,,0.0923,0.714,0.1
+,QU0420#1,QU0420,KH0435,Pachacamac,215,grupos con valores vacíos,,,,,,,,,,0.0846,0.429,0.1
+,QU0421#1,QU0421,KH0436,"Santa Clara, Nazca",257,grupos con valores vacíos,,,,,,,,,,0.0769,0.381,0.1
+,QU0422#1,QU0422,KH0437,Pachacamac,126,grupos con valores vacíos,,,,,,,,,,0.0692,0.857,0.1
+,QU0423#1,QU0423,KH0438,Pachacamac,79,grupos con valores vacíos,,,,,,,,,,0.0615,0.238,10.0
+,QU0424#1,QU0424,KH0439,Pachacamac,101,grupos con valores vacíos,,,,,,,,,,0.0538,0.857,1.0
+,QU0425#1,QU0425,KH0440,Pachacamac,77,grupos con valores vacíos,,,,,,,,,,0.0538,0.810,1.0
+,QU0429#1,QU0429,KH0444,,8,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0430#1,QU0430,KH0445,,117,grupos con valores vacíos,,,,,,,,,,0.0462,1.000,1.0
+,QU0432#1,QU0432,KH0447,Pisco,71,grupos con valores vacíos,,,,,,,,,,0.1154,0.238,0.1
+,QU0433#1,QU0433,KH0448,Ica/Pisco,69,grupos con valores vacíos,,,,,,,,,,0.0538,0.810,0.1
+,QU0434#1,QU0434,KH0449,Ica/Pisco,95,grupos con valores vacíos,,,,,,,,,,0.0615,0.476,0.1
+,QU0435#1,QU0435,KH0450,Pachacamac,195,grupos con valores vacíos,,,,,,,,,,0.0615,1.000,0.1
+,QU0436#1,QU0436,KH0451,Pachacamac,99,grupos con valores vacíos,,,,,,,,,,0.0615,0.810,0.1
+,QU0437#1,QU0437,KH0452,Pachacamac,16,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0438#1,QU0438,KH0453,,135,menos de 6 grupos,,,,,,,,,,0.1077,0.048,0.1
+,QU0439#1,QU0439,KH0454,Pachacamac,32,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0440#1,QU0440,KH0455,Ocucaje,86,menos de 6 grupos,,,,,,,,,,0.0769,0.381,0.1
+,QU0441#1,QU0441,KH0456,Pachacamac,62,menos de 6 grupos,,,,,,,,,,0.1077,0.095,0.1
+,QU0442#1,QU0442,KH0457,Ica,65,menos de 6 grupos,,,,,,,,,,0.0692,1.000,1.0
+,QU0443#1,QU0443,KH0458,Ica,9,menos de 6 grupos,,,,,,,,,,0.0615,0.238,0.1
+,QU0444#1,QU0444,KH0459,Ica,10,menos de 6 grupos,,,,,,,,,,0.0769,0.571,0.1
+,QU0446#1,QU0446,KH0461,Ica,80,grupos con valores vacíos,,,,,,,,,,0.0846,0.714,0.1
+,QU0447#1,QU0447,KH0462,,23,menos de 6 grupos,,,,,,,,,,0.0923,0.095,0.1
+,QU0449#1,QU0449,KH0464,Pisco,22,grupos con valores vacíos,,,,,,,,,,0.0923,0.333,1.0
+,QU0452#1,QU0452,KH0467,Pachacamac,35,grupos con valores vacíos,,,,,,,,,,0.0615,0.667,0.1
+,QU0453#1,QU0453,KH0468,Ica/Pisco,864,grupos con valores vacíos,,,,,,,,,,0.0615,0.238,0.1
+,QU0454#1,QU0454,KH0469,Huacho,125,grupos con valores vacíos,,,,,,,,,,0.0769,0.524,0.1
+,QU0455#1,QU0455,KH0470,Huacho,126,grupos con valores vacíos,,,,,,,,,,0.0615,0.952,0.1
+,QU0456#1,QU0456,KH0471,,98,grupos con valores vacíos,,,,,,,,,,0.0692,0.333,10.0
+,QU0457#1,QU0457,KH0472,,129,grupos con valores vacíos,,,,,,,,,,0.1462,0.048,0.1
+,QU0458#1,QU0458,KH0473,,26,grupos con valores vacíos,,,,,,,,,,0.0692,0.571,1.0
+,QU0459#1,QU0459,KH0474,Ica,38,grupos con valores vacíos,,,,,,,,,,0.0692,0.476,0.1
+,QU0460#1,QU0460,KH0475,,50,menos de 6 grupos,,,,,,,,,,0.0769,0.190,0.1
+,QU0461#1,QU0461,KH0476,,67,grupos con valores vacíos,,,,,,,,,,0.0615,0.571,0.1
+,QU0462#1,QU0462,KH0477,,40,grupos con valores vacíos,,,,,,,,,,0.0923,0.714,0.1
+,QU0463#1,QU0463,KH0478,Ica,205,grupos con valores vacíos,,,,,,,,,,0.0769,0.905,0.1
+,QU0466#1,QU0466,KH0481,Pachacamac,7,menos de 6 grupos,,,,,,,,,,0.0538,1.000,0.1
+,QU0467#1,QU0467,KH0482,Pachacamac,30,menos de 6 grupos,,,,,,,,,,0.0846,0.286,0.1
+,QU0468#1,QU0468,KH0483,Pachacamac,15,menos de 6 grupos,,,,,,,,,,0.0385,0.952,10.0
+,QU0469#1,QU0469,KH0484,Pachacamac,21,grupos con valores vacíos,,,,,,,,,,0.0231,1.000,1.0
+,QU0470#1,QU0470,KH0485,Pachacamac,14,menos de 6 grupos,,,,,,,,,,0.0308,1.000,1.0
+,QU0471#1,QU0471,KH0486,Ica,19,menos de 6 grupos,,,,,,,,,,0.0231,0.095,0.1
+,QU0472#1,QU0472,KH0487,,30,menos de 6 grupos,,,,,,,,,,0.0231,1.000,0.1
+,QU0473#1,QU0473,KH0488,,62,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,0.1
+,QU0475#1,QU0475,KH0490,Pachacamac,16,menos de 6 grupos,,,,,,,,,,0.0538,0.286,0.1
+,QU0478#1,QU0478,KH0493,Incahuasi,10,menos de 6 grupos,,,,,,,,,,0.0231,1.000,1.0
+,QU0480#1,QU0480,KH0495,Incahuasi,13,menos de 6 grupos,,,,,,,,,,0.0692,0.381,0.1
+,QU0481#1,QU0481,KH0496,Incahuasi,24,menos de 6 grupos,,,,,,,,,,0.0385,1.000,1.0
+,QU0482#1,QU0482,KH0497,Incahuasi,12,menos de 6 grupos,,,,,,,,,,0.0231,1.000,1.0
+,QU0483#1,QU0483,KH0498,Incahuasi,138,grupos con valores vacíos,,,,,,,,,,0.0769,0.048,0.1
+,QU0484#1,QU0484,KH0499,Incahuasi,236,grupos con valores vacíos,,,,,,,,,,0.0538,0.857,0.1
+,QU0485#1,QU0485,KH0500,Incahuasi,210,grupos con valores vacíos,,,,,,,,,,0.1154,0.095,0.1
+,QU0486#1,QU0486,KH0501,Incahuasi,14,menos de 6 grupos,,,,,,,,,,0.0615,0.238,0.1
+,QU0487#1,QU0487,KH0502,Incahuasi,129,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,10.0
+,QU0493#1,QU0493,KH0508,Incahuasi,32,menos de 6 grupos,,,,,,,,,,0.0538,0.095,1.0
+,QU0494#1,QU0494,KH0509,Incahuasi,173,grupos con valores vacíos,,,,,,,,,,0.1231,0.381,0.1
+,QU0495#1,QU0495,KH0510,Incahuasi,78,grupos con valores vacíos,,,,,,,,,,0.0308,0.952,1.0
+,QU0496#1,QU0496,KH0511,Incahuasi,109,grupos con valores vacíos,,,,,,,,,,0.0385,1.000,1.0
+,QU0497#1,QU0497,KH0512,Incahuasi,88,grupos con valores vacíos,,,,,,,,,,0.0385,0.524,1.0
+,QU0498#1,QU0498,KH0513,Incahuasi,95,grupos con valores vacíos,,,,,,,,,,0.0385,0.571,10.0
+,QU0500#1,QU0500,KH0515,Incahuasi,5,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0503#1,QU0503,KH0518,Incahuasi,12,menos de 6 grupos,,,,,,,,,,0.0308,1.000,1.0
+,QU0504#1,QU0504,KH0519,Incahuasi,37,grupos con valores vacíos,,,,,,,,,,0.0692,0.095,0.1
+,QU0505#1,QU0505,KH0520,"Huaca San Pedro, Armatambo",32,menos de 6 grupos,,,,,,,,,,0.1769,0.048,0.1
+,QU0507#1,QU0507,KH0522,"Armatambo, Huaca San Pedro",22,grupos con valores vacíos,,,,,,,,,,0.0615,0.810,0.1
+,QU0508#1,QU0508,KH0523,"Armatambo, Huaca San Pedro",14,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0509#1,QU0509,KH0524,"Armatambo, Huaca San Pedro",6,menos de 6 grupos,,,,,,,,,,0.0231,1.000,0.1
+,QU0510#1,QU0510,KH0525,"Armatambo, Huaca San Pedro",55,menos de 6 grupos,,,,,,,,,,0.0615,0.810,0.1
+,QU0511#1,QU0511,KH0526,"Armatambo, Huaca San Pedro",29,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0512#1,QU0512,KH0527,"Armatambo, Huaca San Pedro",35,grupos con valores vacíos,,,,,,,,,,0.1077,0.381,0.1
+,QU0513#1,QU0513,KH0528,"Armatambo, Huaca San Pedro",8,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0514#1,QU0514,KH0529,"Armatambo, Huaca San Pedro",166,grupos con valores vacíos,,,,,,,,,,0.1000,0.952,0.1
+,QU0515#1,QU0515,KH0530,"Armatambo, Huaca San Pedro",51,grupos con valores vacíos,,,,,,,,,,0.0308,1.000,0.1
+,QU0516#1,QU0516,KH0531,"Armatambo, Huaca San Pedro",4,menos de 6 grupos,,,,,,,,,,0.0462,0.524,1.0
+,QU0517#1,QU0517,KH0532,"Armatambo, Huaca San Pedro",5,menos de 6 grupos,,,,,,,,,,0.0231,1.000,0.1
+,QU0518#1,QU0518,KH0533,Pachacamac,14,grupos con valores vacíos,,,,,,,,,,0.0462,1.000,10.0
+,QU0519#1,QU0519,KH0534,Pachacamac,30,menos de 6 grupos,,,,,,,,,,0.0385,0.857,0.1
+,QU0520#1,QU0520,KH0535,Pachacamac,80,grupos con valores vacíos,,,,,,,,,,0.0385,0.905,1.0
+,QU0522#1,QU0522,KH0537,Pachacamac,21,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0523#1,QU0523,KH0538,Pachacamac,8,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0524#1,QU0524,KH0539,Pachacamac,24,grupos con valores vacíos,,,,,,,,,,0.0308,1.000,1.0
+,QU0525#1,QU0525,KH0540,Pachacamac,12,menos de 6 grupos,,,,,,,,,,0.0615,0.381,10.0
+,QU0526#1,QU0526,KH0541,Pachacamac,9,menos de 6 grupos,,,,,,,,,,0.0615,0.095,0.1
+,QU0527#1,QU0527,KH0542,Pachacamac,27,menos de 6 grupos,,,,,,,,,,0.0462,0.476,10.0
+,QU0528#1,QU0528,KH0543,Pachacamac,28,menos de 6 grupos,,,,,,,,,,0.0385,1.000,10.0
+,QU0529#1,QU0529,KH0544,Pachacamac,51,grupos con valores vacíos,,,,,,,,,,0.0462,0.952,1.0
+,QU0530#1,QU0530,KH0545,Pachacamac,12,menos de 6 grupos,,,,,,,,,,0.0154,1.000,1.0
+,QU0531#1,QU0531,KH0546,Pachacamac,58,grupos con valores vacíos,,,,,,,,,,0.0846,0.095,0.1
+,QU0532#1,QU0532,KH0547,"Cieneguilla, Valle de Lurin",9,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0533#1,QU0533,KH0548,"Cieneguilla, Valle de Lurin",4,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0534#1,QU0534,KH0549,Pachacamac,100,grupos con valores vacíos,,,,,,,,,,0.0538,0.095,1.0
+,QU0535#1,QU0535,KH0550,Pachacamac,28,grupos con valores vacíos,,,,,,,,,,0.1000,0.095,0.1
+,QU0536#1,QU0536,KH0551,Pachacamac,22,menos de 6 grupos,,,,,,,,,,0.1538,0.048,0.1
+,QU0537#1,QU0537,KH0552,Pachacamac,26,menos de 6 grupos,,,,,,,,,,0.0308,1.000,0.1
+,QU0538#1,QU0538,KH0553,Pachacamac,8,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0539#1,QU0539,KH0554,Pachacamac,18,menos de 6 grupos,,,,,,,,,,0.0538,0.810,0.1
+,QU0540#1,QU0540,KH0555,Pachacamac,20,menos de 6 grupos,,,,,,,,,,0.0615,0.286,0.1
+,QU0541#1,QU0541,KH0556,Pachacamac,4,menos de 6 grupos,,,,,,,,,,0.0231,1.000,1.0
+,QU0542#1,QU0542,KH0557,Pachacamac,55,grupos con valores vacíos,,,,,,,,,,0.0000,1.000,
+,QU0543#1,QU0543,KH0558,Pachacamac,17,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0544#1,QU0544,KH0559,Pachacamac,53,grupos con valores vacíos,,,,,,,,,,0.0385,0.952,1.0
+,QU0545#1,QU0545,KH0560,Pachacamac,10,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0546#1,QU0546,KH0561,Pachacamac,63,grupos con valores vacíos,,,,,,,,,,0.0462,0.238,0.1
+,QU0548#1,QU0548,KH0563,Pachacamac,43,grupos con valores vacíos,,,,,,,,,,0.0154,1.000,0.1
+,QU0549#1,QU0549,KH0564,Pachacamac,15,menos de 6 grupos,,,,,,,,,,0.1077,0.048,0.1
+,QU0550#1,QU0550,KH0565,"Ullujaya, Ocucaje, Ica",24,menos de 6 grupos,,,,,,,,,,0.1000,0.190,0.1
+,QU0551#1,QU0551,KH0566,"Ullujaya, Ocucaje, Ica",82,grupos con valores vacíos,,,,,,,,,,0.0615,0.095,1.0
+,QU0554#1,QU0554,KH0569,Costa Sur,90,grupos con valores vacíos,,,,,,,,,,0.0923,0.143,1.0
+,QU0555#1,QU0555,KH0570,,22,grupos con valores vacíos,,,,,,,,,,0.1000,0.190,0.1
+,QU0556#1,QU0556,KH0571,,53,grupos con valores vacíos,,,,,,,,,,0.0231,1.000,10.0
+,QU0557#1,QU0557,KH0572,,11,menos de 6 grupos,,,,,,,,,,0.0154,1.000,0.1
+,QU0558#1,QU0558,KH0573,,15,grupos con valores vacíos,,,,,,,,,,0.0462,1.000,0.1
+,QU0559#1,QU0559,KH0574,"Región Sur, Quillagua, Valle de Loa",45,grupos con valores vacíos,,,,,,,,,,0.0615,0.571,0.1
+,QU0560#1,QU0560,KH0575,,54,grupos con valores vacíos,,,,,,,,,,0.1077,0.619,0.1
+,QU0561#1,QU0561,KH0576,,61,grupos con valores vacíos,,,,,,,,,,0.0692,0.905,0.1
+,QU0562#1,QU0562,KH0577,"Armatambo, Lima, Central Coast",29,grupos con valores vacíos,,,,,,,,,,0.0231,1.000,1.0
+,QU0563#1,QU0563,KH0578,,8,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0564#1,QU0564,KH0579,,7,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0566#1,QU0566,KH0581,,32,grupos con valores vacíos,,,,,,,,,,0.1846,0.238,0.1
+,QU0569#1,QU0569,KH0584,,50,grupos con valores vacíos,,,,,,,,,,0.0538,0.429,0.1
+,QU0570#1,QU0570,KH0585,,19,menos de 6 grupos,,,,,,,,,,0.0923,0.143,0.1
+,QU0571#1,QU0571,KH0586,,189,grupos con valores vacíos,,,,,,,,,,0.0846,1.000,1.0
+,QU0572#1,QU0572,KH0587,,162,grupos con valores vacíos,,,,,,,,,,0.1385,0.286,0.1
+,QU0573#1,QU0573,KH0588,,32,menos de 6 grupos,,,,,,,,,,0.0385,1.000,0.1
+,QU0574#1,QU0574,KH0589,,32,grupos con valores vacíos,,,,,,,,,,0.0000,1.000,
+,QU0575#1,QU0575,KH0590,,84,grupos con valores vacíos,,,,,,,,,,0.1462,0.048,0.1
+,QU0576#1,QU0576,KH0591,,39,menos de 6 grupos,,,,,,,,,,0.0692,0.238,0.1
+,QU0577#1,QU0577,KH0592,,58,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0578#1,QU0578,KH0593,,57,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0579#1,QU0579,KH0594,,18,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0580#1,QU0580,KH0595,,89,grupos con valores vacíos,,,,,,,,,,0.0000,1.000,
+,QU0581#1,QU0581,KH0596,,21,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0582#1,QU0582,KH0597,,159,grupos con valores vacíos,,,,,,,,,,0.0000,1.000,
+,QU0583#1,QU0583,KH0598,,45,menos de 6 grupos,,,,,,,,,,0.0000,1.000,
+,QU0584#1,QU0584,KH0599,,119,grupos con valores vacíos,,,,,,,,,,0.0000,1.000,

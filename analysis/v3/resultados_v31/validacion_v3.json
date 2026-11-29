@@ -1,0 +1,9762 @@
+{
+ "fecha": "2026-11-28 15:19",
+ "semilla": 1549,
+ "tiempo_s": 2537.9,
+ "universo_principal": {
+  "kappa": 150,
+  "color": true,
+  "cierres": [
+   0.9,
+   0.8
+  ],
+  "variantes": 24,
+  "K": 8
+ },
+ "registros": 584,
+ "quipus": 600,
+ "evaluables": 328,
+ "no_evaluables": {
+  "menos_de_6_grupos": 217,
+  "otros (vacíos > 30 % en toda ventana)": 39
+ },
+ "fondo": {
+  "0": {
+   "ventanas": 2033,
+   "p_par_igual": 0.1109,
+   "p_segmento_una_cuerda": 0.1377,
+   "p_cierres_iguales": 0.1482,
+   "p_mismo_color": 0.7323,
+   "beta_pares": [
+    0.189,
+    1.46
+   ],
+   "log_cuerdas_ventana": [
+    3.118,
+    0.619
+   ],
+   "alpha_prop": [
+    1.853,
+    1.358,
+    1.26,
+    1.178,
+    1.076,
+    1.095
+   ],
+   "alpha_size": [
+    4.224,
+    4.139,
+    4.168,
+    4.28,
+    4.394,
+    4.367
+   ]
+  },
+  "1": {
+   "ventanas": 1558,
+   "p_par_igual": 0.1817,
+   "p_segmento_una_cuerda": 0.2249,
+   "p_cierres_iguales": 0.171,
+   "p_mismo_color": 0.7557,
+   "beta_pares": [
+    0.207,
+    0.974
+   ],
+   "log_cuerdas_ventana": [
+    3.024,
+    0.636
+   ],
+   "alpha_prop": [
+    1.279,
+    1.024,
+    0.882,
+    0.775,
+    0.793,
+    0.836
+   ],
+   "alpha_size": [
+    4.388,
+    4.33,
+    4.294,
+    4.221,
+    4.202,
+    4.119
+   ]
+  }
+ },
+ "umbral_top5pct_lr": -4.071,
+ "top10": [
+  {
+   "puesto": 1,
+   "kh": "KH0246",
+   "procedencia": "Leymebamba",
+   "n_cuerdas": 157,
+   "lr_original": 2.193,
+   "lr_mediana_variantes": 2.531,
+   "n_variantes_lr_pos": 24,
+   "p": 0.005,
+   "q": 0.1434,
+   "p_esp": 0.3855,
+   "pct_universos_top10": 100.0
+  },
+  {
+   "puesto": 2,
+   "kh": "KH0104",
+   "procedencia": "",
+   "n_cuerdas": 89,
+   "lr_original": 1.803,
+   "lr_mediana_variantes": 1.977,
+   "n_variantes_lr_pos": 24,
+   "p": 0.005,
+   "q": 0.1434,
+   "p_esp": 0.0615,
+   "pct_universos_top10": 99.0
+  },
+  {
+   "puesto": 3,
+   "kh": "KH0583",
+   "procedencia": "",
+   "n_cuerdas": 40,
+   "lr_original": 0.28,
+   "lr_mediana_variantes": 0.624,
+   "n_variantes_lr_pos": 24,
+   "p": 0.0597,
+   "q": 0.3417,
+   "p_esp": 0.0056,
+   "pct_universos_top10": 77.1
+  },
+  {
+   "puesto": 4,
+   "kh": "KH0501",
+   "procedencia": "Incahuasi",
+   "n_cuerdas": 14,
+   "lr_original": -0.135,
+   "lr_mediana_variantes": -0.226,
+   "n_variantes_lr_pos": 0,
+   "p": 0.0299,
+   "q": 0.2783,
+   "p_esp": 0.1061,
+   "pct_universos_top10": 82.6
+  },
+  {
+   "puesto": 5,
+   "kh": "KH0433",
+   "procedencia": "Huacho",
+   "n_cuerdas": 133,
+   "lr_original": -1.218,
+   "lr_mediana_variantes": -3.613,
+   "n_variantes_lr_pos": 0,
+   "p": 0.0348,
+   "q": 0.3067,
+   "p_esp": 0.648,
+   "pct_universos_top10": 33.0
+  },
+  {
+   "puesto": 6,
+   "kh": "KH0568",
+   "procedencia": "",
+   "n_cuerdas": 30,
+   "lr_original": -1.413,
+   "lr_mediana_variantes": -1.27,
+   "n_variantes_lr_pos": 0,
+   "p": "",
+   "q": "",
+   "p_esp": 0.3017,
+   "pct_universos_top10": 47.9
+  },
+  {
+   "puesto": 7,
+   "kh": "KH0581",
+   "procedencia": "",
+   "n_cuerdas": 32,
+   "lr_original": -1.699,
+   "lr_mediana_variantes": -0.314,
+   "n_variantes_lr_pos": 12,
+   "p": 0.0299,
+   "q": 0.2783,
+   "p_esp": 0.3464,
+   "pct_universos_top10": 95.8
+  },
+  {
+   "puesto": 8,
+   "kh": "KH0502",
+   "procedencia": "Incahuasi",
+   "n_cuerdas": 129,
+   "lr_original": -2.029,
+   "lr_mediana_variantes": -4.352,
+   "n_variantes_lr_pos": 0,
+   "p": 0.1266,
+   "q": 0.456,
+   "p_esp": 0.0223,
+   "pct_universos_top10": 23.6
+  },
+  {
+   "puesto": 9,
+   "kh": "KH0290",
+   "procedencia": "",
+   "n_cuerdas": 28,
+   "lr_original": -2.213,
+   "lr_mediana_variantes": -2.389,
+   "n_variantes_lr_pos": 0,
+   "p": 0.0149,
+   "q": 0.2151,
+   "p_esp": 0.486,
+   "pct_universos_top10": 23.3
+  },
+  {
+   "puesto": 10,
+   "kh": "KH0465",
+   "procedencia": "Pisco",
+   "n_cuerdas": 73,
+   "lr_original": -2.315,
+   "lr_mediana_variantes": -2.926,
+   "n_variantes_lr_pos": 0,
+   "p": 0.1613,
+   "q": 0.4916,
+   "p_esp": 0.2682,
+   "pct_universos_top10": 36.8
+  }
+ ],
+ "mezclas": {
+  "n": 200,
+  "K": 2,
+  "min_evaluables": 20,
+  "con_p": 317,
+  "parada_secuencial_h": 20,
+  "cortadas": 242,
+  "completas_200": 75,
+  "sin_p": [
+   "KH0468",
+   "KH0068",
+   "KH0143",
+   "KH0193",
+   "KH0080",
+   "KH0087",
+   "KH0014",
+   "KH0333",
+   "KH0410",
+   "KH0568",
+   "KH0102"
+  ],
+  "p_lt_005": 49,
+  "q_lt_010": 0,
+  "q_lt_005": 0
+ },
+ "p_esp": {
+  "n_permutadas": 179,
+  "top5": {
+   "KH0246": {
+    "p_esp": 0.3854748603351955,
+    "med_perm": 1.7238233108417502,
+    "orig": 2.192573289478306,
+    "supera_mediana": true
+   },
+   "KH0104": {
+    "p_esp": 0.061452513966480445,
+    "med_perm": -0.7331277578661295,
+    "orig": 1.8029906231310184,
+    "supera_mediana": true
+   },
+   "KH0583": {
+    "p_esp": 0.00558659217877095,
+    "med_perm": -2.7236515841578117,
+    "orig": 0.2798575126260462,
+    "supera_mediana": true
+   },
+   "KH0501": {
+    "p_esp": 0.10614525139664804,
+    "med_perm": -2.2685561523304187,
+    "orig": -0.13506954412869993,
+    "supera_mediana": true
+   },
+   "KH0433": {
+    "p_esp": 0.6480446927374302,
+    "med_perm": -0.8158931492433567,
+    "orig": -1.2182706201956486,
+    "supera_mediana": false
+   }
+  },
+  "evaluables_que_superan_mediana": 192,
+  "evaluables": 328
+ },
+ "nulo_sintetico": {
+  "n": 200,
+  "evaluables": 184,
+  "lr_percentiles": {
+   "5": -195.739,
+   "25": -63.957,
+   "50": -35.811,
+   "75": -20.856,
+   "95": -10.927,
+   "99": -8.934
+  },
+  "lr_max": -3.498,
+  "real_percentiles": {
+   "5": -81.29,
+   "25": -28.188,
+   "50": -15.747,
+   "75": -9.899,
+   "95": -4.071,
+   "99": -0.428
+  },
+  "p95_sintetico": -10.927,
+  "fraccion_reales_sobre_p95": 0.296,
+  "reales_sobre_p95": 97,
+  "top5_sobre_max_sintetico": {
+   "KH0246": true,
+   "KH0104": true,
+   "KH0583": true,
+   "KH0501": true,
+   "KH0433": true
+  }
+ },
+ "plantados": {
+  "n": 300,
+  "recall": 0.533,
+  "recall_top5pct_lr": 0.61,
+  "recall_hasta_20pct_vacios": 0.534,
+  "por_vacios": {
+   "0-5%": {
+    "n": 92,
+    "recall": 0.609
+   },
+   "5-10%": {
+    "n": 77,
+    "recall": 0.584
+   },
+   "10-15%": {
+    "n": 57,
+    "recall": 0.491
+   },
+   "15-20%": {
+    "n": 70,
+    "recall": 0.414
+   }
+  },
+  "por_fusiones_divisiones": {
+   "0": {
+    "n": 101,
+    "recall": 0.604
+   },
+   "1": {
+    "n": 100,
+    "recall": 0.55
+   },
+   "2": {
+    "n": 99,
+    "recall": 0.444
+   }
+  },
+  "por_escala": {
+   "0.05-0.25": {
+    "n": 67,
+    "recall": 0.567
+   },
+   "0.25-0.5": {
+    "n": 77,
+    "recall": 0.519
+   },
+   "0.5-1.0": {
+    "n": 156,
+    "recall": 0.526
+   }
+  },
+  "no_evaluables": 0,
+  "detalle": [
+   {
+    "i": 0,
+    "host": "KH0342",
+    "variant": "plata120_sal40_oro120_g5no",
+    "scale": 0.958,
+    "missing_frac": 0.087,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": 3.432,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 1,
+    "host": "KH0445",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.547,
+    "missing_frac": 0.0,
+    "ops": [],
+    "at_group": 6,
+    "lr_original": 7.029,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 2,
+    "host": "KH0576",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.431,
+    "missing_frac": 0.13,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 23,
+    "lr_original": -9.903,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 3,
+    "host": "KH0497",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.551,
+    "missing_frac": 0.115,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": 0.317,
+    "top5pct": true,
+    "p": 0.0297029702970297,
+    "recuperado": true
+   },
+   {
+    "i": 4,
+    "host": "KH0505",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.685,
+    "missing_frac": 0.038,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 30,
+    "lr_original": -10.144,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 5,
+    "host": "KH0277",
+    "variant": "plata120_sal40_oro120_g5no",
+    "scale": 0.554,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": 0.342,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 6,
+    "host": "KH0081",
+    "variant": "plata120_sal40_oro116_g5no",
+    "scale": 0.09,
+    "missing_frac": 0.13,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 5,
+    "lr_original": -17.649,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 7,
+    "host": "KH0340",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.67,
+    "missing_frac": 0.0,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": 2.409,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 8,
+    "host": "KH0079",
+    "variant": "plata60_sal50_oro120_g5no",
+    "scale": 0.576,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 28,
+    "lr_original": -0.329,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 9,
+    "host": "KH0276",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.717,
+    "missing_frac": 0.0,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 2,
+    "lr_original": -21.026,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 10,
+    "host": "KH0338",
+    "variant": "plata120_sal50_oro120_g5si",
+    "scale": 0.412,
+    "missing_frac": 0.115,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 11,
+    "lr_original": -5.826,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 11,
+    "host": "KH0502",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.692,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 10,
+    "lr_original": -1.522,
+    "top5pct": true,
+    "p": 0.15151515151515152,
+    "recuperado": false
+   },
+   {
+    "i": 12,
+    "host": "KH0047",
+    "variant": "plata60_sal40_oro120_g5si",
+    "scale": 0.125,
+    "missing_frac": 0.077,
+    "ops": [],
+    "at_group": 8,
+    "lr_original": 11.564,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 13,
+    "host": "KH0170",
+    "variant": "plata120_sal40_oro120_g5no",
+    "scale": 0.362,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -29.168,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 14,
+    "host": "KH0565",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.476,
+    "missing_frac": 0.043,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -9.165,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 15,
+    "host": "KH0503",
+    "variant": "plata60_sal50_oro116_g5si",
+    "scale": 0.342,
+    "missing_frac": 0.154,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 18,
+    "lr_original": -8.087,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 16,
+    "host": "KH0493",
+    "variant": "plata60_sal40_oro120_g5si",
+    "scale": 0.488,
+    "missing_frac": 0.077,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 7.54,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 17,
+    "host": "KH0406",
+    "variant": "plata120_sal50_oro120_g5si",
+    "scale": 0.82,
+    "missing_frac": 0.077,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 4,
+    "lr_original": -0.561,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 18,
+    "host": "KH0189",
+    "variant": "plata120_sal40_oro120_g5si",
+    "scale": 0.496,
+    "missing_frac": 0.038,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 2,
+    "lr_original": -13.198,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 19,
+    "host": "KH0519",
+    "variant": "plata120_sal50_oro116_g5no",
+    "scale": 0.569,
+    "missing_frac": 0.087,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": -2.525,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 20,
+    "host": "KH0465",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.85,
+    "missing_frac": 0.087,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 35,
+    "lr_original": 1.59,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 21,
+    "host": "KH0353",
+    "variant": "plata60_sal60_oro116_g5no",
+    "scale": 0.175,
+    "missing_frac": 0.043,
+    "ops": [
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": 1.847,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 22,
+    "host": "KH0547",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.511,
+    "missing_frac": 0.13,
+    "ops": [],
+    "at_group": 3,
+    "lr_original": -4.996,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 23,
+    "host": "KH0511",
+    "variant": "plata60_sal40_oro120_g5no",
+    "scale": 0.971,
+    "missing_frac": 0.13,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 23,
+    "lr_original": -0.519,
+    "top5pct": true,
+    "p": 0.022727272727272728,
+    "recuperado": true
+   },
+   {
+    "i": 24,
+    "host": "KH0143",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.23,
+    "missing_frac": 0.0,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 7,
+    "lr_original": 5.987,
+    "top5pct": true,
+    "p": 0.01639344262295082,
+    "recuperado": true
+   },
+   {
+    "i": 25,
+    "host": "KH0324",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.178,
+    "missing_frac": 0.043,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -101.173,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 26,
+    "host": "KH0236",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.823,
+    "missing_frac": 0.077,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 4.263,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 27,
+    "host": "KH0299",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.83,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 5,
+    "lr_original": -3.315,
+    "top5pct": true,
+    "p": 0.0684931506849315,
+    "recuperado": false
+   },
+   {
+    "i": 28,
+    "host": "KH0030",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.775,
+    "missing_frac": 0.043,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": 6.201,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 29,
+    "host": "KH0069",
+    "variant": "plata60_sal60_oro116_g5no",
+    "scale": 0.646,
+    "missing_frac": 0.087,
+    "ops": [],
+    "at_group": 2,
+    "lr_original": 0.612,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 30,
+    "host": "KH0279",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.084,
+    "missing_frac": 0.087,
+    "ops": [
+     "división"
+    ],
+    "at_group": 6,
+    "lr_original": 1.686,
+    "top5pct": true,
+    "p": 0.0297029702970297,
+    "recuperado": true
+   },
+   {
+    "i": 31,
+    "host": "KH0051",
+    "variant": "plata60_sal40_oro120_g5no",
+    "scale": 0.854,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -15.061,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 32,
+    "host": "KH0345",
+    "variant": "plata120_sal40_oro120_g5si",
+    "scale": 0.246,
+    "missing_frac": 0.192,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 9.083,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 33,
+    "host": "KH0595",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.359,
+    "missing_frac": 0.043,
+    "ops": [],
+    "at_group": 3,
+    "lr_original": 2.952,
+    "top5pct": true,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 34,
+    "host": "KH0330",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.696,
+    "missing_frac": 0.077,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": 4.202,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 35,
+    "host": "KH0244",
+    "variant": "plata60_sal40_oro120_g5no",
+    "scale": 0.334,
+    "missing_frac": 0.174,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 2,
+    "lr_original": -12.291,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 36,
+    "host": "KH0148",
+    "variant": "plata60_sal50_oro116_g5si",
+    "scale": 0.153,
+    "missing_frac": 0.115,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 10.9,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 37,
+    "host": "KH0449",
+    "variant": "plata60_sal40_oro116_g5si",
+    "scale": 0.852,
+    "missing_frac": 0.038,
+    "ops": [
+     "división"
+    ],
+    "at_group": 15,
+    "lr_original": 4.527,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 38,
+    "host": "KH0414",
+    "variant": "plata60_sal40_oro116_g5si",
+    "scale": 0.766,
+    "missing_frac": 0.154,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -3.932,
+    "top5pct": true,
+    "p": 0.06172839506172839,
+    "recuperado": false
+   },
+   {
+    "i": 39,
+    "host": "KH0520",
+    "variant": "plata120_sal40_oro116_g5no",
+    "scale": 0.208,
+    "missing_frac": 0.087,
+    "ops": [
+     "división"
+    ],
+    "at_group": 4,
+    "lr_original": 4.021,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 40,
+    "host": "KH0136",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.585,
+    "missing_frac": 0.154,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 2,
+    "lr_original": -2.468,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 41,
+    "host": "KH0570",
+    "variant": "plata120_sal40_oro120_g5si",
+    "scale": 0.228,
+    "missing_frac": 0.077,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 2,
+    "lr_original": -11.372,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 42,
+    "host": "KH0049",
+    "variant": "plata120_sal50_oro116_g5si",
+    "scale": 0.874,
+    "missing_frac": 0.038,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 3,
+    "lr_original": 3.521,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 43,
+    "host": "KH0144",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.132,
+    "missing_frac": 0.038,
+    "ops": [
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": 12.041,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 44,
+    "host": "KH0452",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.778,
+    "missing_frac": 0.087,
+    "ops": [],
+    "at_group": 4,
+    "lr_original": -0.79,
+    "top5pct": true,
+    "p": 0.09090909090909091,
+    "recuperado": false
+   },
+   {
+    "i": 45,
+    "host": "KH0583",
+    "variant": "plata120_sal40_oro120_g5si",
+    "scale": 0.307,
+    "missing_frac": 0.192,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 6.537,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 46,
+    "host": "KH0220",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.16,
+    "missing_frac": 0.154,
+    "ops": [
+     "división"
+    ],
+    "at_group": 8,
+    "lr_original": 6.483,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 47,
+    "host": "KH0043",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.858,
+    "missing_frac": 0.192,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 2,
+    "lr_original": 3.321,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 48,
+    "host": "KH0566",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.645,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 7,
+    "lr_original": -2.965,
+    "top5pct": true,
+    "p": 0.0297029702970297,
+    "recuperado": true
+   },
+   {
+    "i": 49,
+    "host": "KH0229",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.32,
+    "missing_frac": 0.087,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 7,
+    "lr_original": 6.087,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 50,
+    "host": "KH0275",
+    "variant": "plata120_sal50_oro120_g5si",
+    "scale": 0.189,
+    "missing_frac": 0.154,
+    "ops": [],
+    "at_group": 17,
+    "lr_original": 5.82,
+    "top5pct": true,
+    "p": 0.2777777777777778,
+    "recuperado": false
+   },
+   {
+    "i": 51,
+    "host": "KH0254",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.338,
+    "missing_frac": 0.043,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 3,
+    "lr_original": -15.993,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 52,
+    "host": "KH0053",
+    "variant": "plata60_sal60_oro116_g5no",
+    "scale": 0.099,
+    "missing_frac": 0.087,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 3,
+    "lr_original": 0.222,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 53,
+    "host": "KH0241",
+    "variant": "plata60_sal50_oro120_g5si",
+    "scale": 0.501,
+    "missing_frac": 0.038,
+    "ops": [
+     "división"
+    ],
+    "at_group": 2,
+    "lr_original": 3.988,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 54,
+    "host": "KH0539",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.118,
+    "missing_frac": 0.087,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": -3.442,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 55,
+    "host": "KH0110",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.902,
+    "missing_frac": 0.174,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 3,
+    "lr_original": 2.136,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 56,
+    "host": "KH0076",
+    "variant": "plata120_sal50_oro120_g5si",
+    "scale": 0.587,
+    "missing_frac": 0.077,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 2,
+    "lr_original": -8.869,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 57,
+    "host": "KH0221",
+    "variant": "plata60_sal50_oro116_g5si",
+    "scale": 0.646,
+    "missing_frac": 0.115,
+    "ops": [
+     "división"
+    ],
+    "at_group": 4,
+    "lr_original": 9.13,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 58,
+    "host": "KH0544",
+    "variant": "plata60_sal40_oro116_g5si",
+    "scale": 0.924,
+    "missing_frac": 0.077,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -7.673,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 59,
+    "host": "KH0086",
+    "variant": "plata60_sal40_oro120_g5no",
+    "scale": 0.173,
+    "missing_frac": 0.13,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": -9.443,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 60,
+    "host": "KH0513",
+    "variant": "plata60_sal60_oro116_g5no",
+    "scale": 0.908,
+    "missing_frac": 0.13,
+    "ops": [],
+    "at_group": 26,
+    "lr_original": -2.319,
+    "top5pct": true,
+    "p": 0.04950495049504951,
+    "recuperado": true
+   },
+   {
+    "i": 61,
+    "host": "KH0351",
+    "variant": "plata60_sal40_oro116_g5si",
+    "scale": 0.059,
+    "missing_frac": 0.077,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -3.313,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 62,
+    "host": "KH0234",
+    "variant": "plata60_sal40_oro120_g5si",
+    "scale": 0.949,
+    "missing_frac": 0.115,
+    "ops": [
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": 3.699,
+    "top5pct": true,
+    "p": 0.1111111111111111,
+    "recuperado": false
+   },
+   {
+    "i": 63,
+    "host": "KH0018",
+    "variant": "plata120_sal40_oro120_g5si",
+    "scale": 0.711,
+    "missing_frac": 0.077,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": 6.014,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 64,
+    "host": "KH0041",
+    "variant": "plata120_sal50_oro116_g5si",
+    "scale": 0.418,
+    "missing_frac": 0.077,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 2,
+    "lr_original": 0.874,
+    "top5pct": true,
+    "p": 0.22727272727272727,
+    "recuperado": false
+   },
+   {
+    "i": 65,
+    "host": "KH0417",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.622,
+    "missing_frac": 0.0,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": -8.227,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 66,
+    "host": "KH0141",
+    "variant": "plata120_sal50_oro116_g5si",
+    "scale": 0.284,
+    "missing_frac": 0.154,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 5,
+    "lr_original": -2.47,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 67,
+    "host": "KH0469",
+    "variant": "plata60_sal60_oro120_g5si",
+    "scale": 0.868,
+    "missing_frac": 0.115,
+    "ops": [
+     "división"
+    ],
+    "at_group": 12,
+    "lr_original": 3.606,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 68,
+    "host": "KH0090",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.535,
+    "missing_frac": 0.077,
+    "ops": [],
+    "at_group": 9,
+    "lr_original": 2.466,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 69,
+    "host": "KH0047",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.172,
+    "missing_frac": 0.087,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 8,
+    "lr_original": 2.231,
+    "top5pct": true,
+    "p": 0.05263157894736842,
+    "recuperado": false
+   },
+   {
+    "i": 70,
+    "host": "KH0303",
+    "variant": "plata60_sal40_oro116_g5si",
+    "scale": 0.18,
+    "missing_frac": 0.077,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 6.93,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 71,
+    "host": "KH0485",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.272,
+    "missing_frac": 0.077,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 3,
+    "lr_original": -27.812,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 72,
+    "host": "KH0474",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.55,
+    "missing_frac": 0.038,
+    "ops": [
+     "división"
+    ],
+    "at_group": 6,
+    "lr_original": 6.38,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 73,
+    "host": "KH0538",
+    "variant": "plata60_sal40_oro120_g5no",
+    "scale": 0.755,
+    "missing_frac": 0.13,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": -3.553,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 74,
+    "host": "KH0573",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.266,
+    "missing_frac": 0.043,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -11.517,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 75,
+    "host": "KH0369",
+    "variant": "plata120_sal40_oro116_g5no",
+    "scale": 0.905,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": -1.674,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 76,
+    "host": "KH0441",
+    "variant": "plata60_sal50_oro120_g5no",
+    "scale": 0.658,
+    "missing_frac": 0.0,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 10,
+    "lr_original": -2.589,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 77,
+    "host": "KH0509",
+    "variant": "plata120_sal50_oro116_g5no",
+    "scale": 0.52,
+    "missing_frac": 0.13,
+    "ops": [
+     "división"
+    ],
+    "at_group": 22,
+    "lr_original": -2.019,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 78,
+    "host": "KH0060",
+    "variant": "plata120_sal40_oro120_g5no",
+    "scale": 0.643,
+    "missing_frac": 0.043,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": 1.881,
+    "top5pct": true,
+    "p": 0.0297029702970297,
+    "recuperado": true
+   },
+   {
+    "i": 79,
+    "host": "KH0202",
+    "variant": "plata60_sal60_oro116_g5no",
+    "scale": 0.918,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -19.692,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 80,
+    "host": "KH0074",
+    "variant": "plata60_sal60_oro120_g5si",
+    "scale": 0.105,
+    "missing_frac": 0.077,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": -4.998,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 81,
+    "host": "KH0116",
+    "variant": "plata120_sal40_oro120_g5si",
+    "scale": 0.682,
+    "missing_frac": 0.154,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 2,
+    "lr_original": -3.647,
+    "top5pct": true,
+    "p": 0.2777777777777778,
+    "recuperado": false
+   },
+   {
+    "i": 82,
+    "host": "KH0531",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.443,
+    "missing_frac": 0.043,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -10.064,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 83,
+    "host": "KH0083",
+    "variant": "plata120_sal60_oro120_g5si",
+    "scale": 0.832,
+    "missing_frac": 0.192,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 10,
+    "lr_original": -0.167,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 84,
+    "host": "KH0138",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.395,
+    "missing_frac": 0.174,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 5,
+    "lr_original": -7.761,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 85,
+    "host": "KH0058",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.874,
+    "missing_frac": 0.13,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": -4.316,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 86,
+    "host": "KH0046",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.828,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 7,
+    "lr_original": -17.969,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 87,
+    "host": "KH0177",
+    "variant": "plata60_sal60_oro120_g5si",
+    "scale": 0.431,
+    "missing_frac": 0.038,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": 8.123,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 88,
+    "host": "KH0499",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.08,
+    "missing_frac": 0.087,
+    "ops": [],
+    "at_group": 55,
+    "lr_original": 3.867,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 89,
+    "host": "KH0592",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.544,
+    "missing_frac": 0.0,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 4,
+    "lr_original": 11.13,
+    "top5pct": true,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 90,
+    "host": "KH0374",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.286,
+    "missing_frac": 0.0,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 9.705,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 91,
+    "host": "KH0404",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.275,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -8.4,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 92,
+    "host": "KH0568",
+    "variant": "plata120_sal40_oro120_g5no",
+    "scale": 0.817,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 6,
+    "lr_original": -4.696,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 93,
+    "host": "KH0398",
+    "variant": "plata60_sal40_oro120_g5si",
+    "scale": 0.666,
+    "missing_frac": 0.077,
+    "ops": [],
+    "at_group": 4,
+    "lr_original": 5.053,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 94,
+    "host": "KH0598",
+    "variant": "plata60_sal50_oro116_g5si",
+    "scale": 0.763,
+    "missing_frac": 0.192,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 8.186,
+    "top5pct": true,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 95,
+    "host": "KH0170",
+    "variant": "plata60_sal50_oro120_g5no",
+    "scale": 0.408,
+    "missing_frac": 0.0,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": -10.838,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 96,
+    "host": "KH0101",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.196,
+    "missing_frac": 0.174,
+    "ops": [
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": -3.519,
+    "top5pct": true,
+    "p": 0.04950495049504951,
+    "recuperado": true
+   },
+   {
+    "i": 97,
+    "host": "KH0247",
+    "variant": "plata60_sal50_oro116_g5si",
+    "scale": 0.233,
+    "missing_frac": 0.192,
+    "ops": [
+     "división"
+    ],
+    "at_group": 7,
+    "lr_original": 2.455,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 98,
+    "host": "KH0002",
+    "variant": "plata60_sal60_oro120_g5si",
+    "scale": 0.384,
+    "missing_frac": 0.077,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -2.005,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 99,
+    "host": "KH0521",
+    "variant": "plata120_sal40_oro120_g5no",
+    "scale": 0.594,
+    "missing_frac": 0.174,
+    "ops": [
+     "división"
+    ],
+    "at_group": 7,
+    "lr_original": -1.348,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 100,
+    "host": "KH0403",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.961,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": -7.647,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 101,
+    "host": "KH0473",
+    "variant": "plata60_sal60_oro120_g5si",
+    "scale": 0.228,
+    "missing_frac": 0.038,
+    "ops": [],
+    "at_group": 9,
+    "lr_original": 9.361,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 102,
+    "host": "KH0264",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.823,
+    "missing_frac": 0.038,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": 8.381,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 103,
+    "host": "KH0128",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.594,
+    "missing_frac": 0.217,
+    "ops": [],
+    "at_group": 3,
+    "lr_original": -8.337,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 104,
+    "host": "KH0206",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.473,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 1.651,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 105,
+    "host": "KH0405",
+    "variant": "plata60_sal40_oro116_g5si",
+    "scale": 0.968,
+    "missing_frac": 0.115,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -5.106,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 106,
+    "host": "KH0300",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.901,
+    "missing_frac": 0.174,
+    "ops": [
+     "división"
+    ],
+    "at_group": 2,
+    "lr_original": -1.583,
+    "top5pct": true,
+    "p": 0.010638297872340425,
+    "recuperado": true
+   },
+   {
+    "i": 107,
+    "host": "KH0139",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.571,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 4,
+    "lr_original": -10.727,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 108,
+    "host": "KH0591",
+    "variant": "plata120_sal40_oro120_g5no",
+    "scale": 0.735,
+    "missing_frac": 0.043,
+    "ops": [],
+    "at_group": 3,
+    "lr_original": 0.439,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 109,
+    "host": "KH0487",
+    "variant": "plata60_sal40_oro120_g5no",
+    "scale": 0.762,
+    "missing_frac": 0.043,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -11.99,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 110,
+    "host": "KH0219",
+    "variant": "plata120_sal40_oro120_g5no",
+    "scale": 0.895,
+    "missing_frac": 0.13,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 3,
+    "lr_original": -56.055,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 111,
+    "host": "KH0434",
+    "variant": "plata60_sal50_oro120_g5no",
+    "scale": 0.141,
+    "missing_frac": 0.174,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -14.819,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 112,
+    "host": "KH0482",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.657,
+    "missing_frac": 0.192,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -13.55,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 113,
+    "host": "KH0309",
+    "variant": "plata60_sal40_oro116_g5si",
+    "scale": 0.53,
+    "missing_frac": 0.192,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 8,
+    "lr_original": -19.598,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 114,
+    "host": "KH0537",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.244,
+    "missing_frac": 0.13,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 1.009,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 115,
+    "host": "KH0379",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.39,
+    "missing_frac": 0.154,
+    "ops": [
+     "división"
+    ],
+    "at_group": 3,
+    "lr_original": 10.903,
+    "top5pct": true,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 116,
+    "host": "KH0213",
+    "variant": "plata120_sal50_oro116_g5si",
+    "scale": 0.102,
+    "missing_frac": 0.115,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 10.159,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 117,
+    "host": "KH0439",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.892,
+    "missing_frac": 0.043,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 4,
+    "lr_original": -18.61,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 118,
+    "host": "KH0256",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.787,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": 0.303,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 119,
+    "host": "KH0597",
+    "variant": "plata60_sal60_oro116_g5no",
+    "scale": 0.579,
+    "missing_frac": 0.043,
+    "ops": [],
+    "at_group": 10,
+    "lr_original": -6.297,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 120,
+    "host": "KH0545",
+    "variant": "plata60_sal40_oro116_g5si",
+    "scale": 0.758,
+    "missing_frac": 0.077,
+    "ops": [
+     "división"
+    ],
+    "at_group": 2,
+    "lr_original": 5.722,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 121,
+    "host": "KH0129",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.932,
+    "missing_frac": 0.077,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 8,
+    "lr_original": -7.61,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 122,
+    "host": "KH0088",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.559,
+    "missing_frac": 0.154,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 3,
+    "lr_original": -7.492,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 123,
+    "host": "KH0514",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.145,
+    "missing_frac": 0.077,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 14,
+    "lr_original": -16.696,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 124,
+    "host": "KH0466",
+    "variant": "plata120_sal40_oro120_g5si",
+    "scale": 0.827,
+    "missing_frac": 0.154,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 13,
+    "lr_original": -6.892,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 125,
+    "host": "KH0432",
+    "variant": "plata120_sal40_oro120_g5si",
+    "scale": 0.112,
+    "missing_frac": 0.115,
+    "ops": [],
+    "at_group": 2,
+    "lr_original": 9.082,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 126,
+    "host": "KH0550",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.244,
+    "missing_frac": 0.0,
+    "ops": [],
+    "at_group": 6,
+    "lr_original": 0.816,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 127,
+    "host": "KH0033",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.116,
+    "missing_frac": 0.038,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -6.159,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 128,
+    "host": "KH0477",
+    "variant": "plata120_sal40_oro120_g5si",
+    "scale": 0.534,
+    "missing_frac": 0.077,
+    "ops": [
+     "división"
+    ],
+    "at_group": 3,
+    "lr_original": 3.035,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 129,
+    "host": "KH0518",
+    "variant": "plata120_sal60_oro120_g5si",
+    "scale": 0.354,
+    "missing_frac": 0.077,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -15.353,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 130,
+    "host": "KH0398",
+    "variant": "plata120_sal50_oro116_g5no",
+    "scale": 0.454,
+    "missing_frac": 0.087,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 7,
+    "lr_original": 7.666,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 131,
+    "host": "KH0026",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.73,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": -7.432,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 132,
+    "host": "KH0250",
+    "variant": "plata60_sal60_oro116_g5no",
+    "scale": 0.084,
+    "missing_frac": 0.13,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": 0.207,
+    "top5pct": true,
+    "p": 0.1724137931034483,
+    "recuperado": false
+   },
+   {
+    "i": 133,
+    "host": "KH0325",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.925,
+    "missing_frac": 0.192,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 3,
+    "lr_original": -5.817,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 134,
+    "host": "KH0522",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.098,
+    "missing_frac": 0.13,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 5,
+    "lr_original": -11.994,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 135,
+    "host": "KH0291",
+    "variant": "plata60_sal50_oro120_g5no",
+    "scale": 0.278,
+    "missing_frac": 0.043,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 6,
+    "lr_original": -10.167,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 136,
+    "host": "KH0588",
+    "variant": "plata60_sal50_oro116_g5no",
+    "scale": 0.585,
+    "missing_frac": 0.087,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": -6.025,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 137,
+    "host": "KH0459",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.071,
+    "missing_frac": 0.087,
+    "ops": [],
+    "at_group": 2,
+    "lr_original": -6.182,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 138,
+    "host": "KH0420",
+    "variant": "plata60_sal40_oro120_g5no",
+    "scale": 0.895,
+    "missing_frac": 0.13,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 4,
+    "lr_original": -2.381,
+    "top5pct": true,
+    "p": 0.04950495049504951,
+    "recuperado": true
+   },
+   {
+    "i": 139,
+    "host": "KH0147",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.537,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 4,
+    "lr_original": -5.203,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 140,
+    "host": "KH0248",
+    "variant": "plata120_sal40_oro120_g5no",
+    "scale": 0.323,
+    "missing_frac": 0.13,
+    "ops": [
+     "división"
+    ],
+    "at_group": 7,
+    "lr_original": 2.52,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 141,
+    "host": "KH0327",
+    "variant": "plata120_sal50_oro116_g5si",
+    "scale": 0.893,
+    "missing_frac": 0.077,
+    "ops": [
+     "división"
+    ],
+    "at_group": 2,
+    "lr_original": 6.926,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 142,
+    "host": "KH0318",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.635,
+    "missing_frac": 0.174,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 4,
+    "lr_original": -42.572,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 143,
+    "host": "KH0343",
+    "variant": "plata60_sal50_oro120_g5si",
+    "scale": 0.219,
+    "missing_frac": 0.115,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 4,
+    "lr_original": 7.811,
+    "top5pct": true,
+    "p": 0.078125,
+    "recuperado": false
+   },
+   {
+    "i": 144,
+    "host": "KH0248",
+    "variant": "plata60_sal60_oro120_g5si",
+    "scale": 0.59,
+    "missing_frac": 0.077,
+    "ops": [
+     "división"
+    ],
+    "at_group": 4,
+    "lr_original": 4.354,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 145,
+    "host": "KH0533",
+    "variant": "plata120_sal50_oro116_g5no",
+    "scale": 0.241,
+    "missing_frac": 0.087,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": -9.728,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 146,
+    "host": "KH0357",
+    "variant": "plata120_sal50_oro116_g5no",
+    "scale": 0.951,
+    "missing_frac": 0.174,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": -14.444,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 147,
+    "host": "KH0230",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.229,
+    "missing_frac": 0.087,
+    "ops": [],
+    "at_group": 5,
+    "lr_original": 0.116,
+    "top5pct": true,
+    "p": 0.05154639175257732,
+    "recuperado": false
+   },
+   {
+    "i": 148,
+    "host": "KH0166",
+    "variant": "plata60_sal40_oro120_g5si",
+    "scale": 0.537,
+    "missing_frac": 0.077,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": 10.007,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 149,
+    "host": "KH0046",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.546,
+    "missing_frac": 0.115,
+    "ops": [],
+    "at_group": 7,
+    "lr_original": -12.057,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 150,
+    "host": "KH0034",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.926,
+    "missing_frac": 0.087,
+    "ops": [],
+    "at_group": 80,
+    "lr_original": -0.053,
+    "top5pct": true,
+    "p": 0.014492753623188406,
+    "recuperado": true
+   },
+   {
+    "i": 151,
+    "host": "KH0044",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.639,
+    "missing_frac": 0.115,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": 8.864,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 152,
+    "host": "KH0450",
+    "variant": "plata120_sal40_oro120_g5no",
+    "scale": 0.478,
+    "missing_frac": 0.13,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 4,
+    "lr_original": -7.516,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 153,
+    "host": "KH0083",
+    "variant": "plata60_sal50_oro116_g5no",
+    "scale": 0.827,
+    "missing_frac": 0.13,
+    "ops": [],
+    "at_group": 34,
+    "lr_original": 1.348,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 154,
+    "host": "KH0480",
+    "variant": "plata60_sal40_oro120_g5si",
+    "scale": 0.304,
+    "missing_frac": 0.038,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": 1.356,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 155,
+    "host": "KH0127",
+    "variant": "plata60_sal60_oro116_g5no",
+    "scale": 0.357,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 13,
+    "lr_original": -20.877,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 156,
+    "host": "KH0564",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.84,
+    "missing_frac": 0.0,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": -4.215,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 157,
+    "host": "KH0450",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.438,
+    "missing_frac": 0.038,
+    "ops": [],
+    "at_group": 12,
+    "lr_original": 6.328,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 158,
+    "host": "KH0020",
+    "variant": "plata120_sal50_oro116_g5no",
+    "scale": 0.387,
+    "missing_frac": 0.0,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": 0.042,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 159,
+    "host": "KH0360",
+    "variant": "plata120_sal60_oro120_g5si",
+    "scale": 0.973,
+    "missing_frac": 0.038,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 5,
+    "lr_original": 4.341,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 160,
+    "host": "KH0399",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.542,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": -5.23,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 161,
+    "host": "KH0206",
+    "variant": "plata60_sal40_oro116_g5si",
+    "scale": 0.403,
+    "missing_frac": 0.038,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -2.533,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 162,
+    "host": "KH0480",
+    "variant": "plata60_sal60_oro116_g5no",
+    "scale": 0.697,
+    "missing_frac": 0.174,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": -4.137,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 163,
+    "host": "KH0149",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.922,
+    "missing_frac": 0.038,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 2,
+    "lr_original": 2.787,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 164,
+    "host": "KH0586",
+    "variant": "plata60_sal40_oro120_g5si",
+    "scale": 0.282,
+    "missing_frac": 0.0,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 27,
+    "lr_original": -18.62,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 165,
+    "host": "KH0316",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.302,
+    "missing_frac": 0.087,
+    "ops": [],
+    "at_group": 3,
+    "lr_original": -0.911,
+    "top5pct": true,
+    "p": 0.039603960396039604,
+    "recuperado": true
+   },
+   {
+    "i": 166,
+    "host": "KH0358",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.201,
+    "missing_frac": 0.038,
+    "ops": [],
+    "at_group": 7,
+    "lr_original": 7.787,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 167,
+    "host": "KH0284",
+    "variant": "plata60_sal50_oro116_g5no",
+    "scale": 0.66,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": -22.295,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 168,
+    "host": "KH0069",
+    "variant": "plata60_sal50_oro120_g5si",
+    "scale": 0.644,
+    "missing_frac": 0.115,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -12.398,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 169,
+    "host": "KH0536",
+    "variant": "plata120_sal40_oro120_g5no",
+    "scale": 0.484,
+    "missing_frac": 0.043,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 3,
+    "lr_original": -6.037,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 170,
+    "host": "KH0524",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.772,
+    "missing_frac": 0.038,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 10.915,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 171,
+    "host": "KH0352",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.374,
+    "missing_frac": 0.043,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": -1.235,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 172,
+    "host": "KH0496",
+    "variant": "plata60_sal40_oro120_g5si",
+    "scale": 0.923,
+    "missing_frac": 0.115,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -21.092,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 173,
+    "host": "KH0494",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.984,
+    "missing_frac": 0.077,
+    "ops": [],
+    "at_group": 5,
+    "lr_original": 3.588,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 174,
+    "host": "KH0373",
+    "variant": "plata120_sal50_oro120_g5si",
+    "scale": 0.339,
+    "missing_frac": 0.154,
+    "ops": [
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": 7.856,
+    "top5pct": true,
+    "p": 0.0297029702970297,
+    "recuperado": true
+   },
+   {
+    "i": 175,
+    "host": "KH0090",
+    "variant": "plata120_sal40_oro120_g5no",
+    "scale": 0.532,
+    "missing_frac": 0.13,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 4,
+    "lr_original": -13.516,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 176,
+    "host": "KH0381",
+    "variant": "plata120_sal40_oro120_g5si",
+    "scale": 0.669,
+    "missing_frac": 0.0,
+    "ops": [],
+    "at_group": 2,
+    "lr_original": 10.617,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 177,
+    "host": "KH0596",
+    "variant": "plata120_sal50_oro116_g5si",
+    "scale": 0.917,
+    "missing_frac": 0.038,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -16.883,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 178,
+    "host": "KH0541",
+    "variant": "plata60_sal40_oro120_g5no",
+    "scale": 0.469,
+    "missing_frac": 0.0,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": 3.46,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 179,
+    "host": "KH0059",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.62,
+    "missing_frac": 0.0,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 6,
+    "lr_original": 1.52,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 180,
+    "host": "KH0104",
+    "variant": "plata60_sal40_oro120_g5si",
+    "scale": 0.164,
+    "missing_frac": 0.0,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 6,
+    "lr_original": 2.384,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 181,
+    "host": "KH0532",
+    "variant": "plata60_sal50_oro116_g5no",
+    "scale": 0.133,
+    "missing_frac": 0.087,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -8.315,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 182,
+    "host": "KH0164",
+    "variant": "plata60_sal50_oro120_g5si",
+    "scale": 0.323,
+    "missing_frac": 0.192,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 9,
+    "lr_original": -8.726,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 183,
+    "host": "KH0459",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.414,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -7.158,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 184,
+    "host": "KH0544",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.661,
+    "missing_frac": 0.087,
+    "ops": [],
+    "at_group": 2,
+    "lr_original": 1.809,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 185,
+    "host": "KH0242",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.414,
+    "missing_frac": 0.038,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": 11.952,
+    "top5pct": true,
+    "p": 0.010309278350515464,
+    "recuperado": true
+   },
+   {
+    "i": 186,
+    "host": "KH0217",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.506,
+    "missing_frac": 0.115,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 3,
+    "lr_original": 7.102,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 187,
+    "host": "KH0468",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.442,
+    "missing_frac": 0.0,
+    "ops": [],
+    "at_group": 18,
+    "lr_original": 8.114,
+    "top5pct": true,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 188,
+    "host": "KH0161",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.708,
+    "missing_frac": 0.174,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -13.186,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 189,
+    "host": "KH0275",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.572,
+    "missing_frac": 0.043,
+    "ops": [],
+    "at_group": 21,
+    "lr_original": -1.367,
+    "top5pct": true,
+    "p": 0.04950495049504951,
+    "recuperado": true
+   },
+   {
+    "i": 190,
+    "host": "KH0214",
+    "variant": "plata120_sal40_oro120_g5si",
+    "scale": 0.659,
+    "missing_frac": 0.115,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 10.259,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 191,
+    "host": "KH0046",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.551,
+    "missing_frac": 0.038,
+    "ops": [],
+    "at_group": 2,
+    "lr_original": 6.136,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 192,
+    "host": "KH0068",
+    "variant": "plata60_sal50_oro116_g5no",
+    "scale": 0.673,
+    "missing_frac": 0.043,
+    "ops": [],
+    "at_group": 23,
+    "lr_original": 1.759,
+    "top5pct": true,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 193,
+    "host": "KH0534",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.897,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -157.22,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 194,
+    "host": "KH0086",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.23,
+    "missing_frac": 0.192,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 3,
+    "lr_original": -3.328,
+    "top5pct": true,
+    "p": 0.060240963855421686,
+    "recuperado": false
+   },
+   {
+    "i": 195,
+    "host": "KH0247",
+    "variant": "plata120_sal50_oro116_g5si",
+    "scale": 0.195,
+    "missing_frac": 0.154,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 18,
+    "lr_original": -17.343,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 196,
+    "host": "KH0435",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.336,
+    "missing_frac": 0.038,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 16,
+    "lr_original": -0.392,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 197,
+    "host": "KH0301",
+    "variant": "plata60_sal60_oro120_g5si",
+    "scale": 0.377,
+    "missing_frac": 0.115,
+    "ops": [
+     "división"
+    ],
+    "at_group": 7,
+    "lr_original": 6.628,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 198,
+    "host": "KH0359",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.805,
+    "missing_frac": 0.0,
+    "ops": [
+     "división"
+    ],
+    "at_group": 6,
+    "lr_original": 0.996,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 199,
+    "host": "KH0042",
+    "variant": "plata120_sal50_oro120_g5si",
+    "scale": 0.639,
+    "missing_frac": 0.038,
+    "ops": [],
+    "at_group": 9,
+    "lr_original": 7.019,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 200,
+    "host": "KH0494",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.238,
+    "missing_frac": 0.087,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 3,
+    "lr_original": 0.532,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 201,
+    "host": "KH0468",
+    "variant": "plata60_sal50_oro116_g5no",
+    "scale": 0.161,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 65,
+    "lr_original": -6.559,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 202,
+    "host": "KH0273",
+    "variant": "plata60_sal40_oro120_g5no",
+    "scale": 0.367,
+    "missing_frac": 0.13,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": -5.709,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 203,
+    "host": "KH0362",
+    "variant": "plata120_sal40_oro120_g5si",
+    "scale": 0.691,
+    "missing_frac": 0.154,
+    "ops": [],
+    "at_group": 4,
+    "lr_original": 8.197,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 204,
+    "host": "KH0180",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.408,
+    "missing_frac": 0.043,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": -2.542,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 205,
+    "host": "KH0116",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.74,
+    "missing_frac": 0.043,
+    "ops": [
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": -1.342,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 206,
+    "host": "KH0349",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.856,
+    "missing_frac": 0.154,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 17,
+    "lr_original": 4.749,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 207,
+    "host": "KH0360",
+    "variant": "plata120_sal50_oro120_g5si",
+    "scale": 0.714,
+    "missing_frac": 0.154,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 2,
+    "lr_original": 1.983,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 208,
+    "host": "KH0176",
+    "variant": "plata120_sal40_oro120_g5no",
+    "scale": 0.16,
+    "missing_frac": 0.13,
+    "ops": [],
+    "at_group": 4,
+    "lr_original": -1.282,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 209,
+    "host": "KH0027",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.317,
+    "missing_frac": 0.174,
+    "ops": [
+     "división"
+    ],
+    "at_group": 3,
+    "lr_original": 0.807,
+    "top5pct": true,
+    "p": 0.06666666666666667,
+    "recuperado": false
+   },
+   {
+    "i": 210,
+    "host": "KH0161",
+    "variant": "plata120_sal50_oro120_g5si",
+    "scale": 0.338,
+    "missing_frac": 0.038,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 2,
+    "lr_original": -13.711,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 211,
+    "host": "KH0224",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.709,
+    "missing_frac": 0.115,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 4,
+    "lr_original": -5.866,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 212,
+    "host": "KH0458",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.253,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": 3.811,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 213,
+    "host": "KH0067",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.123,
+    "missing_frac": 0.043,
+    "ops": [],
+    "at_group": 2,
+    "lr_original": 5.083,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 214,
+    "host": "KH0260",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.597,
+    "missing_frac": 0.043,
+    "ops": [],
+    "at_group": 2,
+    "lr_original": -3.566,
+    "top5pct": true,
+    "p": 0.06329113924050633,
+    "recuperado": false
+   },
+   {
+    "i": 215,
+    "host": "KH0412",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.77,
+    "missing_frac": 0.043,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": -7.735,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 216,
+    "host": "KH0250",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.296,
+    "missing_frac": 0.217,
+    "ops": [],
+    "at_group": 4,
+    "lr_original": 1.01,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 217,
+    "host": "KH0031",
+    "variant": "plata60_sal50_oro120_g5si",
+    "scale": 0.324,
+    "missing_frac": 0.154,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 10,
+    "lr_original": -12.1,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 218,
+    "host": "KH0191",
+    "variant": "plata120_sal50_oro116_g5no",
+    "scale": 0.158,
+    "missing_frac": 0.043,
+    "ops": [],
+    "at_group": 6,
+    "lr_original": -4.488,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 219,
+    "host": "KH0462",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.465,
+    "missing_frac": 0.043,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": 5.295,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 220,
+    "host": "KH0518",
+    "variant": "plata120_sal40_oro116_g5no",
+    "scale": 0.795,
+    "missing_frac": 0.13,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": -2.423,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 221,
+    "host": "KH0157",
+    "variant": "plata120_sal60_oro120_g5no",
+    "scale": 0.692,
+    "missing_frac": 0.13,
+    "ops": [],
+    "at_group": 8,
+    "lr_original": -8.19,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 222,
+    "host": "KH0111",
+    "variant": "plata120_sal50_oro116_g5si",
+    "scale": 0.355,
+    "missing_frac": 0.0,
+    "ops": [],
+    "at_group": 12,
+    "lr_original": 9.196,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 223,
+    "host": "KH0362",
+    "variant": "plata120_sal40_oro120_g5si",
+    "scale": 0.227,
+    "missing_frac": 0.192,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": 7.19,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 224,
+    "host": "KH0197",
+    "variant": "plata60_sal50_oro120_g5si",
+    "scale": 0.442,
+    "missing_frac": 0.077,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": 3.1,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 225,
+    "host": "KH0113",
+    "variant": "plata120_sal50_oro116_g5no",
+    "scale": 0.362,
+    "missing_frac": 0.13,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 7,
+    "lr_original": -0.113,
+    "top5pct": true,
+    "p": 0.039603960396039604,
+    "recuperado": true
+   },
+   {
+    "i": 226,
+    "host": "KH0459",
+    "variant": "plata60_sal40_oro116_g5si",
+    "scale": 0.794,
+    "missing_frac": 0.0,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 10.139,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 227,
+    "host": "KH0191",
+    "variant": "plata60_sal40_oro120_g5no",
+    "scale": 0.282,
+    "missing_frac": 0.043,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 7,
+    "lr_original": -18.623,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 228,
+    "host": "KH0101",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.175,
+    "missing_frac": 0.038,
+    "ops": [
+     "división"
+    ],
+    "at_group": 12,
+    "lr_original": 6.864,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 229,
+    "host": "KH0290",
+    "variant": "plata60_sal50_oro116_g5si",
+    "scale": 0.574,
+    "missing_frac": 0.192,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 4,
+    "lr_original": -1.407,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 230,
+    "host": "KH0047",
+    "variant": "plata60_sal40_oro116_g5si",
+    "scale": 0.089,
+    "missing_frac": 0.154,
+    "ops": [],
+    "at_group": 4,
+    "lr_original": 3.988,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 231,
+    "host": "KH0326",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.441,
+    "missing_frac": 0.174,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -28.217,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 232,
+    "host": "KH0169",
+    "variant": "plata60_sal50_oro120_g5si",
+    "scale": 0.445,
+    "missing_frac": 0.077,
+    "ops": [],
+    "at_group": 3,
+    "lr_original": 6.345,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 233,
+    "host": "KH0230",
+    "variant": "plata60_sal50_oro120_g5no",
+    "scale": 0.462,
+    "missing_frac": 0.13,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": -3.506,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 234,
+    "host": "KH0333",
+    "variant": "plata120_sal50_oro120_g5si",
+    "scale": 0.536,
+    "missing_frac": 0.115,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 0.022,
+    "top5pct": true,
+    "p": 0.011904761904761904,
+    "recuperado": true
+   },
+   {
+    "i": 235,
+    "host": "KH0139",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.97,
+    "missing_frac": 0.217,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -11.593,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 236,
+    "host": "KH0351",
+    "variant": "plata60_sal50_oro116_g5no",
+    "scale": 0.543,
+    "missing_frac": 0.0,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -19.727,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 237,
+    "host": "KH0486",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.692,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": -7.733,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 238,
+    "host": "KH0264",
+    "variant": "plata120_sal50_oro116_g5no",
+    "scale": 0.843,
+    "missing_frac": 0.043,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": -10.769,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 239,
+    "host": "KH0397",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.205,
+    "missing_frac": 0.077,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": 10.884,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 240,
+    "host": "KH0555",
+    "variant": "plata60_sal50_oro120_g5no",
+    "scale": 0.926,
+    "missing_frac": 0.13,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": -12.028,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 241,
+    "host": "KH0053",
+    "variant": "plata60_sal40_oro120_g5no",
+    "scale": 0.648,
+    "missing_frac": 0.043,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": -2.634,
+    "top5pct": true,
+    "p": 0.0297029702970297,
+    "recuperado": true
+   },
+   {
+    "i": 242,
+    "host": "KH0244",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.132,
+    "missing_frac": 0.154,
+    "ops": [
+     "división"
+    ],
+    "at_group": 2,
+    "lr_original": 2.369,
+    "top5pct": true,
+    "p": 0.039603960396039604,
+    "recuperado": true
+   },
+   {
+    "i": 243,
+    "host": "KH0308",
+    "variant": "plata120_sal50_oro120_g5no",
+    "scale": 0.746,
+    "missing_frac": 0.0,
+    "ops": [
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": -0.768,
+    "top5pct": true,
+    "p": 0.01818181818181818,
+    "recuperado": true
+   },
+   {
+    "i": 244,
+    "host": "KH0559",
+    "variant": "plata60_sal60_oro116_g5no",
+    "scale": 0.169,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 3,
+    "lr_original": -12.203,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 245,
+    "host": "KH0532",
+    "variant": "plata120_sal40_oro116_g5no",
+    "scale": 0.404,
+    "missing_frac": 0.087,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": 2.966,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 246,
+    "host": "KH0475",
+    "variant": "plata120_sal50_oro116_g5no",
+    "scale": 0.192,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 2,
+    "lr_original": -8.595,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 247,
+    "host": "KH0067",
+    "variant": "plata60_sal60_oro120_g5si",
+    "scale": 0.62,
+    "missing_frac": 0.077,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 9.045,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 248,
+    "host": "KH0334",
+    "variant": "plata120_sal40_oro116_g5no",
+    "scale": 0.395,
+    "missing_frac": 0.043,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": -6.182,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 249,
+    "host": "KH0219",
+    "variant": "plata60_sal60_oro116_g5no",
+    "scale": 0.388,
+    "missing_frac": 0.087,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 3,
+    "lr_original": 0.916,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 250,
+    "host": "KH0527",
+    "variant": "plata120_sal50_oro116_g5si",
+    "scale": 0.761,
+    "missing_frac": 0.077,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": 9.525,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 251,
+    "host": "KH0199",
+    "variant": "plata60_sal50_oro116_g5si",
+    "scale": 0.699,
+    "missing_frac": 0.077,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -24.425,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 252,
+    "host": "KH0331",
+    "variant": "plata60_sal60_oro116_g5no",
+    "scale": 0.095,
+    "missing_frac": 0.174,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": 9.503,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 253,
+    "host": "KH0531",
+    "variant": "plata120_sal50_oro116_g5si",
+    "scale": 0.115,
+    "missing_frac": 0.077,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 9.962,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 254,
+    "host": "KH0218",
+    "variant": "plata60_sal50_oro120_g5no",
+    "scale": 0.089,
+    "missing_frac": 0.087,
+    "ops": [],
+    "at_group": 4,
+    "lr_original": 0.066,
+    "top5pct": true,
+    "p": 0.0297029702970297,
+    "recuperado": true
+   },
+   {
+    "i": 255,
+    "host": "KH0106",
+    "variant": "plata120_sal50_oro120_g5si",
+    "scale": 0.754,
+    "missing_frac": 0.038,
+    "ops": [],
+    "at_group": 4,
+    "lr_original": 7.225,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 256,
+    "host": "KH0479",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.398,
+    "missing_frac": 0.115,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -5.06,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 257,
+    "host": "KH0286",
+    "variant": "plata120_sal40_oro116_g5no",
+    "scale": 0.892,
+    "missing_frac": 0.13,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 2,
+    "lr_original": -1.907,
+    "top5pct": true,
+    "p": 0.0297029702970297,
+    "recuperado": true
+   },
+   {
+    "i": 258,
+    "host": "KH0070",
+    "variant": "plata60_sal50_oro120_g5no",
+    "scale": 0.264,
+    "missing_frac": 0.13,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": -3.387,
+    "top5pct": true,
+    "p": 0.04950495049504951,
+    "recuperado": true
+   },
+   {
+    "i": 259,
+    "host": "KH0263",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.181,
+    "missing_frac": 0.115,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": 9.617,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 260,
+    "host": "KH0016",
+    "variant": "plata120_sal50_oro116_g5si",
+    "scale": 0.268,
+    "missing_frac": 0.077,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 2,
+    "lr_original": 1.768,
+    "top5pct": true,
+    "p": 0.04950495049504951,
+    "recuperado": true
+   },
+   {
+    "i": 261,
+    "host": "KH0440",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.132,
+    "missing_frac": 0.038,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -9.175,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 262,
+    "host": "KH0084",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.902,
+    "missing_frac": 0.13,
+    "ops": [],
+    "at_group": 24,
+    "lr_original": -36.668,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 263,
+    "host": "KH0291",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.404,
+    "missing_frac": 0.038,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 4,
+    "lr_original": -12.094,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 264,
+    "host": "KH0285",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.751,
+    "missing_frac": 0.087,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": -7.109,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 265,
+    "host": "KH0317",
+    "variant": "plata120_sal60_oro116_g5si",
+    "scale": 0.381,
+    "missing_frac": 0.115,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 2,
+    "lr_original": -6.683,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 266,
+    "host": "KH0314",
+    "variant": "plata60_sal40_oro116_g5si",
+    "scale": 0.415,
+    "missing_frac": 0.038,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": 7.023,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 267,
+    "host": "KH0208",
+    "variant": "plata120_sal50_oro120_g5si",
+    "scale": 0.5,
+    "missing_frac": 0.192,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 2.752,
+    "top5pct": true,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 268,
+    "host": "KH0196",
+    "variant": "plata120_sal50_oro120_g5si",
+    "scale": 0.471,
+    "missing_frac": 0.115,
+    "ops": [],
+    "at_group": 4,
+    "lr_original": -5.474,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 269,
+    "host": "KH0504",
+    "variant": "plata60_sal40_oro120_g5si",
+    "scale": 0.539,
+    "missing_frac": 0.154,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 22,
+    "lr_original": -5.165,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 270,
+    "host": "KH0464",
+    "variant": "plata120_sal50_oro120_g5si",
+    "scale": 0.789,
+    "missing_frac": 0.038,
+    "ops": [
+     "división"
+    ],
+    "at_group": 8,
+    "lr_original": 6.005,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 271,
+    "host": "KH0335",
+    "variant": "plata60_sal50_oro120_g5no",
+    "scale": 0.379,
+    "missing_frac": 0.174,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 2,
+    "lr_original": 6.043,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 272,
+    "host": "KH0439",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.127,
+    "missing_frac": 0.13,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 4,
+    "lr_original": -13.833,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 273,
+    "host": "KH0300",
+    "variant": "plata60_sal60_oro116_g5no",
+    "scale": 0.597,
+    "missing_frac": 0.0,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 4,
+    "lr_original": 4.32,
+    "top5pct": true,
+    "p": 0.01,
+    "recuperado": true
+   },
+   {
+    "i": 274,
+    "host": "KH0487",
+    "variant": "plata120_sal60_oro120_g5si",
+    "scale": 0.289,
+    "missing_frac": 0.154,
+    "ops": [
+     "división"
+    ],
+    "at_group": 4,
+    "lr_original": -1.128,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 275,
+    "host": "KH0027",
+    "variant": "plata60_sal60_oro120_g5no",
+    "scale": 0.142,
+    "missing_frac": 0.0,
+    "ops": [],
+    "at_group": 4,
+    "lr_original": -0.72,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 276,
+    "host": "KH0393",
+    "variant": "plata60_sal60_oro120_g5si",
+    "scale": 0.73,
+    "missing_frac": 0.192,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": -4.807,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 277,
+    "host": "KH0458",
+    "variant": "plata120_sal40_oro120_g5no",
+    "scale": 0.837,
+    "missing_frac": 0.13,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": -2.362,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 278,
+    "host": "KH0159",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.216,
+    "missing_frac": 0.087,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 3,
+    "lr_original": -12.044,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 279,
+    "host": "KH0591",
+    "variant": "plata120_sal60_oro120_g5si",
+    "scale": 0.218,
+    "missing_frac": 0.077,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 2,
+    "lr_original": 2.848,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 280,
+    "host": "KH0046",
+    "variant": "plata60_sal40_oro116_g5si",
+    "scale": 0.761,
+    "missing_frac": 0.0,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 5,
+    "lr_original": 2.064,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 281,
+    "host": "KH0353",
+    "variant": "plata60_sal60_oro120_g5si",
+    "scale": 0.623,
+    "missing_frac": 0.0,
+    "ops": [],
+    "at_group": 2,
+    "lr_original": 6.222,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 282,
+    "host": "KH0576",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.826,
+    "missing_frac": 0.192,
+    "ops": [
+     "división",
+     "fusión"
+    ],
+    "at_group": 17,
+    "lr_original": -3.663,
+    "top5pct": true,
+    "p": 0.0297029702970297,
+    "recuperado": true
+   },
+   {
+    "i": 283,
+    "host": "KH0539",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.842,
+    "missing_frac": 0.174,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": -10.242,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 284,
+    "host": "KH0160",
+    "variant": "plata120_sal50_oro120_g5si",
+    "scale": 0.57,
+    "missing_frac": 0.154,
+    "ops": [
+     "división"
+    ],
+    "at_group": 9,
+    "lr_original": -4.452,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 285,
+    "host": "KH0223",
+    "variant": "plata60_sal50_oro116_g5no",
+    "scale": 0.85,
+    "missing_frac": 0.174,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": -20.203,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 286,
+    "host": "KH0091",
+    "variant": "plata60_sal60_oro116_g5si",
+    "scale": 0.058,
+    "missing_frac": 0.115,
+    "ops": [
+     "división"
+    ],
+    "at_group": 0,
+    "lr_original": 7.509,
+    "top5pct": true,
+    "p": 0.45454545454545453,
+    "recuperado": false
+   },
+   {
+    "i": 287,
+    "host": "KH0478",
+    "variant": "plata60_sal40_oro120_g5no",
+    "scale": 0.734,
+    "missing_frac": 0.043,
+    "ops": [],
+    "at_group": 17,
+    "lr_original": -4.967,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 288,
+    "host": "KH0115",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.161,
+    "missing_frac": 0.0,
+    "ops": [],
+    "at_group": 1,
+    "lr_original": -7.494,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 289,
+    "host": "KH0383",
+    "variant": "plata60_sal60_oro120_g5si",
+    "scale": 0.102,
+    "missing_frac": 0.038,
+    "ops": [],
+    "at_group": 0,
+    "lr_original": 13.556,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 290,
+    "host": "KH0005",
+    "variant": "plata60_sal40_oro116_g5si",
+    "scale": 0.596,
+    "missing_frac": 0.077,
+    "ops": [],
+    "at_group": 5,
+    "lr_original": -4.236,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 291,
+    "host": "KH0006",
+    "variant": "plata60_sal50_oro116_g5si",
+    "scale": 0.958,
+    "missing_frac": 0.192,
+    "ops": [
+     "fusión",
+     "fusión"
+    ],
+    "at_group": 6,
+    "lr_original": -11.789,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 292,
+    "host": "KH0532",
+    "variant": "plata120_sal60_oro116_g5no",
+    "scale": 0.459,
+    "missing_frac": 0.13,
+    "ops": [
+     "división"
+    ],
+    "at_group": 1,
+    "lr_original": 2.261,
+    "top5pct": true,
+    "p": 0.019801980198019802,
+    "recuperado": true
+   },
+   {
+    "i": 293,
+    "host": "KH0422",
+    "variant": "plata60_sal50_oro116_g5si",
+    "scale": 0.932,
+    "missing_frac": 0.154,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 0,
+    "lr_original": -10.207,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 294,
+    "host": "KH0493",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.24,
+    "missing_frac": 0.115,
+    "ops": [
+     "fusión",
+     "división"
+    ],
+    "at_group": 2,
+    "lr_original": -9.013,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 295,
+    "host": "KH0516",
+    "variant": "plata60_sal50_oro116_g5si",
+    "scale": 0.433,
+    "missing_frac": 0.0,
+    "ops": [],
+    "at_group": 7,
+    "lr_original": 8.072,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 296,
+    "host": "KH0371",
+    "variant": "plata60_sal60_oro116_g5no",
+    "scale": 0.507,
+    "missing_frac": 0.217,
+    "ops": [],
+    "at_group": 8,
+    "lr_original": -3.975,
+    "top5pct": true,
+    "p": 0.039603960396039604,
+    "recuperado": true
+   },
+   {
+    "i": 297,
+    "host": "KH0562",
+    "variant": "plata60_sal40_oro120_g5si",
+    "scale": 0.602,
+    "missing_frac": 0.115,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 6,
+    "lr_original": -15.314,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   },
+   {
+    "i": 298,
+    "host": "KH0052",
+    "variant": "plata120_sal40_oro116_g5si",
+    "scale": 0.389,
+    "missing_frac": 0.038,
+    "ops": [
+     "división",
+     "división"
+    ],
+    "at_group": 10,
+    "lr_original": 3.558,
+    "top5pct": true,
+    "p": 0.009900990099009901,
+    "recuperado": true
+   },
+   {
+    "i": 299,
+    "host": "KH0320",
+    "variant": "plata60_sal40_oro116_g5no",
+    "scale": 0.772,
+    "missing_frac": 0.043,
+    "ops": [
+     "fusión"
+    ],
+    "at_group": 1,
+    "lr_original": -17.756,
+    "top5pct": false,
+    "p": null,
+    "recuperado": false
+   }
+  ]
+ },
+ "multiverso": {
+  "universos": 288,
+  "estabilidad": 0.306,
+  "por_combinacion": {
+   "k50_color_0.7/0.6": 0.0,
+   "k50_color_0.9/0.8": 0.0,
+   "k50_sincolor_0.7/0.6": 0.0,
+   "k50_sincolor_0.9/0.8": 0.0,
+   "k150_color_0.7/0.6": 0.5,
+   "k150_color_0.9/0.8": 1.0,
+   "k150_sincolor_0.7/0.6": 0.0,
+   "k150_sincolor_0.9/0.8": 0.0,
+   "k400_color_0.7/0.6": 0.75,
+   "k400_color_0.9/0.8": 1.0,
+   "k400_sincolor_0.7/0.6": 0.0,
+   "k400_sincolor_0.9/0.8": 0.417
+  },
+  "top5_principal": [
+   "KH0246",
+   "KH0104",
+   "KH0583",
+   "KH0501",
+   "KH0433"
+  ],
+  "pct_universos_top10_top10": {
+   "KH0246": 100.0,
+   "KH0104": 99.0,
+   "KH0583": 77.1,
+   "KH0501": 82.6,
+   "KH0433": 33.0,
+   "KH0568": 47.9,
+   "KH0581": 95.8,
+   "KH0502": 23.6,
+   "KH0290": 23.3,
+   "KH0465": 36.8
+  },
+  "universos_detalle": [
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0322"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0322",
+     "KH0104",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0322"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0322",
+     "KH0104",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0322"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0322"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0104",
+     "KH0322",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0322"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0322",
+     "KH0104",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0322",
+     "KH0104",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0322",
+     "KH0104",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0322",
+     "KH0104",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0322",
+     "KH0104",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0322",
+     "KH0104",
+     "KH0167"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0516",
+     "KH0246",
+     "KH0104",
+     "KH0110"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0265",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0265"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0265",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0265"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0265",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0265"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0265",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0265"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0265",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0265"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0265",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0265"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0265",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0265"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0265",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0265"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0265",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0265"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0265",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0265"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0265",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0265"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0265",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0265"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0265",
+     "KH0312",
+     "KH0104"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0312"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0265",
+     "KH0312",
+     "KH0104"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0312"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0265",
+     "KH0312",
+     "KH0501"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0265",
+     "KH0312"
+    ],
+    "comparte": 1
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0265",
+     "KH0312",
+     "KH0501"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0265",
+     "KH0312"
+    ],
+    "comparte": 1
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0265",
+     "KH0312",
+     "KH0290"
+    ],
+    "comparte": 1
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0312"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0265",
+     "KH0312",
+     "KH0290"
+    ],
+    "comparte": 1
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0312"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0265",
+     "KH0312",
+     "KH0104"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0265"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0265",
+     "KH0312",
+     "KH0104"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0104",
+     "KH0265"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0265",
+     "KH0312",
+     "KH0501"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0265",
+     "KH0312"
+    ],
+    "comparte": 1
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0265",
+     "KH0312",
+     "KH0501"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0265",
+     "KH0312"
+    ],
+    "comparte": 1
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0265",
+     "KH0312",
+     "KH0104"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro120_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0265",
+     "KH0312"
+    ],
+    "comparte": 1
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0265",
+     "KH0312",
+     "KH0104"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 50,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro116_g5no",
+    "top5": [
+     "KH0581",
+     "KH0246",
+     "KH0263",
+     "KH0265",
+     "KH0312"
+    ],
+    "comparte": 1
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro120_g5si",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro120_g5no",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0186",
+     "KH0583"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro116_g5si",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro116_g5no",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0186",
+     "KH0583"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro120_g5si",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro120_g5no",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0186",
+     "KH0583"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro116_g5si",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro116_g5no",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0186",
+     "KH0583"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro120_g5si",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro120_g5no",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0186",
+     "KH0583"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro116_g5si",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro116_g5no",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0186",
+     "KH0583"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro120_g5si",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro120_g5no",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0583",
+     "KH0186"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro116_g5si",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro116_g5no",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0583",
+     "KH0186"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0186",
+     "KH0583"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0186",
+     "KH0583"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro120_g5si",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro120_g5no",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0186",
+     "KH0583"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro116_g5si",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro116_g5no",
+    "top5": [
+     "KH0104",
+     "KH0246",
+     "KH0581",
+     "KH0186",
+     "KH0583"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0583",
+     "KH0501",
+     "KH0433"
+    ],
+    "comparte": 5
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0583",
+     "KH0501",
+     "KH0433"
+    ],
+    "comparte": 5
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0583",
+     "KH0501",
+     "KH0433"
+    ],
+    "comparte": 5
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0583",
+     "KH0501",
+     "KH0433"
+    ],
+    "comparte": 5
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0583",
+     "KH0501",
+     "KH0433"
+    ],
+    "comparte": 5
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0583",
+     "KH0501",
+     "KH0433"
+    ],
+    "comparte": 5
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0583",
+     "KH0501",
+     "KH0433"
+    ],
+    "comparte": 5
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0583",
+     "KH0501",
+     "KH0433"
+    ],
+    "comparte": 5
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0583",
+     "KH0501",
+     "KH0568"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0583",
+     "KH0501",
+     "KH0568"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0583",
+     "KH0501",
+     "KH0568"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0583",
+     "KH0501",
+     "KH0433"
+    ],
+    "comparte": 5
+   },
+   {
+    "kappa": 150,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0583",
+     "KH0501"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0312",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0313"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0312",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0313"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0312",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0313"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0312",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0313"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0312",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0313"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0312",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0313"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0312",
+     "KH0568",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0312",
+     "KH0568",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0312",
+     "KH0568",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0312",
+     "KH0568",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0312",
+     "KH0568",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0312",
+     "KH0568",
+     "KH0009"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0104",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0104",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0104",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0581",
+     "KH0104",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0104",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0104",
+     "KH0581",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0104",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0581",
+     "KH0312",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0104",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0312",
+     "KH0581",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0104",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0312",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0104",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0312",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0568",
+     "KH0104",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0312",
+     "KH0104",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0568",
+     "KH0104",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0312",
+     "KH0104",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0104",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0312",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0104",
+     "KH0568",
+     "KH0501"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 150,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0581",
+     "KH0104",
+     "KH0312",
+     "KH0568"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0104"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0501",
+     "KH0581",
+     "KH0243"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0104"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0104",
+     "KH0501",
+     "KH0581",
+     "KH0243"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0104"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0581",
+     "KH0104",
+     "KH0243"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0104"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0581",
+     "KH0104",
+     "KH0243"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0104"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0581",
+     "KH0104",
+     "KH0243"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0104"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0581",
+     "KH0104",
+     "KH0243"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0104"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0581",
+     "KH0104",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0104"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0581",
+     "KH0104",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0104"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0581",
+     "KH0104",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0104"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0581",
+     "KH0104",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro120_g5si",
+    "top5": [
+     "KH0581",
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0104"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0581",
+     "KH0104",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro116_g5si",
+    "top5": [
+     "KH0581",
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0104"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0581",
+     "KH0104",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro120_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0583",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro120_g5no",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0104",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro116_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0583",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro116_g5no",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0104",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro120_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0583",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0583",
+     "KH0104",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro116_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0583",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0583",
+     "KH0104",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro120_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0583",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro120_g5no",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0104",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro116_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0433",
+     "KH0583",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro116_g5no",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0104",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro120_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0433",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro120_g5no",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0104",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro116_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0433",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro116_g5no",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0104",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro120_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0433",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro120_g5no",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0104",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro116_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0433",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro116_g5no",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0104",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro120_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0433",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro120_g5no",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0104",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro116_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0433",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": true,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro116_g5no",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0583",
+     "KH0104",
+     "KH0581"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0433"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0313",
+     "KH0104"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0433"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal40_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0313",
+     "KH0104"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0433"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0313",
+     "KH0581"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0433"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal60_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0313",
+     "KH0581"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0433"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0313",
+     "KH0104"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0433"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata60_sal50_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0313",
+     "KH0104"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0433"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0104",
+     "KH0581"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0433"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal40_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0104",
+     "KH0581"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0433"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0583"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0433"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal60_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0313"
+    ],
+    "comparte": 2
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0433"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0104"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0433"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.7,
+     0.6
+    ],
+    "variante": "plata120_sal50_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0581",
+     "KH0104"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro120_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0312",
+     "KH0433",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0583",
+     "KH0313"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro116_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0312",
+     "KH0433",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal40_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0583",
+     "KH0313"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0433",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0501",
+     "KH0313",
+     "KH0583"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0433",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal60_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0312",
+     "KH0501",
+     "KH0313",
+     "KH0583"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0433",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0583",
+     "KH0313"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0433",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata60_sal50_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0313",
+     "KH0583"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro120_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0312",
+     "KH0433",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0583",
+     "KH0568"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro116_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0312",
+     "KH0433",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal40_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0583",
+     "KH0568"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro120_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0433",
+     "KH0568"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0583",
+     "KH0568"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro116_g5si",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0433",
+     "KH0568"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal60_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0583",
+     "KH0568"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro120_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0312",
+     "KH0433",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro120_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0583",
+     "KH0568"
+    ],
+    "comparte": 3
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro116_g5si",
+    "top5": [
+     "KH0501",
+     "KH0246",
+     "KH0312",
+     "KH0433",
+     "KH0583"
+    ],
+    "comparte": 4
+   },
+   {
+    "kappa": 400,
+    "color": false,
+    "cierres": [
+     0.9,
+     0.8
+    ],
+    "variante": "plata120_sal50_oro116_g5no",
+    "top5": [
+     "KH0246",
+     "KH0501",
+     "KH0312",
+     "KH0583",
+     "KH0568"
+    ],
+    "comparte": 3
+   }
+  ]
+ },
+ "sin_color": {
+  "top10": [
+   "KH0246",
+   "KH0312",
+   "KH0104",
+   "KH0568",
+   "KH0501",
+   "KH0583",
+   "KH0536",
+   "KH0009",
+   "KH0433",
+   "KH0580"
+  ],
+  "puesto_top5": {
+   "KH0246": 1,
+   "KH0104": 3,
+   "KH0583": 6,
+   "KH0501": 5,
+   "KH0433": 9
+  }
+ },
+ "criterios": {
+  "1_cobertura": {
+   "umbral": ">= 300 evaluables",
+   "valor": 328,
+   "cumple": true
+  },
+  "2_estabilidad": {
+   "umbral": ">= 80 % de universos con >= 4 del top 5",
+   "valor": 0.306,
+   "universos": 288,
+   "cumple": false
+  },
+  "3_sensibilidad": {
+   "umbral": ">= 80 % de plantados recuperados con <= 20 % de vacíos",
+   "valor": 0.534,
+   "n": 296,
+   "cumple": false
+  },
+  "4_especificidad": {
+   "umbral": "LR original > mediana de las 179 permutadas en cada candidato del top 5",
+   "valor": {
+    "KH0246": true,
+    "KH0104": true,
+    "KH0583": true,
+    "KH0501": true,
+    "KH0433": false
+   },
+   "top10_que_superan": 9,
+   "cumple": false
+  },
+  "5_color": {
+   "umbral": "cada candidato del top 5 sigue en el top 10 sin color",
+   "valor": {
+    "KH0246": 1,
+    "KH0104": 3,
+    "KH0583": 6,
+    "KH0501": 5,
+    "KH0433": 9
+   },
+   "cumple": true
+  }
+ }
+}
