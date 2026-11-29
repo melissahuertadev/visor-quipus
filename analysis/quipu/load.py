@@ -13,7 +13,10 @@ import sqlite3
 NON_PENDANT = {"T", "TPA", "M", "K", "PA", "X", "A", "B", "C", "D", "E", "F"}
 
 
-def load(db_path, exclude_non_pendants=True, drop_group_zero=True):
+def load(db_path, exclude_non_pendants=True, drop_group_zero=True, sin_nudos_cero=False):
+    """sin_nudos_cero: variante de sensibilidad declarada. Por defecto (False) una cuerda sin nudos
+    (value_status «no_knots») es un vacío, como piden las bases; con True vale 0, como respondió la
+    organización. omitted_knots e invalid_contribution siguen siendo vacíos en los dos casos."""
     con = sqlite3.connect(db_path)
     con.row_factory = sqlite3.Row
     quipus = {r["quipu_id"]: dict(r) for r in con.execute("select * from quipu")}
@@ -24,6 +27,8 @@ def load(db_path, exclude_non_pendants=True, drop_group_zero=True):
     nodes = {}
     for r in rows:
         v = r["total_value"] if r["value_status"] == "available" else None
+        if sin_nudos_cero and r["value_status"] == "no_knots":
+            v = 0
         nodes[r["cord_id"]] = {
             "cord_id": r["cord_id"], "quipu_id": r["quipu_id"], "record_index": r["record_index"],
             "level": r["okr_level"], "parent": r["parent_cord_id"], "order": r["recorded_order"],

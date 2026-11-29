@@ -1,0 +1,1223 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Explorador clásico</title>
+<link rel="icon" href="assets/marca/favicon.svg" type="image/svg+xml">
+<meta name="description" content="Explorador 3D de los quipus del corpus Open Quipu frente al modelo de Huánuco 1549 (QU1001).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/estilo.css">
+<style>
+/* Layout: barra de página | lista de registros · escena (3D o esquema) con franja enlazada · ficha.
+   Escritorio: todo cabe en la pantalla y cada columna se desplaza sola. Móvil: lista arriba, escena, ficha abajo. */
+body { display: flex; flex-direction: column; height: 100dvh; font-size: 14px; line-height: 1.5; }
+.pagebar { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; border-bottom: 1px solid var(--line);
+  padding-block: 10px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.pagebar h1 { font-size: 20px; }
+.pagebar p { margin: 0; color: var(--muted); font-size: 13px; }
+.pagebar .acts { margin-left: auto; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.btn { font: 600 12.5px var(--f-body); background: none; border: 1px solid var(--line); color: var(--ink); padding: 5px 12px; border-radius: 999px; cursor: pointer; text-decoration: none; display: inline-flex; gap: 6px; align-items: center; }
+.btn:hover { background: var(--accent-soft); }
+.btn.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+main.explorer { flex: 1; min-height: 0; display: grid; grid-template-columns: 260px minmax(0, 1fr) 380px; }
+aside.list { border-right: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; background: var(--panel); }
+.filters { padding: 12px; display: grid; gap: 8px; border-bottom: 1px solid var(--line); }
+.filters input, .filters select { width: 100%; font: 13px var(--f-body); padding: 7px 9px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink); }
+ul#records { list-style: none; margin: 0; padding: 0; overflow-y: auto; flex: 1; min-height: 120px; }
+ul#records li { display: grid; grid-template-columns: 34px 1fr auto; gap: 2px 8px; padding: 8px 12px; border-bottom: 1px solid var(--line); cursor: pointer; align-items: baseline; }
+ul#records li:hover { background: var(--accent-soft); }
+ul#records li[aria-current="true"] { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+ul#records li:focus-visible { outline-offset: -2px; }
+.rk { font: 500 12px var(--f-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.nm { font: 600 13px var(--f-body); }
+.sc { font: 500 12px var(--f-mono); font-variant-numeric: tabular-nums; }
+.sub { grid-column: 2 / 4; color: var(--muted); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pill { font-size: 10px; padding: 1px 6px; }
+
+/* escena */
+section.stage { display: flex; flex-direction: column; min-height: 0; min-width: 0; background: var(--scene); }
+.stage-bar { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; padding: 8px 10px; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--panel) 70%, transparent); }
+.stage-bar .title { font: 700 15px var(--f-display); margin-right: 4px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--panel); }
+.seg button { font: 600 12px var(--f-body); border: 0; background: none; color: var(--ink); padding: 4px 10px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.seg button:focus-visible { outline-offset: -3px; }
+.tg { display: inline-flex; gap: 6px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; font-size: 12px; cursor: pointer; }
+.tg input { margin: 0; accent-color: var(--accent); }
+.viewport { position: relative; flex: 1; min-height: 300px; overflow: hidden; }
+#scene { position: absolute; inset: 0; }
+#scene canvas { display: block; width: 100%; height: 100%; }
+#scene canvas:focus { outline: none; }
+#scene canvas:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.vp-tag { position: absolute; top: 8px; font: 600 11px var(--f-body); letter-spacing: .04em; text-transform: uppercase; background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 2px 7px; pointer-events: none; color: var(--muted); }
+#divider { position: absolute; background: var(--line); pointer-events: none; }
+#hotspots { position: absolute; inset: 0; pointer-events: none; }
+.hs { position: absolute; left: 0; top: 0; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; border: 2px solid var(--panel); background: var(--ink); color: var(--bg);
+  font: 700 12px var(--f-mono); cursor: pointer; pointer-events: auto; box-shadow: 0 1px 4px rgba(0,0,0,.3); display: grid; place-items: center; padding: 0; }
+.hs.missing { background: var(--panel); color: var(--ink); border: 2px dashed var(--ink); }
+.hs.closer { background: var(--accent); color: #fff; }
+.hs[aria-expanded="true"] { outline: 3px solid var(--accent); outline-offset: 2px; }
+.hs:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+#tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--bg); font: 12px/1.4 var(--f-mono); padding: 6px 8px; border-radius: 4px; white-space: nowrap; transform: translate(12px, 12px); z-index: 4; }
+.legend { position: absolute; left: 10px; bottom: 10px; right: 10px; display: flex; flex-wrap: wrap; gap: 6px; pointer-events: none; }
+.legend span { font-size: 11px; background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 2px 6px; display: inline-flex; gap: 5px; align-items: center; }
+.legend i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.hint { position: absolute; right: 10px; top: 8px; font-size: 11px; color: var(--muted); background: color-mix(in srgb, var(--scene) 80%, transparent); padding: 1px 6px; border-radius: 4px; pointer-events: none; text-align: right; }
+.disclaimer { font-style: italic; }
+.hint.side { top: auto; bottom: 64px; }
+#schem { position: absolute; inset: 0; overflow: auto; background: var(--panel); }
+#schem:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+#schem svg text { font: 9px var(--f-mono); fill: var(--muted); }
+#schem svg .ink { fill: var(--ink); }
+#schem svg .lbl { font: 600 11px var(--f-body); fill: var(--ink); }
+#schem .cg { cursor: pointer; }
+#schem .cg.focus .hit { fill: color-mix(in srgb, #ffd400 45%, transparent); }
+
+/* artículo de una anotación */
+#article { position: absolute; top: 10px; right: 10px; bottom: 10px; width: min(340px, calc(100% - 20px)); background: var(--panel); border: 1px solid var(--line); border-radius: var(--r);
+  box-shadow: 0 10px 30px rgba(0,0,0,.18); overflow-y: auto; padding: 14px 16px; z-index: 5; display: grid; align-content: start; gap: 8px; }
+#article .ah { display: flex; gap: 8px; align-items: start; }
+#article .ah .num { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: var(--bg); display: grid; place-items: center; font: 700 12px var(--f-mono); }
+#article h2 { font-size: 18px; flex: 1; }
+#article p { margin: 0; font-size: 13px; }
+#article .x { flex: none; }
+#article dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; font-size: 12.5px; }
+#article dt { color: var(--muted); }
+#article dd { margin: 0; font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+#article .nav { display: flex; gap: 6px; margin-top: 4px; }
+
+/* franja 2D enlazada */
+#strip { flex: none; height: 92px; background: var(--panel); border-top: 1px solid var(--line); overflow-x: auto; overflow-y: hidden; }
+#strip svg text { font: 9px var(--f-mono); fill: var(--muted); }
+#strip .lbl { font: 600 10px var(--f-body); fill: var(--ink); }
+#strip g[data-i] { cursor: pointer; }
+
+/* ficha */
+aside.detail { border-left: 1px solid var(--line); overflow-y: auto; background: var(--panel); padding: 16px; display: grid; gap: 18px; align-content: start; min-width: 0; }
+aside.detail h2 { font-size: 22px; }
+aside.detail h3 { margin: 0 0 8px; }
+.meta { color: var(--muted); font-size: 12.5px; margin-top: 4px; }
+.kv { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.kv > div { border: 1px solid var(--line); border-radius: 6px; padding: 8px; min-width: 0; }
+.kv b { display: block; font: 600 18px var(--f-mono); font-variant-numeric: tabular-nums; }
+.kv small { color: var(--muted); font-size: 11px; }
+.bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; margin-top: 4px; }
+.bar i { display: block; height: 100%; background: var(--accent); }
+table.cats { font-size: 12px; }
+table.cats th { padding: 4px; }
+table.cats td { padding: 5px 4px; }
+.mk { font-weight: 700; }
+.mk.y { color: var(--ok); } .mk.n { color: var(--warn); }
+.swatch { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; border: 1px solid var(--line); }
+.note strong { color: var(--ink); }
+aside.detail svg text { fill: var(--muted); font: 10px var(--f-mono); }
+aside.detail svg .axis { stroke: var(--line); }
+.attk { border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font-size: 12.5px; }
+.attk b { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.prov { border: 1px solid var(--line); border-radius: 6px; padding: 10px; font-size: 12.5px; display: grid; gap: 4px; margin: 0; }
+.prov dt { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; }
+.prov dd { margin: 0 0 4px; }
+ol.annos { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+ol.annos button { width: 100%; text-align: left; display: flex; gap: 8px; align-items: baseline; font: 13px var(--f-body); color: var(--ink); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; cursor: pointer; }
+ol.annos button:hover { background: var(--accent-soft); }
+ol.annos b { font: 700 12px var(--f-mono); min-width: 18px; }
+.keys { font-size: 12px; color: var(--muted); }
+kbd { font: 500 11px var(--f-mono); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 4px; background: var(--bg); color: var(--ink); }
+
+#tour { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: min(380px, calc(100vw - 32px)); background: var(--ink); color: var(--bg); border-radius: 10px; padding: 14px 16px; z-index: 40; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+#tour h2 { margin: 0 0 6px; font: 700 15px var(--f-display); }
+#tour p { margin: 0 0 10px; font-size: 13px; line-height: 1.45; }
+#tour a { color: inherit; font-weight: 600; }
+#tour .row { display: flex; gap: 8px; align-items: center; }
+#tour button { font: 600 12px var(--f-body); border: 1px solid currentColor; background: none; color: inherit; border-radius: 999px; padding: 4px 10px; cursor: pointer; }
+#tour button:disabled { opacity: .45; cursor: default; }
+#tour .n { margin-right: auto; font: 500 11px var(--f-mono); opacity: .8; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (max-width: 1100px) {
+  body { height: auto; min-height: 100dvh; }
+  main.explorer { grid-template-columns: 230px minmax(0, 1fr); }
+  aside.list { max-height: 78vh; }
+  section.stage { height: 78vh; }
+  aside.detail { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--line); }
+}
+@media (max-width: 700px) {
+  main.explorer { grid-template-columns: minmax(0, 1fr); }
+  aside.list { border-right: 0; max-height: 240px; border-bottom: 1px solid var(--line); }
+  section.stage { height: min(82vh, 640px); }
+  .pagebar .acts { margin-left: 0; }
+  .hint { display: none; }
+  #article { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; max-height: 62%; }
+  .kv b { font-size: 15px; }
+}
+
+/* Sistema de sala en la vista clásica: encabezado en el flujo, botones píldora, paneles de vidrio oscuro. */
+body > .sitehead { position: relative !important; background: var(--bg) !important; border-bottom: 1px solid var(--line) !important; }
+.pagebar { border-bottom-color: var(--line); padding-block: 14px; }
+.pagebar h1 { font-size: clamp(22px, 2.4vw, 30px); }
+.pagebar p { font: italic 400 16px var(--f-serif); color: var(--muted); }
+.btn, .seg button, .tg { font: 500 11.5px var(--f-display); text-transform: uppercase; letter-spacing: .04em; }
+.btn { border: 1px solid rgba(255,255,255,.28); padding: 8px 14px; color: var(--ink); }
+.btn:hover { background: rgba(255,255,255,.08); }
+.btn.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.seg { border-color: rgba(255,255,255,.28); background: transparent; }
+.seg button { padding: 6px 12px; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.tg { background: transparent; border-color: rgba(255,255,255,.28); }
+.stage-bar { background: var(--bg); border-bottom-color: var(--line); }
+.stage-bar .title { font: 800 15px var(--f-display); letter-spacing: -0.01em; }
+aside.list, aside.detail { background: #0d0d0d; border-color: var(--line); }
+.filters input, .filters select { background: #111; border-color: var(--line); border-radius: 999px; padding: 8px 12px; }
+ul#records li { border-bottom-color: #1a1a1a; }
+ul#records li[aria-current="true"] { background: rgba(255,255,255,.05); box-shadow: inset 2px 0 0 var(--accent); }
+.nm { font: 800 13.5px var(--f-display); }
+.sub { font: italic 400 13px var(--f-serif); }
+aside.detail h2 { font-size: 30px; }
+aside.detail h3 { font: 600 11px var(--f-body); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.meta { font: italic 400 15px/1.4 var(--f-serif); }
+.kv > div, .attk, .prov, ol.annos button { border-color: var(--line); background: #0f0f0f; }
+.kv b { font: 800 19px var(--f-display); }
+#strip, #schem, .vp-tag, .legend span, #article, .hint { background: #0d0d0d !important; border-color: var(--line) !important; }
+#tour { background: rgba(10,10,10,.92); color: var(--ink); border: 1px solid var(--line); border-radius: 0; }
+#tour h2 { font: 800 20px var(--f-display); }
+#tour p { font: italic 400 16px/1.45 var(--f-serif); }
+#tour button { border-color: rgba(255,255,255,.28); }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body data-pagina="explorador" data-sin-pie="1">
+<script src="assets/comun.js"></script>
+
+<div class="pagebar">
+  <h1>Explorador clásico</h1>
+  <p>Cada registro del corpus Open Quipu frente al modelo de Huánuco 1549 (QU1001)</p>
+  <div class="acts">
+    <button class="btn primary" id="tour-btn" type="button">Recorrido guiado</button>
+    <a class="btn" href="explorador.html">Volver a la sala</a> <a class="btn" href="validacion.html">¿Es casualidad? →</a>
+  </div>
+</div>
+
+<main class="explorer">
+  <aside class="list" aria-label="Registros">
+    <div class="filters">
+      <input id="q" type="search" placeholder="Buscar KH, QU o procedencia" aria-label="Buscar registro">
+      <select id="filtro" aria-label="Filtrar registros">
+        <option value="validados">Validados contra mezcla (p &lt; 0,05)</option>
+        <option value="evaluados">Evaluados con la firma</option>
+        <option value="todos">Todos los registros</option>
+      </select>
+    </div>
+    <ul id="records" aria-label="Lista de registros"></ul>
+  </aside>
+
+  <section class="stage" aria-label="Visor del registro">
+    <div class="stage-bar">
+      <span class="title" id="stage-title">Cargando…</span>
+      <div class="seg" role="group" aria-label="Comparación con Huánuco">
+        <button type="button" data-mode="none" aria-pressed="false">Solo registro</button>
+        <button type="button" data-mode="stack" aria-pressed="true">Apilado</button>
+        <button type="button" data-mode="side" aria-pressed="false">Lado a lado</button>
+      </div>
+      <label class="tg"><input type="checkbox" id="hl" checked> Grupos del modelo</label>
+      <label class="tg"><input type="checkbox" id="annos" checked> Anotaciones</label>
+      <label class="tg"><input type="checkbox" id="exact"> Color exacto</label>
+      <label class="tg"><input type="checkbox" id="schem-tg"> Vista esquemática</label>
+    </div>
+    <div class="viewport" id="viewport">
+      <div id="scene"></div>
+      <div id="divider" hidden></div>
+      <span class="vp-tag" id="tag-a" hidden></span>
+      <span class="vp-tag" id="tag-b" hidden></span>
+      <div id="hotspots"></div>
+      <div id="schem" tabindex="0" role="img" hidden></div>
+      <div id="tip" hidden></div>
+      <div class="legend" id="legend"></div>
+      <div class="hint" id="hint">Arrastra para girar · rueda o <kbd>+</kbd> <kbd>−</kbd> para acercar · <kbd>←</kbd> <kbd>→</kbd> recorren las cuerdas<br><span class="disclaimer">Reconstrucción esquemática desde datos, no un escaneo</span></div>
+      <aside id="article" role="dialog" aria-labelledby="article-h" hidden></aside>
+    </div>
+    <div id="strip" aria-label="Cuerdas de la ventana frente a los grupos del modelo"></div>
+    <p id="live" class="sr" aria-live="polite" aria-atomic="true"></p>
+  </section>
+
+  <aside class="detail" id="detail" aria-label="Ficha del registro"></aside>
+</main>
+
+<div id="tour" hidden role="dialog" aria-labelledby="tour-h"></div>
+
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+
+const SRGB = THREE.SRGBColorSpace;
+const ROLE_COLORS = { 1: "#c0392b", 2: "#d68910", 3: "#1f77b4", 4: "#17a589", 6: "#8e44ad", 7: "#2e4053" };
+const ROLE_ORDER = [1, 2, 3, 4, 6, 7];
+// Veredicto del loop de investigación (FINDINGS.md F14, F18).
+const FINAL = { KH0494: "candidato condicional", KH0008: "candidato condicional (color)", KH0480: "candidato condicional", KH0131: "candidato condicional (pequeño)" };
+const RM = matchMedia("(prefers-reduced-motion: reduce)");
+const L = 10; // largo de una colgante
+
+let DATA, MODEL, current;
+let mode = "stack";                 // none | stack | side
+let renderer, camera, controls, sceneA, sceneB, envTex;
+let A = null, B = null;             // registros construidos: { rec, group, xs, width, pick, entries, window }
+let hotspots = [];                  // { n, kind, which, anchor: Vector3 local, title, html, cordIndex }
+let focus = { which: "A", i: 0 };   // cursor de teclado
+let needsRender = true;
+let openHs = null;
+
+const $ = (s) => document.querySelector(s);
+const fmt = (x, d = 3) => (x == null ? "—" : Number(x).toFixed(d).replace(".", ","));
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const req = () => { needsRender = true; };
+
+// ---------- color ----------
+// Los RGB de la tabla Ascher están en sRGB: se declaran como sRGB y three.js los pasa a lineal.
+function rgbOf(code) {
+  const c = DATA.colors[code];
+  return c ? new THREE.Color().setRGB(c[0], c[1], c[2], SRGB) : new THREE.Color().setRGB(0.55, 0.55, 0.55, SRGB);
+}
+function cssOf(code) {
+  const c = DATA.colors[code];
+  return c ? `rgb(${c.map((v) => Math.round(v * 255)).join(",")})` : "#888";
+}
+const famOf = (code) => (code && DATA.families[code]) || "sin color";
+const colorText = (c) => (c.cp ? `${c.cp} (${(c.c || []).map(famOf).join(" + ") || "sin color"})` : "sin color registrado");
+
+const texCache = {};
+function stripeTexture(codes) {
+  const key = codes.join("+");
+  if (texCache[key]) return texCache[key];
+  const cv = document.createElement("canvas");
+  cv.width = 8; cv.height = 64;
+  const ctx = cv.getContext("2d");
+  const h = 64 / (codes.length * 4);
+  for (let i = 0; i < codes.length * 4; i++) { ctx.fillStyle = cssOf(codes[i % codes.length]); ctx.fillRect(0, i * h, 8, h + 1); }
+  const t = new THREE.CanvasTexture(cv);
+  t.colorSpace = SRGB;
+  t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  t.repeat.set(1, 6);
+  return (texCache[key] = t);
+}
+// Relieve de torsión: crestas helicoidales en un mapa de normales; S y Z invierten la pendiente.
+const twistCache = {};
+function twistNormal(dir) {
+  if (twistCache[dir]) return twistCache[dir];
+  const N = 64, cv = document.createElement("canvas");
+  cv.width = cv.height = N;
+  const ctx = cv.getContext("2d"), img = ctx.createImageData(N, N);
+  const sgn = dir === "Z" ? -1 : 1;
+  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+    const ph = 2 * Math.PI * 3 * (x / N + sgn * y / N);
+    const dh = Math.cos(ph) * 0.9;
+    const nx = -dh, ny = -sgn * dh, nz = 1, l = Math.hypot(nx, ny, nz);
+    const i = (y * N + x) * 4;
+    img.data[i] = (nx / l * 0.5 + 0.5) * 255; img.data[i + 1] = (ny / l * 0.5 + 0.5) * 255; img.data[i + 2] = (nz / l * 0.5 + 0.5) * 255; img.data[i + 3] = 255;
+  }
+  ctx.putImageData(img, 0, 0);
+  const t = new THREE.CanvasTexture(cv);
+  t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  t.repeat.set(30, 1);
+  return (twistCache[dir] = t);
+}
+const exact = () => $("#exact").checked;
+// Fibra: MeshPhysicalMaterial con sheen (algodón / camélido). «Color exacto»: sin luces ni tone mapping.
+function fibreMaterial(opts, tw) {
+  if (exact()) return new THREE.MeshBasicMaterial({ ...opts, toneMapped: false });
+  const m = new THREE.MeshPhysicalMaterial({ ...opts, roughness: 0.8, metalness: 0, sheen: 0.5, sheenRoughness: 0.7, sheenColor: new THREE.Color(1, 1, 1) });
+  if (tw) { m.normalMap = twistNormal(tw); m.normalScale = new THREE.Vector2(0.8, 0.8); }
+  return m;
+}
+function cordMaterial(codes, missing, tw) {
+  const opts = { transparent: missing, opacity: missing ? 0.35 : 1, depthWrite: !missing };
+  const col = !codes || !codes.length ? { color: new THREE.Color().setRGB(0.6, 0.6, 0.6, SRGB) }
+    : codes.length === 1 ? { color: rgbOf(codes[0]) } : { map: stripeTexture(codes) };
+  return fibreMaterial({ ...opts, ...col }, tw);
+}
+
+// ---------- 3D ----------
+function init3d() {
+  const host = $("#scene");
+  renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+  renderer.outputColorSpace = SRGB;
+  renderer.toneMapping = THREE.NeutralToneMapping;
+  renderer.autoClear = false;
+  host.appendChild(renderer.domElement);
+  const cv = renderer.domElement;
+  cv.tabIndex = 0;
+  cv.setAttribute("role", "application");
+  cv.setAttribute("aria-roledescription", "visor 3D");
+  cv.setAttribute("aria-label", "Quipu en 3D. Flechas izquierda y derecha: recorrer cuerdas; arriba y abajo: cambiar entre el registro y Huánuco; Enter: abrir la anotación; más y menos: acercar o alejar.");
+  const pm = new THREE.PMREMGenerator(renderer);
+  envTex = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+  sceneA = makeScene(); sceneB = makeScene();
+  camera = new THREE.PerspectiveCamera(40, 1, 0.1, 4000);
+  controls = new OrbitControls(camera, cv);
+  controls.enableDamping = !RM.matches;
+  controls.addEventListener("change", req);
+  new ResizeObserver(() => { sizeRenderer(); req(); }).observe(host);
+  cv.addEventListener("pointermove", onHover);
+  cv.addEventListener("pointerleave", () => { $("#tip").hidden = true; });
+  cv.addEventListener("click", onClick);
+  cv.addEventListener("keydown", onKey);
+  cv.addEventListener("focus", () => announce(true));
+  (function loop() {
+    requestAnimationFrame(loop);
+    if (tween) stepTween();
+    const moved = controls.update();
+    if (moved || needsRender) { needsRender = false; renderFrame(); }
+  })();
+}
+function makeScene() {
+  const s = new THREE.Scene();
+  s.environment = envTex; s.environmentIntensity = 0.45;
+  s.add(new THREE.HemisphereLight(0xffffff, 0x777777, 0.9));
+  const d = new THREE.DirectionalLight(0xffffff, 1.4); d.position.set(20, 30, 40); s.add(d);
+  return s;
+}
+function sizeRenderer() {
+  const host = $("#scene");
+  renderer.setSize(host.clientWidth, host.clientHeight, false);
+}
+// Rectángulos de vista en px CSS desde arriba a la izquierda. Lado a lado: dos vistas con la misma cámara.
+function viewports() {
+  const host = $("#scene"), w = host.clientWidth, h = host.clientHeight;
+  if (mode !== "side" || !B) return [{ which: "A", x: 0, y: 0, w, h, both: mode === "stack" && !!B }];
+  if (w < 760) { const hh = Math.floor(h / 2); return [{ which: "A", x: 0, y: 0, w, h: hh }, { which: "B", x: 0, y: hh, w, h: h - hh }]; }
+  const hw = Math.floor(w / 2);
+  return [{ which: "A", x: 0, y: 0, w: hw, h }, { which: "B", x: hw, y: 0, w: w - hw, h }];
+}
+function renderFrame() {
+  const H = $("#scene").clientHeight;
+  renderer.setScissorTest(false);
+  renderer.clear();
+  const vps = viewports();
+  renderer.setScissorTest(vps.length > 1);
+  for (const v of vps) {
+    camera.aspect = v.w / Math.max(1, v.h);
+    camera.updateProjectionMatrix();
+    const by = H - v.y - v.h; // three cuenta desde abajo
+    renderer.setViewport(v.x, by, v.w, v.h);
+    renderer.setScissor(v.x, by, v.w, v.h);
+    renderer.render(v.which === "A" ? sceneA : sceneB, camera);
+    if (v.both) renderer.render(sceneB, camera);
+  }
+  placeOverlays(vps);
+}
+
+function clearScene(s) {
+  for (let i = s.children.length - 1; i >= 0; i--) {
+    const o = s.children[i];
+    if (o.isLight) continue;
+    s.remove(o);
+    o.traverse((n) => { if (n.geometry && !n.userData.sharedGeo) n.geometry.dispose(); if (n.material && !n.material.userData.keep) n.material.dispose(); });
+  }
+}
+
+// Geometrías canónicas de los glifos (una InstancedMesh por tipo: pocas llamadas de dibujo).
+const GLYPH = {
+  simple: new THREE.CylinderGeometry(0.21, 0.21, 0.14, 12),   // nudo simple: disco inclinado S «\» o Z «/»
+  eight: new THREE.TorusGeometry(0.12, 0.05, 6, 14),          // nudo en ocho: dos lazos
+  ring: new THREE.TorusGeometry(0.2, 0.05, 6, 16),            // nudo largo: un anillo por vuelta
+  one: new THREE.TorusGeometry(0.2, 0.08, 6, 12),             // valor 1 sin registro de nudos
+  unit: new THREE.CylinderGeometry(0.2, 0.2, 1, 10),          // unidades sin registro (alto ∝ dígito)
+  bead: new THREE.SphereGeometry(0.19, 10, 8),                // decenas y más sin registro
+};
+const LONG = ["L", "LL", "BL", "SP", "E", "EE"];
+const _m = new THREE.Matrix4(), _q = new THREE.Quaternion(), _e = new THREE.Euler(), _v = new THREE.Vector3(), _s = new THREE.Vector3();
+const DOWN = new THREE.Vector3(0, -1, 0);
+function cordFrame(dir) {
+  // Marco de la cuerda: identidad para las verticales (así S y Z no se espejan); las subsidiarias giran poco.
+  if (Math.abs(dir.y) > 0.999) return new THREE.Quaternion();
+  return new THREE.Quaternion().setFromUnitVectors(DOWN, dir.clone().normalize());
+}
+function pushGlyph(K, type, pos, frame, ex, ey, ez, sx, sy, sz, ox, oy, oz, color) {
+  const local = new THREE.Matrix4().compose(_v.set(ox, oy, oz), _q.setFromEuler(_e.set(ex, ey, ez)), _s.set(sx, sy, sz));
+  const m = new THREE.Matrix4().compose(pos, frame, new THREE.Vector3(1, 1, 1)).multiply(local);
+  K[type].push([m, color]);
+}
+// Nudos registrados: glifo según la convención (simple S/Z, ocho, largo con un anillo por vuelta).
+function realKnots(K, knots, top, dir, len, color, frame) {
+  const seen = {};
+  knots.forEach(([type, d, vt, turns]) => {
+    // Nudos largos y en ocho van en las unidades; su knot_value_type es el valor (vueltas), no la potencia.
+    const unitType = LONG.includes(type);
+    if (unitType && !turns) turns = vt;
+    const pos = unitType ? 0 : vt > 0 ? Math.round(Math.log10(vt)) : 0;
+    const t = 0.9 - pos * 0.17;
+    if (t < 0.12) return;
+    const i = (seen[pos] = (seen[pos] || 0) + 1) - 1;
+    const p = top.clone().add(dir.clone().multiplyScalar(len * t - 0.36 * i));
+    const tilt = d === "S" ? 0.5 : d === "Z" ? -0.5 : 0;
+    if (type === "S" || type === "TF" || type === "") pushGlyph(K, "simple", p, frame, 0, 0, tilt, 1, 1, 1, 0, 0, 0, color);
+    else if (type === "E" || type === "EE") for (const dy of [0.11, -0.11]) pushGlyph(K, "eight", p, frame, 0, Math.PI / 2, tilt * 0.6, 1, 1, 1, 0, dy, 0, color);
+    else {
+      const n = Math.max(2, Math.min(turns || 2, 12));
+      for (let j = 0; j < n; j++) pushGlyph(K, "ring", p, frame, Math.PI / 2 + tilt * 0.4, 0, 0, 1, 1, 1, 0, (j - (n - 1) / 2) * 0.1, 0, color);
+    }
+  });
+}
+// Sin registro de nudos: se dibujan desde el valor por posición decimal.
+function valueKnots(K, value, top, dir, len, color, frame) {
+  if (value == null) return;
+  String(Math.round(value)).split("").reverse().map(Number).forEach((d, pos) => {
+    if (d === 0) return;
+    const t = 0.9 - pos * 0.17;
+    if (t < 0.12) return;
+    const base = top.clone().add(dir.clone().multiplyScalar(len * t));
+    if (pos === 0) {
+      if (d === 1) pushGlyph(K, "one", base, frame, 0, 0, 0, 1, 1, 1, 0, 0, 0, color);
+      else pushGlyph(K, "unit", base, frame, 0, 0, 0, 1, 0.12 * d + 0.1, 1, 0, 0, 0, color);
+    } else for (let i = 0; i < d; i++) pushGlyph(K, "bead", base.clone().add(dir.clone().multiplyScalar(-0.42 * i)), frame, 0, 0, 0, 1, 1, 1, 0, 0, 0, color);
+  });
+}
+
+function labelTexture(text, bg, fg = "#fff") {
+  const cv = document.createElement("canvas"), ctx = cv.getContext("2d");
+  ctx.font = "600 40px Inter, sans-serif";
+  const w = Math.ceil(ctx.measureText(text).width) + 24;
+  cv.width = w; cv.height = 60;
+  ctx.font = "600 40px Inter, sans-serif";
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, 60);
+  ctx.fillStyle = fg; ctx.textBaseline = "middle"; ctx.fillText(text, 12, 32);
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = SRGB;
+  return { t, aspect: w / 60 };
+}
+function labelSprite(text, color) {
+  const { t, aspect } = labelTexture(text, color);
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, depthTest: false, toneMapped: false }));
+  sp.scale.set(aspect * 0.9, 0.9, 1);
+  sp.renderOrder = 3;
+  return sp;
+}
+
+// Construye un registro: tubos fusionados por material, nudos instanciados, cajas invisibles para elegir.
+function buildQuipu(rec, highlight) {
+  const g = new THREE.Group();
+  const big = rec.cords.length > 400;
+  const TS = big ? 10 : 20, RS = big ? 5 : 8;
+  let x = 0, prevGroup = null;
+  const xs = [];
+  rec.cords.forEach((c, i) => {
+    if (prevGroup !== null && c.g !== prevGroup) { const sp = rec.cords[i - 1].sp; x += 0.6 + (sp == null ? 0.8 : Math.min(4, sp * 0.4)); }
+    xs.push(x); prevGroup = c.g; x += 1;
+  });
+  const width = Math.max(2, x);
+  const pcMat = fibreMaterial({ color: rec.k === "QU1001" ? new THREE.Color().setRGB(0.56, 0.11, 0.17, SRGB) : new THREE.Color().setRGB(0.61, 0.56, 0.48, SRGB) }, "S");
+  g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(-1.5, 0, 0), new THREE.Vector3(width / 2, 0.15, 0), new THREE.Vector3(width + 0.5, 0, 0)]), Math.min(400, Math.ceil(width * 2)), 0.28, 10), pcMat));
+
+  const buckets = new Map();   // material → geometrías
+  const K = { simple: [], eight: [], ring: [], one: [], unit: [], bead: [] };
+  const marks = { q: [], z: [] }; // «?» vacío, «0» cero
+  const entries = [];            // una caja por cuerda (colgantes y subsidiarias)
+  const addCord = (cord, top, dir, len, radius, depth, info) => {
+    const end = top.clone().add(dir.clone().multiplyScalar(len));
+    let pts;
+    if (info.top) pts = [top, top.clone().add(new THREE.Vector3(0, len * 0.55, -0.5)), end.clone().add(new THREE.Vector3(0, -0.4, -1.6))]; // cuerda superior: se pliega hacia atrás
+    else pts = [top, top.clone().lerp(end, 0.5).add(new THREE.Vector3(0, 0, Math.sin((info.idx || 0) * 1.7) * 0.25)), end];
+    const missing = cord.v == null;
+    const key = (cord.c || []).join("+") + "|" + (cord.tw || "") + "|" + (missing ? "m" : "");
+    if (!buckets.has(key)) buckets.set(key, { codes: cord.c, tw: cord.tw, missing, geos: [] });
+    buckets.get(key).geos.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), depth ? Math.ceil(TS * 0.6) : TS, radius, RS, false));
+    entries.push({ cord, info, top: top.clone(), end: pts[2].clone(), len, dir: dir.clone() });
+    const col = (cord.c && cord.c.length ? rgbOf(cord.c[0]) : new THREE.Color(0.6, 0.6, 0.6)).multiplyScalar(0.72);
+    const frame = cordFrame(dir);
+    if (cord.kn && cord.kn.length) realKnots(K, cord.kn, top, dir, len, col, frame);
+    else valueKnots(K, cord.v, top, dir, len, col, frame);
+    // Un vacío no es cero: «?» para el vacío; «0» solo cuando el valor registrado es cero.
+    if (missing) marks.q.push(pts[2].clone().add(dir.clone().multiplyScalar(0.6)));
+    else if (cord.v === 0) marks.z.push(pts[2].clone().add(dir.clone().multiplyScalar(0.6)));
+    (cord.s || []).forEach((s, i) => {
+      if (depth > 3) return;
+      const at = top.clone().add(dir.clone().multiplyScalar(len * (0.12 + 0.08 * i)));
+      const sd = new THREE.Vector3(0.35 + 0.1 * i, -1, 0.15).normalize();
+      addCord(s, at, sd, len * 0.72, radius * 0.8, depth + 1, { ...info, sub: true, parent: cord.o, idx: info.idx });
+    });
+  };
+  rec.cords.forEach((c, i) => {
+    const up = c.cl === "T" || c.cl === "TPA";
+    addCord(c, new THREE.Vector3(xs[i], 0, 0), new THREE.Vector3(0, up ? 1 : -1, 0), up ? L * 0.6 : L, 0.13, 0, { idx: i, rec: rec.kh || rec.qu, top: up });
+  });
+  for (const b of buckets.values()) {
+    const geo = b.geos.length === 1 ? b.geos[0] : mergeGeometries(b.geos, false);
+    b.geos.forEach((x) => x !== geo && x.dispose());
+    const mesh = new THREE.Mesh(geo, cordMaterial(b.codes, b.missing, b.tw));
+    if (b.missing) mesh.renderOrder = 1;
+    g.add(mesh);
+  }
+  const knotMat = exact() ? new THREE.MeshBasicMaterial({ toneMapped: false }) : new THREE.MeshPhysicalMaterial({ roughness: 0.75, sheen: 0.4, sheenRoughness: 0.7 });
+  for (const [type, list] of Object.entries(K)) {
+    if (!list.length) continue;
+    const im = new THREE.InstancedMesh(GLYPH[type], knotMat, list.length);
+    im.userData.sharedGeo = true;
+    list.forEach(([m, c], i) => { im.setMatrixAt(i, m); im.setColorAt(i, exact() ? c.clone().multiplyScalar(1 / 0.72) : c); });
+    im.instanceMatrix.needsUpdate = true; im.instanceColor.needsUpdate = true;
+    im.computeBoundingSphere();
+    g.add(im);
+  }
+  for (const [kind, list] of Object.entries(marks)) {
+    if (!list.length) continue;
+    const { t, aspect } = labelTexture(kind === "q" ? "?" : "0", kind === "q" ? "#8a8f8c" : "#3d4a44");
+    const im = new THREE.InstancedMesh(new THREE.PlaneGeometry(aspect * 0.55, 0.55), new THREE.MeshBasicMaterial({ map: t, toneMapped: false, transparent: true }), list.length);
+    list.forEach((p, i) => im.setMatrixAt(i, _m.makeTranslation(p.x, p.y, p.z + 0.2)));
+    im.computeBoundingSphere();
+    g.add(im);
+  }
+  // Cajas invisibles alineadas con cada cuerda: elegir con el puntero cuesta 12 triángulos por cuerda.
+  const pick = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), new THREE.MeshBasicMaterial({ visible: false }), entries.length);
+  entries.forEach((e, i) => {
+    const mid = e.top.clone().lerp(e.end, 0.5), dv = e.end.clone().sub(e.top), l = dv.length();
+    _q.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dv.normalize());
+    pick.setMatrixAt(i, _m.compose(mid, _q, _s.set(e.info.sub ? 0.45 : 0.8, l, 0.6)));
+  });
+  pick.computeBoundingSphere();
+  g.add(pick);
+
+  // Ventana que coincide con el modelo (o todo el registro).
+  let lo = 0, hi = rec.cords.length - 1;
+  if (rec.m && rec.k !== "QU1001") { const rs = Object.values(rec.m.roles); lo = Math.min(...rs.map((r) => r[0])); hi = Math.max(...rs.map((r) => r[1])); }
+  if (highlight && rec.m) {
+    ROLE_ORDER.forEach((role) => {
+      const r = rec.m.roles[role];
+      if (!r) return;
+      const x0 = xs[r[0]] - 0.45, x1 = xs[r[1]] + 0.45;
+      const plane = new THREE.Mesh(new THREE.PlaneGeometry(x1 - x0, L + 1.6), new THREE.MeshBasicMaterial({ color: new THREE.Color(ROLE_COLORS[role]), transparent: true, opacity: 0.16, depthWrite: false, toneMapped: false }));
+      plane.position.set((x0 + x1) / 2, -L / 2 - 0.2, -0.7);
+      g.add(plane);
+      const lab = labelSprite("G" + role, ROLE_COLORS[role]);
+      lab.position.set((x0 + x1) / 2, 1.3, 0);
+      g.add(lab);
+    });
+  }
+  // Cursor de teclado.
+  const cursor = new THREE.Mesh(new THREE.PlaneGeometry(0.95, L + 2.6), new THREE.MeshBasicMaterial({ color: 0xffd400, transparent: true, opacity: 0.38, depthWrite: false, toneMapped: false }));
+  cursor.visible = false; cursor.position.z = -0.4; g.add(cursor);
+  const hover = cursor.clone(); hover.material = cursor.material.clone(); hover.material.color.set(0xffffff); hover.material.opacity = 0.3; g.add(hover);
+  return { rec, group: g, xs, width, pick, entries, lo, hi, cursor, hover };
+}
+
+function render3d(rec) {
+  clearScene(sceneA); clearScene(sceneB);
+  const hl = $("#hl").checked;
+  A = buildQuipu(rec, hl);
+  sceneA.add(A.group);
+  B = null;
+  if (mode !== "none" && rec.k !== "QU1001") { B = buildQuipu(MODEL, hl); sceneB.add(B.group); }
+  layout();
+  frameCamera();
+  buildHotspots();
+  renderStrip(rec);
+  if (!$("#schem").hidden) renderSchematic();
+  updateCursor();
+  $("#legend").innerHTML = hl && rec.m
+    ? ROLE_ORDER.map((r) => `<span><i style="background:${ROLE_COLORS[r]}"></i>G${r} · ${esc(DATA.groups[r].categoria.split(" (")[0])}</span>`).join("")
+    : "";
+  const side = mode === "side" && B;
+  $("#tag-a").hidden = $("#tag-b").hidden = $("#divider").hidden = !side;
+  $("#hint").classList.toggle("side", !!side);
+  if (side) { $("#tag-a").textContent = rec.kh || rec.qu; $("#tag-b").textContent = "QU1001 · Huánuco 1549"; }
+  req();
+}
+// Posición de cada grupo según el modo; lado a lado: ambas ventanas centradas en x = 0.
+function layout() {
+  const winA0 = A.xs[A.lo] - 1, winA1 = A.xs[A.hi] + 1;
+  if (mode === "side" && B) {
+    A.group.position.set(-(winA0 + winA1) / 2, 0, 0);
+    B.group.position.set(-B.width / 2, 0, 0);
+  } else {
+    A.group.position.set(0, 0, 0);
+    if (B) B.group.position.set(winA0 + 1, -(L + 6), 0);
+  }
+}
+function frameCamera(animate = false) {
+  let x0, x1, h = L + 3;
+  const winA0 = A.xs[A.lo] - 1 + A.group.position.x, winA1 = A.xs[A.hi] + 1 + A.group.position.x;
+  x0 = winA0; x1 = winA1;
+  let asp = $("#scene").clientWidth / Math.max(1, $("#scene").clientHeight);
+  if (B && mode === "side") {
+    const half = B.width / 2 + 1; x0 = Math.min(x0, -half) - 1.5; x1 = Math.max(x1, half) + 1.5;
+    asp = viewports()[0].w / Math.max(1, viewports()[0].h);
+  } else if (B) { x1 = Math.max(x1, B.group.position.x + B.width); h = 2 * L + 9; }
+  const w = x1 - x0, cx = (x0 + x1) / 2, cy = -h / 2 + 1.5;
+  const kf = B && mode === "side" ? 1.32 : 1.45;
+  const fit = Math.max((w / asp) * kf, h * kf) + 3;
+  const dist = Math.min(fit, 260);
+  // Registros enormes: se encuadra el comienzo de la ventana y el resto se ve con flechas o arrastrando.
+  const cxx = fit > 260 ? x0 + (260 / 1.45) * asp / 2 : cx;
+  setCamera(new THREE.Vector3(cxx, cy + 2, dist), new THREE.Vector3(cxx, cy, 0), animate);
+}
+
+// Animación de cámara (se salta con reduce-motion).
+let tween = null;
+function setCamera(pos, target, animate) {
+  if (!animate || RM.matches) { tween = null; camera.position.copy(pos); controls.target.copy(target); controls.update(); req(); return; }
+  tween = { p0: camera.position.clone(), t0: controls.target.clone(), p1: pos, t1: target, start: performance.now(), dur: 450 };
+}
+function stepTween() {
+  const k = Math.min(1, (performance.now() - tween.start) / tween.dur), e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+  camera.position.lerpVectors(tween.p0, tween.p1, e);
+  controls.target.lerpVectors(tween.t0, tween.t1, e);
+  req();
+  if (k >= 1) tween = null;
+}
+
+// ---------- puntero ----------
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
+function hitAt(e) {
+  const rect = renderer.domElement.getBoundingClientRect();
+  const px = e.clientX - rect.left, py = e.clientY - rect.top;
+  const v = viewports().find((r) => px >= r.x && px < r.x + r.w && py >= r.y && py < r.y + r.h);
+  if (!v) return null;
+  camera.aspect = v.w / v.h; camera.updateProjectionMatrix();
+  ndc.set(((px - v.x) / v.w) * 2 - 1, -((py - v.y) / v.h) * 2 + 1);
+  ray.setFromCamera(ndc, camera);
+  const targets = v.which === "B" ? [B] : v.both ? [A, B] : [A];
+  let best = null;
+  for (const Q of targets) {
+    if (!Q) continue;
+    const h = ray.intersectObject(Q.pick, false)[0];
+    if (h && (!best || h.distance < best.h.distance)) best = { h, Q };
+  }
+  if (!best) return null;
+  return { Q: best.Q, entry: best.Q.entries[best.h.instanceId], px, py };
+}
+function cordLine(Q, entry) {
+  const { cord, info } = entry;
+  const where = info.sub ? `subsidiaria de la cuerda ${esc(info.parent ?? "?")}` : `${info.top ? "cuerda superior" : "cuerda"} ${esc(cord.o ?? info.idx + 1)}`;
+  return `${esc(Q.rec.kh || Q.rec.qu)} · ${where}<br>valor ${cord.v == null ? "vacío (no es cero)" : cord.v} · color ${esc(colorText(cord))}${cord.tw ? " · torsión " + esc(cord.tw) : ""}`;
+}
+function onHover(e) {
+  const hit = hitAt(e), tip = $("#tip");
+  for (const Q of [A, B]) if (Q) Q.hover.visible = false;
+  if (!hit) { tip.hidden = true; req(); return; }
+  tip.innerHTML = cordLine(hit.Q, hit.entry);
+  tip.style.left = hit.px + "px"; tip.style.top = hit.py + "px";
+  tip.hidden = false;
+  if (!hit.entry.info.sub) { hit.Q.hover.position.x = hit.Q.xs[hit.entry.info.idx]; hit.Q.hover.position.y = -L / 2; hit.Q.hover.visible = true; }
+  req();
+}
+function onClick(e) {
+  const hit = hitAt(e);
+  if (!hit) return;
+  setFocus(hit.Q === B ? "B" : "A", hit.entry.info.idx);
+}
+
+// ---------- cursor de teclado ----------
+const Qof = (w) => (w === "B" ? B : A);
+function setFocus(which, i, speak = true) {
+  const Q = Qof(which) || A;
+  if (!Q) return;
+  focus = { which: Q === B ? "B" : "A", i: Math.max(0, Math.min(Q.rec.cords.length - 1, i)) };
+  updateCursor();
+  ensureVisible();
+  if (speak) announce();
+}
+function updateCursor() {
+  for (const Q of [A, B]) if (Q) Q.cursor.visible = false;
+  const Q = Qof(focus.which);
+  if (!Q) return;
+  if (focus.i >= Q.rec.cords.length) focus.i = 0;
+  Q.cursor.position.set(Q.xs[focus.i], -L / 2, -0.4);
+  Q.cursor.visible = true;
+  document.querySelectorAll("#strip g[data-i] rect.fc").forEach((r) => r.setAttribute("stroke", "none"));
+  if (focus.which === "A") {
+    const r = document.querySelector(`#strip g[data-i="${focus.i}"] rect.fc`);
+    if (r) { r.setAttribute("stroke", "var(--ink)"); r.scrollIntoView?.({ block: "nearest", inline: "nearest", behavior: RM.matches ? "auto" : "smooth" }); }
+  }
+  document.querySelectorAll("#schem .cg.focus").forEach((n) => n.classList.remove("focus"));
+  const sg = document.querySelector(`#schem .cg[data-w="${focus.which}"][data-i="${focus.i}"]`);
+  if (sg) { sg.classList.add("focus"); if (!$("#schem").hidden) sg.scrollIntoView?.({ block: "nearest", inline: "center", behavior: RM.matches ? "auto" : "smooth" }); }
+  req();
+}
+function ensureVisible() {
+  const Q = Qof(focus.which);
+  if (!Q || !$("#schem").hidden) return;
+  const p = new THREE.Vector3(Q.xs[focus.i], -L / 2, 0).add(Q.group.position);
+  const v = viewports()[0];
+  camera.aspect = v.w / v.h; camera.updateProjectionMatrix();
+  const s = p.clone().project(camera);
+  if (Math.abs(s.x) < 0.85 && Math.abs(s.y) < 0.95) return;
+  const dx = p.x - controls.target.x;
+  setCamera(camera.position.clone().add(new THREE.Vector3(dx, 0, 0)), controls.target.clone().add(new THREE.Vector3(dx, 0, 0)), true);
+}
+function roleOfIndex(rec, i) {
+  if (!rec.m) return null;
+  for (const [role, [a, b]] of Object.entries(rec.m.roles)) if (i >= a && i <= b) return Number(role);
+  return null;
+}
+function cordSentence(rec, i) {
+  const c = rec.cords[i];
+  const role = roleOfIndex(rec, i);
+  const grp = role ? `grupo ${role} del modelo (${DATA.groups[role].categoria.split(" (")[0]})` : rec.m ? "fuera de los grupos del modelo" : "registro sin ventana evaluada";
+  const subs = (c.s || []).length;
+  return `${rec.kh || rec.qu}, cuerda ${c.o ?? i + 1} (${i + 1} de ${rec.cords.length}): ` +
+    `${c.v == null ? "vacío, no es cero" : "valor " + c.v}; color ${colorText(c)}; ${grp}` +
+    `${c.tw ? "; torsión " + c.tw : ""}${subs ? "; " + subs + (subs === 1 ? " subsidiaria" : " subsidiarias") : ""}.`;
+}
+function announce(intro = false) {
+  const Q = Qof(focus.which);
+  if (!Q) return;
+  $("#live").textContent = (intro ? "Visor con foco. " : "") + cordSentence(Q.rec, focus.i) + (hsForCord(focus.which, focus.i) ? " Tiene anotación: pulsa Enter." : "");
+}
+function zoom(f) {
+  const off = camera.position.clone().sub(controls.target).multiplyScalar(f);
+  const l = off.length();
+  if (l < 4 || l > 900) return;
+  camera.position.copy(controls.target).add(off);
+  controls.update(); req();
+}
+function onKey(e) {
+  const Q = Qof(focus.which);
+  if (!Q) return;
+  const k = e.key;
+  if (k === "ArrowRight" || k === "ArrowLeft") { setFocus(focus.which, focus.i + (k === "ArrowRight" ? 1 : -1) * (e.shiftKey ? 10 : 1)); }
+  else if (k === "Home" || k === "End") setFocus(focus.which, k === "Home" ? 0 : Q.rec.cords.length - 1);
+  else if ((k === "ArrowDown" || k === "ArrowUp") && B) {
+    // Cambia al otro registro conservando el grupo del modelo cuando se puede.
+    const role = roleOfIndex(Q.rec, focus.i), O = focus.which === "A" ? B : A;
+    const r = role && O.rec.m && O.rec.m.roles[role];
+    setFocus(focus.which === "A" ? "B" : "A", r ? r[0] : Math.min(focus.i, O.rec.cords.length - 1));
+  }
+  else if (k === "Enter" || k === " ") { openCordArticle(focus.which, focus.i); }
+  else if (k === "+" || k === "=") zoom(0.82);
+  else if (k === "-" || k === "_") zoom(1.22);
+  else if (k === "Escape" && openHs) closeArticle();
+  else return;
+  e.preventDefault();
+}
+
+// ---------- anotaciones ----------
+function roleArticle(rec, role) {
+  const c = rec.m.cats.find((x) => x.grupo_modelo === role);
+  const r = rec.m.roles[role];
+  const isModel = rec.k === "QU1001";
+  if (!c) return "";
+  return `<p>${isModel ? "En la visita de 1549 este grupo registra" : "La firma alinea estas cuerdas con el grupo del modelo que registra"} <strong>${esc(c.categoria)}</strong> (bloque ${esc(c.bloque)}).</p>
+    <dl><dt>Cuerdas</dt><dd>${esc(c.cuerdas[0])}–${esc(c.cuerdas[c.cuerdas.length - 1])} (${c.n}; modelo ${c.n_modelo})</dd>
+    <dt>Suma</dt><dd>${c.suma}${isModel ? "" : " · modelo " + c.suma_modelo}</dd>
+    <dt>Proporción</dt><dd>${fmt(c.proporcion * 100, 1)} % · modelo ${fmt(c.proporcion_modelo * 100, 1)} %</dd>
+    <dt>Color dominante</dt><dd>${esc(c.color_dominante)}</dd>
+    <dt>Coincide</dt><dd>${isModel ? "es el modelo" : c.coincide ? "✔ sí (±5 puntos)" : "✘ no (fuera de ±5 puntos)"}</dd></dl>
+    ${isModel ? "" : `<p class="note">Que coincida la proporción no quiere decir que el registro cuente lo mismo: es una estructura compatible, no una lectura.</p>`}
+    <p class="note">Posiciones ${r[0] + 1} a ${r[1] + 1} en el orden del registro.</p>`;
+}
+function closerArticle(rec, role) {
+  const other = role === 6 ? 7 : 6;
+  const c = rec.m.cats.find((x) => x.grupo_modelo === role), o = rec.m.cats.find((x) => x.grupo_modelo === other);
+  const twin = c && o && c.suma === o.suma && c.suma > 0;
+  return `<p>Huánuco cierra cada bloque con <strong>una sola cuerda de 500</strong>: grupo 6 (guerra y hamacas, estatal) y grupo 7 (agricultura en sus tierras, local). La firma premia que aquí también haya cierres de una cuerda y que valgan lo mismo («cierres gemelos»).</p>
+    <dl><dt>Cuerdas en este cierre</dt><dd>${c ? c.n : "—"}${c && c.n === 1 ? " (una, como el modelo)" : " (el modelo tiene 1)"}</dd>
+    <dt>Valor</dt><dd>${c ? c.suma : "—"}</dd><dt>El otro cierre (G${other})</dt><dd>${o ? o.suma + " en " + o.n + (o.n === 1 ? " cuerda" : " cuerdas") : "—"}</dd>
+    <dt>Gemelos</dt><dd>${twin ? "✔ mismo valor" : "✘ valores distintos"}</dd></dl>
+    ${roleArticle(rec, role)}`;
+}
+function missingArticle(rec, run) {
+  const [a, b] = run;
+  const role = roleOfIndex(rec, a);
+  return `<p>${a === b ? "Esta cuerda no tiene valor registrado" : `Las cuerdas ${a + 1} a ${b + 1} no tienen valor registrado`}. <strong>Un vacío no es cero</strong>: puede ser una cuerda rota, un nudo ilegible o un dato no tomado.</p>
+    <p>Por eso se dibuja translúcida, con «?» al pie y rayada en la franja. ${role ? `Cae en el grupo ${role} del modelo: la firma no suma vacíos, así que ese grupo se evalúa con lo que sí está registrado.` : "Queda fuera de los grupos del modelo."}</p>`;
+}
+function buildHotspots() {
+  hotspots = [];
+  const rec = A.rec;
+  if (rec.m) {
+    for (const role of ROLE_ORDER) {
+      const r = rec.m.roles[role];
+      if (!r) continue;
+      const closer = role === 6 || role === 7;
+      const single = r[0] === r[1];
+      const x = (A.xs[r[0]] + A.xs[r[1]]) / 2;
+      hotspots.push({ kind: closer ? "closer" : "group", which: "A", cordIndex: r[0], range: r,
+        anchor: closer && single ? new THREE.Vector3(x, -L - 0.6, 0.3) : new THREE.Vector3(x, 2.5, 0),
+        title: closer ? `Cierre G${role}: ${DATA.groups[role].categoria.split(" (")[0]}` : `Grupo ${role}: ${DATA.groups[role].categoria.split(" (")[0]}`,
+        html: closer ? closerArticle(rec, role) : roleArticle(rec, role) });
+    }
+  }
+  // Vacíos en la ventana (corridas contiguas, hasta 4 marcadores).
+  const runs = [];
+  for (let i = A.lo; i <= A.hi; i++) {
+    if (rec.cords[i].v != null) continue;
+    const last = runs[runs.length - 1];
+    if (last && last[1] === i - 1) last[1] = i; else runs.push([i, i]);
+  }
+  runs.slice(0, 4).forEach((run) => {
+    hotspots.push({ kind: "missing", which: "A", cordIndex: run[0], range: run,
+      anchor: new THREE.Vector3((A.xs[run[0]] + A.xs[run[1]]) / 2, -L - 1.6, 0.3),
+      title: run[0] === run[1] ? `Cuerda ${rec.cords[run[0]].o ?? run[0] + 1} vacía` : `Cuerdas ${run[0] + 1}–${run[1] + 1} vacías`,
+      html: missingArticle(rec, run) + (runs.length > 4 && run === runs[3] ? `<p class="note">Hay ${runs.length} tramos vacíos en la ventana; se marcan los 4 primeros. La franja los muestra todos.</p>` : "") });
+  });
+  hotspots.forEach((h, i) => (h.n = i + 1));
+  const host = $("#hotspots");
+  host.innerHTML = hotspots.map((h) => `<button type="button" class="hs ${h.kind}" data-n="${h.n}" aria-expanded="false" aria-label="Anotación ${h.n}: ${esc(h.title)}">${h.n}</button>`).join("");
+  host.querySelectorAll(".hs").forEach((b) => b.addEventListener("click", () => openArticle(Number(b.dataset.n))));
+  host.hidden = !$("#annos").checked || !$("#schem").hidden;
+  const list = $("#anno-list");
+  if (list) list.innerHTML = annoListHtml();
+}
+function annoListHtml() {
+  if (!hotspots.length) return `<p class="note">Este registro no tiene ventana evaluada ni vacíos que anotar.</p>`;
+  return `<ol class="annos">${hotspots.map((h) => `<li><button type="button" data-n="${h.n}"><b>${h.n}</b><span>${esc(h.title)}</span></button></li>`).join("")}</ol>`;
+}
+function hsForCord(which, i) {
+  return hotspots.find((h) => h.which === which && i >= h.range[0] && i <= h.range[1] && h.kind !== "group") || null;
+}
+const _p = new THREE.Vector3();
+function placeOverlays(vps) {
+  const host = $("#hotspots");
+  if (!host.hidden && A) {
+    const v = vps.find((r) => r.which === "A");
+    camera.aspect = v.w / v.h; camera.updateProjectionMatrix();
+    hotspots.forEach((h) => {
+      const el = host.querySelector(`.hs[data-n="${h.n}"]`);
+      if (!el) return;
+      _p.copy(h.anchor).add(A.group.position).project(camera);
+      const off = _p.z > 1 || Math.abs(_p.x) > 1.02 || Math.abs(_p.y) > 1.02;
+      el.style.visibility = off ? "hidden" : "visible";
+      if (!off) el.style.transform = `translate(${(v.x + (_p.x + 1) / 2 * v.w).toFixed(1)}px, ${(v.y + (1 - _p.y) / 2 * v.h).toFixed(1)}px)`;
+    });
+  }
+  if (vps.length > 1) {
+    const d = $("#divider"), b = vps[1];
+    if (b.x > 0) Object.assign(d.style, { left: b.x + "px", top: "0", width: "1px", height: "100%" });
+    else Object.assign(d.style, { left: "0", top: b.y + "px", width: "100%", height: "1px" });
+    Object.assign($("#tag-a").style, { left: "8px", top: "8px" });
+    Object.assign($("#tag-b").style, { left: b.x + 8 + "px", top: b.y + 8 + "px" });
+  }
+}
+let lastFocusEl = null;
+function openArticle(n) {
+  const h = hotspots.find((x) => x.n === n);
+  if (!h) return;
+  showArticle(h.n, h.title, h.html, true);
+  openHs = n;
+  document.querySelectorAll(".hs").forEach((b) => b.setAttribute("aria-expanded", Number(b.dataset.n) === n));
+  setFocus(h.which, h.cordIndex, false);
+}
+function showArticle(num, title, html, nav) {
+  if (!lastFocusEl || !$("#article").contains(document.activeElement)) lastFocusEl = document.activeElement;
+  const a = $("#article");
+  a.innerHTML = `<div class="ah"><span class="num">${esc(num)}</span><h2 id="article-h">${esc(title)}</h2><button type="button" class="btn x" aria-label="Cerrar artículo">✕</button></div>${html}
+    ${nav && hotspots.length > 1 ? `<div class="nav"><button type="button" class="btn" data-go="-1">← Anterior</button><button type="button" class="btn" data-go="1">Siguiente →</button></div>` : ""}`;
+  a.hidden = false;
+  a.querySelector(".x").onclick = closeArticle;
+  a.querySelectorAll("[data-go]").forEach((b) => (b.onclick = () => openArticle(((openHs - 1 + Number(b.dataset.go) + hotspots.length) % hotspots.length) + 1)));
+  a.querySelectorAll("[data-open-group]").forEach((b) => (b.onclick = () => { const g = hotspots.find((x) => x.kind !== "missing" && x.range[0] === Q0(b.dataset.openGroup)); if (g) openArticle(g.n); }));
+  a.querySelector("h2").setAttribute("tabindex", "-1");
+  a.querySelector("h2").focus({ preventScroll: true });
+}
+const Q0 = (role) => (A && A.rec.m && A.rec.m.roles[role] ? A.rec.m.roles[role][0] : -1);
+function closeArticle() {
+  $("#article").hidden = true;
+  openHs = null;
+  document.querySelectorAll(".hs").forEach((b) => b.setAttribute("aria-expanded", "false"));
+  if (lastFocusEl && document.contains(lastFocusEl)) lastFocusEl.focus({ preventScroll: true });
+  lastFocusEl = null;
+}
+function openCordArticle(which, i) {
+  const h = hsForCord(which, i);
+  if (h && which === "A") { openArticle(h.n); return; }
+  const Q = Qof(which), c = Q.rec.cords[i];
+  const kn = (c.kn || []).map(([t, d, vt, tu]) => `${{ S: "simple", L: "largo", E: "en ocho", EE: "ocho doble", LL: "largo", TF: "simple", SP: "largo", BL: "largo" }[t] || t || "simple"}${d ? " " + d : ""}${LONG.includes(t) ? " · " + (tu || vt) + " vueltas" : " · ×" + vt}`);
+  const role = roleOfIndex(Q.rec, i);
+  showArticle("·", `Cuerda ${c.o ?? i + 1} · ${Q.rec.kh || Q.rec.qu}`, `<p>${esc(cordSentence(Q.rec, i))}</p>
+    <dl><dt>Posición</dt><dd>${i + 1} de ${Q.rec.cords.length}</dd><dt>Valor</dt><dd>${c.v == null ? "vacío (no es cero)" : c.v}</dd>
+    <dt>Color</dt><dd>${esc(colorText(c))}</dd><dt>Torsión</dt><dd>${esc(c.tw || "sin dato")}</dd>
+    <dt>Grupo del registro</dt><dd>${esc(c.g ?? "—")}</dd><dt>Grupo del modelo</dt><dd>${role ? "G" + role : "—"}</dd>
+    <dt>Subsidiarias</dt><dd>${(c.s || []).map((s) => (s.v == null ? "?" : s.v)).join(", ") || "ninguna"}</dd></dl>
+    ${role && which === "A" ? `<button type="button" class="btn" data-open-group="${role}">Artículo del grupo ${role} →</button>` : ""}
+    ${kn.length ? `<p class="note"><strong>Nudos registrados:</strong> ${esc(kn.join("; "))}.</p>` : `<p class="note">Sin registro de nudos: el 3D los dibuja desde el valor (dato inferido, no medido).</p>`}`, false);
+}
+
+// ---------- franja 2D enlazada ----------
+function renderStrip(rec) {
+  const el = $("#strip"), cords = rec.cords;
+  const lo = A.lo, hi = A.hi;
+  const roleOf = {};
+  if (rec.m) for (const [role, [a, b]] of Object.entries(rec.m.roles)) for (let i = a; i <= b; i++) roleOf[i] = role;
+  const cw = 16, x0 = 70, W = x0 + (hi - lo + 1) * cw + 10;
+  let svg = `<svg width="${W}" height="88" role="img" aria-label="Franja de cuerdas: ${hi - lo + 1} cuerdas de la ventana con su color y valor">`;
+  svg += `<defs><pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="4" fill="var(--panel)"/><line x1="0" y1="0" x2="0" y2="4" stroke="var(--muted)" stroke-width="1.4"/></pattern></defs>`;
+  svg += `<text class="lbl" x="4" y="16">Modelo</text><text class="lbl" x="4" y="44">Cuerdas</text><text class="lbl" x="4" y="76">Valor</text>`;
+  for (let i = lo; i <= hi; i++) {
+    const c = cords[i], x = x0 + (i - lo) * cw, role = roleOf[i];
+    if (role) svg += `<rect x="${x}" y="6" width="${cw}" height="14" fill="${ROLE_COLORS[role]}" opacity="0.85"><title>Grupo ${role} del modelo</title></rect>`;
+    const fill = c.v == null ? "url(#hatch)" : (c.c && c.c.length ? cssOf(c.c[0]) : "#999");
+    const fill2 = c.c && c.c.length > 1 ? cssOf(c.c[1]) : null;
+    svg += `<g data-i="${i}"><rect class="fc" x="${x + 1}" y="26" width="${cw - 2}" height="30" fill="${fill}" stroke="none" stroke-width="2"/>`;
+    if (fill2 && c.v != null) svg += `<rect x="${x + 1}" y="41" width="${cw - 2}" height="15" fill="${fill2}"/>`;
+    svg += `<title>Cuerda ${c.o ?? "?"} · ${c.v == null ? "vacío (no es cero)" : "valor " + c.v} · ${esc(colorText(c))}${c.tw ? " · torsión " + c.tw : ""}</title></g>`;
+    svg += `<text x="${x + cw / 2}" y="76" text-anchor="middle">${c.v == null ? "?" : c.v > 999 ? Math.round(c.v / 1000) + "k" : c.v}</text>`;
+  }
+  el.innerHTML = svg + `</svg>`;
+  el.querySelectorAll("g[data-i]").forEach((g) => {
+    const i = Number(g.dataset.i);
+    g.addEventListener("pointerenter", () => { A.hover.position.set(A.xs[i], -L / 2, -0.4); A.hover.visible = true; req(); });
+    g.addEventListener("pointerleave", () => { A.hover.visible = false; req(); });
+    g.addEventListener("click", () => setFocus("A", i));
+  });
+}
+
+// ---------- vista esquemática (estilo Ascher) ----------
+const LEVEL_Y = (pos) => 128 - pos * 26; // unidades abajo, potencias mayores arriba
+function schemRow(Q, which, y0) {
+  const rec = Q.rec, cw = 18, X0 = 64;
+  let gx = 0, prev = null;
+  const xs = rec.cords.map((c, i) => { if (prev !== null && c.g !== prev) gx += 8; prev = c.g; return X0 + i * cw + gx; });
+  const W = xs[xs.length - 1] + 40;
+  let s = `<g transform="translate(0 ${y0})">`;
+  s += `<text class="lbl" x="4" y="-8">${esc(rec.kh || rec.qu)}${rec.k === "QU1001" ? " · Huánuco 1549" : ""}</text>`;
+  ["10⁰", "10¹", "10²", "10³", "10⁴"].forEach((t, p) => { s += `<line x1="${X0 - 10}" x2="${W}" y1="${LEVEL_Y(p)}" y2="${LEVEL_Y(p)}" stroke="var(--line)" stroke-dasharray="2 4"/><text x="18" y="${LEVEL_Y(p) + 3}">${t}</text>`; });
+  if (rec.m && $("#hl").checked) for (const role of ROLE_ORDER) {
+    const r = rec.m.roles[role]; if (!r) continue;
+    s += `<rect x="${xs[r[0]] - 8}" y="4" width="${xs[r[1]] - xs[r[0]] + 16}" height="10" fill="${ROLE_COLORS[role]}" opacity=".85"/><text class="ink" x="${xs[r[0]] - 6}" y="12" style="fill:#fff;font-weight:600">G${role}</text>`;
+  }
+  s += `<line x1="${X0 - 14}" x2="${W}" y1="22" y2="22" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>`;
+  rec.cords.forEach((c, i) => {
+    const x = xs[i], miss = c.v == null, y1 = 22, y2 = 150;
+    const col = c.c && c.c.length ? cssOf(c.c[0]) : "#999";
+    s += `<g class="cg" data-w="${which}" data-i="${i}"><rect class="hit" x="${x - 8}" y="18" width="16" height="200" fill="transparent"/>`;
+    s += `<line x1="${x}" x2="${x}" y1="${y1}" y2="${y2}" stroke="var(--muted)" stroke-width="6" opacity=".35"${miss ? ' stroke-dasharray="4 3"' : ""}/>`;
+    s += `<line x1="${x}" x2="${x}" y1="${y1}" y2="${y2}" stroke="${col}" stroke-width="4"${miss ? ' stroke-dasharray="4 3"' : ""}/>`;
+    if (c.c && c.c.length > 1) s += `<line x1="${x}" x2="${x}" y1="${y1}" y2="${y2}" stroke="${cssOf(c.c[1])}" stroke-width="4" stroke-dasharray="5 5"/>`;
+    // Nudos: simple = punto con barra S «\» o Z «/»; largo = barra con una raya por vuelta; ocho = «8».
+    const knots = c.kn && c.kn.length ? c.kn : c.v ? String(Math.round(c.v)).split("").reverse().flatMap((d, p) => (p === 0 ? (Number(d) ? [[Number(d) === 1 ? "E" : "L", "", Number(d), Number(d)]] : []) : Array(Number(d)).fill(["S", "", Math.pow(10, p), 0]))) : [];
+    const seen = {};
+    knots.forEach(([t, d, vt, tu]) => {
+      const unit = LONG.includes(t), p = unit ? 0 : vt > 0 ? Math.round(Math.log10(vt)) : 0;
+      if (p > 4) return;
+      const k = (seen[p] = (seen[p] || 0) + 1) - 1, y = LEVEL_Y(p) - k * 6;
+      if (t === "E" || t === "EE") s += `<circle cx="${x}" cy="${y - 2.5}" r="2.3" fill="none" stroke="var(--ink)" stroke-width="1.4"/><circle cx="${x}" cy="${y + 2.5}" r="2.3" fill="none" stroke="var(--ink)" stroke-width="1.4"/>`;
+      else if (unit) { const n = Math.max(2, Math.min(tu || vt || 2, 12)), hh = n * 2.4 + 2; s += `<rect x="${x - 3}" y="${y - hh / 2}" width="6" height="${hh}" rx="2" fill="var(--ink)"/>`; for (let j = 1; j < n; j++) s += `<line x1="${x - 3}" x2="${x + 3}" y1="${y - hh / 2 + 1 + j * 2.4}" y2="${y - hh / 2 + 1 + j * 2.4}" stroke="var(--panel)" stroke-width=".8"/>`; }
+      else { s += `<circle cx="${x}" cy="${y}" r="2.6" fill="var(--ink)"/>`; if (d === "S" || d === "Z") s += `<line x1="${x - 4}" x2="${x + 4}" y1="${d === "S" ? y - 4 : y + 4}" y2="${d === "S" ? y + 4 : y - 4}" stroke="var(--ink)" stroke-width="1.2"/>`; }
+    });
+    (c.s || []).forEach((sb, j) => { const yy = 40 + j * 12; s += `<line x1="${x}" y1="${yy}" x2="${x + 7}" y2="${yy + 14}" stroke="${sb.c && sb.c.length ? cssOf(sb.c[0]) : "#999"}" stroke-width="2"/>`; });
+    s += `<text class="ink" x="${x}" y="${y2 + 12}" text-anchor="middle">${miss ? "?" : c.v === 0 ? "0" : ""}</text>`;
+    s += `<text x="${x + 3}" y="${y2 + 18}" transform="rotate(90 ${x + 3} ${y2 + 18})">${miss ? "vacío" : c.v}</text>`;
+    s += `<text x="${x - 6}" y="${y2 + 18}" transform="rotate(90 ${x - 6} ${y2 + 18})" style="fill:var(--ink)">${esc(c.cp || "—")}</text>`;
+    s += `<title>${esc(cordSentence(rec, i))}</title></g>`;
+  });
+  return { svg: s + `</g>`, W };
+}
+function renderSchematic() {
+  const el = $("#schem");
+  const rows = [schemRow(A, "A", 30)];
+  if (B) rows.push(schemRow(B, "B", 290));
+  const W = Math.max(...rows.map((r) => r.W)), H = B ? 540 : 280;
+  el.innerHTML = `<svg width="${W}" height="${H}" aria-hidden="true">${rows.map((r) => r.svg).join("")}</svg>`;
+  el.setAttribute("aria-label", `Diagrama esquemático de ${A.rec.kh || A.rec.qu}${B ? " y de QU1001" : ""}: cuerdas como líneas verticales, nudos por posición decimal, código de color bajo cada cuerda. Usa las flechas para recorrer las cuerdas.`);
+  el.querySelectorAll(".cg").forEach((g) => g.addEventListener("click", () => setFocus(g.dataset.w, Number(g.dataset.i))));
+  updateCursor();
+  // Lleva la ventana evaluada a la vista.
+  const g0 = el.querySelector(`.cg[data-w="A"][data-i="${A.lo}"]`);
+  if (g0) el.scrollLeft = Math.max(0, g0.getBBox().x - 60);
+}
+function setSchematic(on) {
+  $("#schem").hidden = !on;
+  $("#scene").style.visibility = on ? "hidden" : "visible";
+  $("#hotspots").hidden = on || !$("#annos").checked;
+  $("#legend").style.display = on ? "none" : "";
+  $("#hint").style.display = on ? "none" : "";
+  $("#divider").style.display = on ? "none" : "";
+  $("#tag-a").style.display = $("#tag-b").style.display = on ? "none" : "";
+  if (on) { renderSchematic(); $("#schem").focus({ preventScroll: true }); } else { sizeRenderer(); req(); }
+}
+
+// ---------- ficha ----------
+function provPanel(rec) {
+  const pre = (rec.alias || "").match(/^[A-Z]+/);
+  const who = pre ? ({ AS: "Marcia y Robert Ascher", UR: "Gary Urton y base de Harvard" }[pre[0]] || pre[0]) : "sin dato";
+  let S = 0, Z = 0, K = 0, miss = 0;
+  rec.cords.forEach((c) => { if (c.tw === "S") S++; if (c.tw === "Z") Z++; K += (c.kn || []).length; if (c.v == null) miss++; });
+  const scheme = `<dt>Qué ves</dt><dd>Reconstrucción esquemática desde los datos, no un escaneo: largo de cuerdas, caída y espaciado son convenciones del visor; colores, valores, torsión y nudos son datos del registro (si no hay nudos registrados, se dibujan desde el valor).</dd>`;
+  if (rec.k === "QU1001") return `<dl class="prov"><dt>Qué es</dt><dd>Reconstrucción moderna (Alejo Rojas) del quipu leído en la visita de 1549 a los chupaychu de Huánuco. No es un quipu arqueológico.</dd><dt>Datos</dt><dd>Valores y códigos Ascher de la ficha oficial; espaciado ilustrativo; los colores son elecciones de la reconstrucción.</dd>${scheme}</dl>`;
+  return `<dl class="prov">
+    <dt>Procedencia</dt><dd>${esc(rec.prov || "sin dato en el corpus")}</dd>
+    <dt>Institución que lo custodia</dt><dd>${esc(rec.mus || "sin dato")}</dd>
+    <dt>Registro</dt><dd>${esc(rec.alias || "—")} · ${esc(who)}</dd>
+    <dt>Datos</dt><dd>Open Quipu, edición Medium (OKR 2.1.0, MIT) · torsión S ${S} / Z ${Z} · ${K} nudos registrados · ${miss} cuerdas sin valor</dd>
+    ${scheme}
+    <dt>Comunidad de origen</dt><dd>Sin dato. Las etiquetas de Local Contexts (TK/BC) las asigna la comunidad; este espacio queda reservado.</dd>
+  </dl>`;
+}
+function pillFor(r) {
+  if (r.k === "QU1001") return `<span class="pill na">modelo</span>`;
+  if (!r.m) return `<span class="pill na">no evaluado</span>`;
+  return r.m.p != null && r.m.p < 0.05 ? `<span class="pill ok">p ${fmt(r.m.p, 3)}</span>` : `<span class="pill no">p ${fmt(r.m.p, 2)}</span>`;
+}
+function renderList() {
+  const q = $("#q").value.trim().toLowerCase(), f = $("#filtro").value;
+  const items = DATA.records.filter((r) => {
+    if (r.k !== "QU1001") {
+      if (f === "validados" && !(r.m && r.m.p != null && r.m.p < 0.05)) return false;
+      if (f === "evaluados" && !r.m) return false;
+    }
+    if (!q) return true;
+    return [r.k, r.kh, r.qu, r.prov, r.alias].some((v) => v && String(v).toLowerCase().includes(q));
+  });
+  $("#records").innerHTML = items.map((r) => `
+    <li tabindex="0" data-k="${esc(r.k)}" aria-current="${current && current.k === r.k}">
+      <span class="rk">${r.k === "QU1001" ? "★" : r.rank ? "#" + r.rank : "·"}</span>
+      <span class="nm">${esc(r.kh || r.qu)}</span>
+      <span class="sc">${r.m ? fmt(r.m.score) : ""}</span>
+      <span class="sub">${FINAL[r.kh] ? `<span class="pill ok">${esc(FINAL[r.kh])}</span> ` : ""}${pillFor(r)} ${esc(r.prov || (r.k === "QU1001" ? "Huánuco, 1549" : "sin procedencia"))} · ${r.cords.length} cuerdas</span>
+    </li>`).join("");
+}
+function propChart(rec) {
+  const cats = rec.m.cats;
+  const W = 340, H = 150, pad = 26, bw = (W - pad - 8) / cats.length;
+  const max = Math.max(...cats.map((c) => Math.max(c.proporcion, c.proporcion_modelo)), 0.25);
+  const y = (v) => H - 20 - (v / max) * (H - 36);
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Proporción de cada grupo: registro frente al modelo">`;
+  [0, 0.1, 0.2, 0.3].filter((t) => t <= max).forEach((t) => { s += `<line class="axis" x1="${pad}" x2="${W - 4}" y1="${y(t)}" y2="${y(t)}"/><text x="2" y="${y(t) + 3}">${Math.round(t * 100)}%</text>`; });
+  cats.forEach((c, i) => {
+    const x = pad + i * bw + 4;
+    s += `<rect x="${x}" y="${y(c.proporcion_modelo)}" width="${bw / 2 - 4}" height="${H - 20 - y(c.proporcion_modelo)}" fill="var(--line)"/>`;
+    s += `<rect x="${x + bw / 2 - 3}" y="${y(c.proporcion)}" width="${bw / 2 - 4}" height="${H - 20 - y(c.proporcion)}" fill="${ROLE_COLORS[c.grupo_modelo]}"/>`;
+    s += `<text x="${x + bw / 2 - 6}" y="${H - 6}">G${c.grupo_modelo}</text>`;
+  });
+  return s + `</svg><p class="note">Gris: proporción en Huánuco (800 : 700 : 800 : 580 : 500 : 500). Color: proporción en este registro.</p>`;
+}
+function matrixFor(rec) { const c = DATA.matriz && DATA.matriz.candidatos; return c ? c.find((x) => x.kh === rec.kh) : null; }
+const KEYS = `<p class="keys">Teclado en el visor: <kbd>←</kbd> <kbd>→</kbd> cuerda a cuerda (<kbd>⇧</kbd> de 10 en 10), <kbd>↑</kbd> <kbd>↓</kbd> registro / Huánuco, <kbd>Enter</kbd> anotación, <kbd>+</kbd> <kbd>−</kbd> zoom, <kbd>Esc</kbd> cierra.</p>`;
+function renderDetail(rec) {
+  const d = $("#detail");
+  const reason = { "menos de 6 grupos": "tiene menos de 6 grupos registrados, y la firma necesita 6.",
+    "grupos con valores vacíos": "todas sus ventanas tienen algún grupo con un valor vacío; un vacío no es cero, así que no se suma." };
+  let h = `<div><h2>${esc(rec.kh || rec.qu)}</h2>
+    <div class="meta">${esc(rec.qu)}${rec.alias ? " · " + esc(rec.alias) : ""}<br>${esc(rec.prov || "sin procedencia")} · ${esc(rec.mus || "")}<br>${rec.cords.length} cuerdas de nivel 1</div></div>`;
+  const annos = `<div><h3>Anotaciones</h3><div id="anno-list"></div>${KEYS}</div>`;
+  if (!rec.m) {
+    h += `<p class="note"><strong>No evaluado:</strong> ${esc(reason[rec.st] || rec.st)}</p>`;
+    if (rec.seq) h += `<p class="note">Secuencia (canal secundario): ${fmt(rec.seq.score)}</p>`;
+    h += annos + `<div><h3>Procedencia y datos</h3>${provPanel(rec)}</div>`;
+    d.innerHTML = h; return;
+  }
+  const m = rec.m;
+  h += `<div class="kv">
+    <div><small>Puntaje</small><b>${fmt(m.score)}</b><div class="bar"><i style="width:${m.score * 100}%"></i></div></div>
+    <div><small>p contra mezcla</small><b>${m.p == null ? "—" : fmt(m.p)}</b><small>${rec.k === "QU1001" ? "modelo" : m.p == null ? "mezclas insuficientes: no se prueba" : m.p < 0.05 ? "supera a sus mezclas" : "las mezclas lo alcanzan"}</small></div>
+    <div><small>Bloques</small><b>${m.est}/${m.loc}</b><small>Huánuco 2000/1880</small></div>
+  </div>
+  <div class="kv"><div><small>Estructura</small><b>${fmt(m.st, 2)}</b></div><div><small>Patrones</small><b>${fmt(m.pa, 2)}</b></div><div><small>Color</small><b>${fmt(m.co, 2)}</b></div></div>`;
+  const mx = matrixFor(rec);
+  if (mx) h += `<div class="attk">Ataques: <b>${mx.ataques_superados} de ${mx.ataques_total}</b> · Punto débil: ${esc(mx.punto_debil)} · <a href="validacion.html#matriz">ver la matriz</a></div>`;
+  h += annos;
+  const ok = m.cats.filter((c) => c.coincide).length;
+  h += `<div><h3>Categorías del modelo · ${ok} de 6 coinciden</h3><div class="tbl"><table class="cats">
+    <tr><th></th><th>Grupo y categoría</th><th>Suma</th><th>Cuerdas</th></tr>` +
+    m.cats.map((c) => `<tr>
+      <td class="mk ${c.coincide ? "y" : "n"}">${c.coincide ? "✔" : "✘"}<span class="sr">${c.coincide ? "coincide" : "no coincide"}</span></td>
+      <td><span class="swatch" style="background:${ROLE_COLORS[c.grupo_modelo]}"></span>G${c.grupo_modelo} · ${esc(c.categoria)}<br><span class="note">${esc(c.bloque)} · color ${esc(c.color_dominante)} · cuerdas ${esc(c.cuerdas.slice(0, 8).join(", "))}${c.cuerdas.length > 8 ? "…" : ""}</span></td>
+      <td class="n">${c.suma}<br><span class="note">${fmt(c.proporcion * 100, 1)}% · mod. ${fmt(c.proporcion_modelo * 100, 1)}%</span></td>
+      <td class="n">${c.n} / ${c.n_modelo}</td></tr>`).join("") +
+    `</table></div><p class="note">Coincide si la proporción del grupo queda a ±5 puntos de la del modelo. Disposición: ${esc(m.lay)}.</p></div>`;
+  h += `<div><h3>Proporciones</h3>${propChart(rec)}</div>`;
+  h += `<div><h3>Procedencia y datos</h3>${provPanel(rec)}</div>`;
+  h += `<p class="note">¿Puede ser casualidad? Mezclas, modelos falsos y la matriz de ocho ataques están en <a href="validacion.html">¿Es casualidad?</a></p>`;
+  d.innerHTML = h;
+}
+
+function select(k, push = true) {
+  const rec = DATA.records.find((r) => r.k === k) || DATA.records[1];
+  current = rec;
+  closeArticle();
+  $("#stage-title").textContent = `${rec.kh || rec.qu}${FINAL[rec.kh] ? " · " + FINAL[rec.kh] : rec.rank ? " · puesto por puntaje " + rec.rank : ""}`;
+  renderDetail(rec);
+  focus = { which: "A", i: 0 };
+  render3d(rec);
+  focus.i = A.lo;
+  updateCursor();
+  document.querySelectorAll("#records li").forEach((li) => li.setAttribute("aria-current", li.dataset.k === k));
+  if (push) { try { history.replaceState(null, "", "#" + (rec.kh || rec.qu)); } catch (e) {} }
+}
+function setMode(m) {
+  mode = m;
+  document.querySelectorAll(".seg button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.mode === m));
+  if (focus.which === "B" && m === "none") focus = { which: "A", i: A ? A.lo : 0 };
+  if (current) render3d(current);
+}
+
+// ---------- recorrido guiado ----------
+const TOUR = [
+  { k: "QU1001", mode: "stack", t: "El modelo", p: "QU1001: la reconstrucción del quipu de Huánuco de 1549. Dos bloques: servicios estatales (800 + 700) + 500 = 2.000 y locales (800 + 580) + 500 = 1.880. Cada banda de color es un grupo del modelo; los marcadores numerados abren su artículo." },
+  { k: "KH0494", mode: "stack", t: "KH0494 · Incahuasi", p: "El candidato más robusto: supera a sus mezclas y a casi todos los modelos falsos. Debajo, Huánuco para comparar. La franja inferior muestra cada cuerda de la ventana con su color y su valor; «?» es un vacío, nunca un cero. Con el foco en el visor, las flechas recorren las cuerdas." },
+  { k: "KH0008", mode: "side", t: "KH0008", p: "Lado a lado con Huánuco, con la cámara compartida. También supera a sus mezclas, pero lo que lo distingue es el color de los grupos, no las sumas. Sin el color fino deja de superar a sus mezclas." },
+  { k: "KH0480", mode: "side", t: "KH0480 · Pachacamac", p: "Resiste el color grueso y la mezcla por grupos; su especificidad queda en el límite. Es parte de un objeto compuesto del museo de Berlín. Los marcadores G6 y G7 explican sus cierres." },
+  { k: "KH0494", mode: "stack", t: "¿Es casualidad?", p: "Hay más coincidencias que en las mezclas al azar (9 frente a 3,8). Pero 20 modelos falsos con las mismas sumas en otro orden dan un exceso parecido: la regularidad es de los quipus en general.", link: ["validacion.html", "Ver mezclas y modelos falsos"] },
+  { k: "KH0494", mode: "stack", t: "Ocho ataques", p: "Cada candidato con su punto débil: ninguno resiste los ocho ataques. Por eso los presentamos como candidatos condicionales, no como un top 5 cerrado. La ficha de cada candidato resume sus ataques.", link: ["validacion.html#matriz", "Ver la matriz de ataques"] },
+  { k: "KH0494", mode: "side", t: "Lo que no afirmamos", p: "Una coincidencia es una estructura compatible, no una traducción. Lo poco que parece propio de Huánuco depende de colores que no están en el testimonio de 1549. Prueba la vista esquemática para leer los nudos sin el 3D.", link: ["validacion.html", "Leer la validación completa"] },
+];
+function showTour(i) {
+  const box = $("#tour");
+  if (i < 0 || i >= TOUR.length) { box.hidden = true; return; }
+  const st = TOUR[i];
+  if (st.mode !== mode) { mode = st.mode; document.querySelectorAll(".seg button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.mode === mode)); }
+  const rec = DATA.records.find((r) => r.kh === st.k || r.k === st.k);
+  if (rec) {
+    if (!document.querySelector(`#records li[data-k="${CSS.escape(rec.k)}"]`)) { $("#filtro").value = "todos"; $("#q").value = ""; renderList(); }
+    select(rec.k);
+  }
+  box.innerHTML = `<h2 id="tour-h">${esc(st.t)}</h2><p>${esc(st.p)}${st.link ? ` <a href="${st.link[0]}">${esc(st.link[1])} →</a>` : ""}</p><div class="row"><span class="n">${i + 1} / ${TOUR.length}</span>
+    <button type="button" id="tour-prev" ${i === 0 ? "disabled" : ""}>Anterior</button>
+    <button type="button" id="tour-next">${i === TOUR.length - 1 ? "Terminar" : "Siguiente"}</button>
+    <button type="button" id="tour-x" aria-label="Cerrar recorrido">✕</button></div>`;
+  box.hidden = false;
+  $("#tour-prev").onclick = () => showTour(i - 1);
+  $("#tour-next").onclick = () => showTour(i + 1);
+  $("#tour-x").onclick = () => { showTour(-1); $("#tour-btn").focus(); };
+  $("#tour-next").focus({ preventScroll: true });
+}
+
+// ---------- arranque ----------
+async function start() {
+  const res = await fetch("datos/quipus_visor.json");
+  if (!res.ok) throw new Error("HTTP " + res.status);
+  DATA = await res.json();
+  MODEL = DATA.records.find((r) => r.k === "QU1001");
+  init3d();
+  sizeRenderer();
+  renderList();
+  const h = decodeURIComponent((location.hash || "").slice(1));
+  const fromHash = h && DATA.records.find((r) => r.kh === h || r.qu === h || r.k === h);
+  if (fromHash && !document.querySelector(`#records li[data-k="${CSS.escape(fromHash.k)}"]`)) { $("#filtro").value = "todos"; renderList(); }
+  select(fromHash ? fromHash.k : DATA.records[1].k, false);
+  $("#records").addEventListener("click", (e) => { const li = e.target.closest("li"); if (li) select(li.dataset.k); });
+  $("#records").addEventListener("keydown", (e) => {
+    const li = e.target.closest("li"); if (!li) return;
+    if (e.key === "Enter") select(li.dataset.k);
+    else if (e.key === "ArrowDown" || e.key === "ArrowUp") { const n = e.key === "ArrowDown" ? li.nextElementSibling : li.previousElementSibling; if (n) { n.focus(); e.preventDefault(); } }
+  });
+  $("#q").addEventListener("input", renderList);
+  $("#filtro").addEventListener("change", renderList);
+  document.querySelectorAll(".seg button").forEach((b) => b.addEventListener("click", () => setMode(b.dataset.mode)));
+  $("#hl").addEventListener("change", () => render3d(current));
+  $("#exact").addEventListener("change", () => render3d(current));
+  $("#annos").addEventListener("change", () => { $("#hotspots").hidden = !$("#annos").checked || !$("#schem").hidden; req(); });
+  $("#schem-tg").addEventListener("change", (e) => setSchematic(e.target.checked));
+  $("#schem").addEventListener("keydown", onKey);
+  $("#schem").addEventListener("focus", () => announce(true));
+  $("#tour-btn").addEventListener("click", () => showTour(0));
+  $("#detail").addEventListener("click", (e) => { const b = e.target.closest("ol.annos button"); if (b) openArticle(Number(b.dataset.n)); });
+  $("#article").addEventListener("keydown", (e) => { if (e.key === "Escape") { closeArticle(); e.stopPropagation(); } });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#tour").hidden && !openHs) { showTour(-1); } });
+  RM.addEventListener?.("change", () => { controls.enableDamping = !RM.matches; });
+  window.addEventListener("hashchange", () => {
+    const k = decodeURIComponent(location.hash.slice(1));
+    const r = DATA.records.find((x) => x.kh === k || x.qu === k || x.k === k);
+    if (r && r !== current) select(r.k, false);
+  });
+}
+start().catch((e) => { console.error(e); $("#stage-title").textContent = "No se pudieron cargar los datos: " + e.message; });
+</script>
+</body>
+</html>

@@ -1,0 +1,910 @@
+[
+  {
+    "kh": "KH0494",
+    "quipu_id": "QU0479",
+    "provenance": "Incahuasi",
+    "puntaje": 0.618,
+    "tramo": {
+      "inicio": 1,
+      "fin": 41,
+      "evaluados": 2
+    },
+    "pesos": {
+      "estructura": 0.5,
+      "patrones": 0.25,
+      "color": 0.25
+    },
+    "aportes": {
+      "estructura": 0.3104125232719302,
+      "patrones": 0.11765446134812518,
+      "color": 0.19013888888888889
+    },
+    "estructura": {
+      "proporcion": {
+        "peso": 0.55,
+        "similitud": 0.8654931435281217
+      },
+      "tamanos": {
+        "peso": 0.15,
+        "similitud": 0.6320254506892895
+      },
+      "cierres": {
+        "peso": 0.2,
+        "similitud": 0.25
+      },
+      "exactos": {
+        "peso": 0.1,
+        "similitud": 0.0
+      }
+    },
+    "grupos": [
+      {
+        "grupo_modelo": 1,
+        "cuerdas": [
+          1,
+          2
+        ],
+        "suma": 679,
+        "proporcion": 0.34069242348218765,
+        "proporcion_modelo": 0.20618556701030927,
+        "coincide": false
+      },
+      {
+        "grupo_modelo": 2,
+        "cuerdas": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "suma": 347,
+        "proporcion": 0.1741093828399398,
+        "proporcion_modelo": 0.18041237113402062,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 3,
+        "cuerdas": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "suma": 321,
+        "proporcion": 0.16106372303060712,
+        "proporcion_modelo": 0.20618556701030927,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 4,
+        "cuerdas": [
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "suma": 155,
+        "proporcion": 0.07777220270948319,
+        "proporcion_modelo": 0.14948453608247422,
+        "coincide": false
+      },
+      {
+        "grupo_modelo": 6,
+        "cuerdas": [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "suma": 241,
+        "proporcion": 0.12092323130958355,
+        "proporcion_modelo": 0.12886597938144329,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 7,
+        "cuerdas": [
+          41
+        ],
+        "suma": 250,
+        "proporcion": 0.1254390366281987,
+        "proporcion_modelo": 0.12886597938144329,
+        "coincide": true
+      }
+    ]
+  },
+  {
+    "kh": "KH0008",
+    "quipu_id": "QU0007",
+    "provenance": null,
+    "puntaje": 0.696,
+    "tramo": {
+      "inicio": 1,
+      "fin": 29,
+      "evaluados": 10
+    },
+    "pesos": {
+      "estructura": 0.5,
+      "patrones": 0.25,
+      "color": 0.25
+    },
+    "aportes": {
+      "estructura": 0.29626625150323366,
+      "patrones": 0.1503776477146042,
+      "color": 0.24930555555555556
+    },
+    "estructura": {
+      "proporcion": {
+        "peso": 0.55,
+        "similitud": 0.788034164785246
+      },
+      "tamanos": {
+        "peso": 0.15,
+        "similitud": 0.7274247491638796
+      },
+      "cierres": {
+        "peso": 0.2,
+        "similitud": 0.25
+      },
+      "exactos": {
+        "peso": 0.1,
+        "similitud": 0.0
+      }
+    },
+    "grupos": [
+      {
+        "grupo_modelo": 1,
+        "cuerdas": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "suma": 105,
+        "proporcion": 0.2770448548812665,
+        "proporcion_modelo": 0.20618556701030927,
+        "coincide": false
+      },
+      {
+        "grupo_modelo": 2,
+        "cuerdas": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "suma": 69,
+        "proporcion": 0.1820580474934037,
+        "proporcion_modelo": 0.18041237113402062,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 3,
+        "cuerdas": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "suma": 131,
+        "proporcion": 0.34564643799472294,
+        "proporcion_modelo": 0.20618556701030927,
+        "coincide": false
+      },
+      {
+        "grupo_modelo": 4,
+        "cuerdas": [
+          21,
+          22,
+          23,
+          24
+        ],
+        "suma": 37,
+        "proporcion": 0.09762532981530343,
+        "proporcion_modelo": 0.14948453608247422,
+        "coincide": false
+      },
+      {
+        "grupo_modelo": 6,
+        "cuerdas": [
+          25
+        ],
+        "suma": 8,
+        "proporcion": 0.021108179419525065,
+        "proporcion_modelo": 0.12886597938144329,
+        "coincide": false
+      },
+      {
+        "grupo_modelo": 7,
+        "cuerdas": [
+          26,
+          27,
+          28,
+          29
+        ],
+        "suma": 29,
+        "proporcion": 0.07651715039577836,
+        "proporcion_modelo": 0.12886597938144329,
+        "coincide": false
+      }
+    ]
+  },
+  {
+    "kh": "KH0480",
+    "quipu_id": "QU0465",
+    "provenance": "Pachacamac",
+    "puntaje": 0.667,
+    "tramo": {
+      "inicio": 1,
+      "fin": 32,
+      "evaluados": 5
+    },
+    "pesos": {
+      "estructura": 0.5,
+      "patrones": 0.25,
+      "color": 0.25
+    },
+    "aportes": {
+      "estructura": 0.2816935946880479,
+      "patrones": 0.1535989861879588,
+      "color": 0.23138888888888887
+    },
+    "estructura": {
+      "proporcion": {
+        "peso": 0.55,
+        "similitud": 0.874636787007921
+      },
+      "tamanos": {
+        "peso": 0.15,
+        "similitud": 0.5489130434782609
+      },
+      "cierres": {
+        "peso": 0.2,
+        "similitud": 0.0
+      },
+      "exactos": {
+        "peso": 0.1,
+        "similitud": 0.0
+      }
+    },
+    "grupos": [
+      {
+        "grupo_modelo": 1,
+        "cuerdas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "suma": 62,
+        "proporcion": 0.23938223938223938,
+        "proporcion_modelo": 0.20618556701030927,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 2,
+        "cuerdas": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "suma": 55,
+        "proporcion": 0.21235521235521235,
+        "proporcion_modelo": 0.18041237113402062,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 3,
+        "cuerdas": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "suma": 69,
+        "proporcion": 0.26640926640926643,
+        "proporcion_modelo": 0.20618556701030927,
+        "coincide": false
+      },
+      {
+        "grupo_modelo": 4,
+        "cuerdas": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "suma": 30,
+        "proporcion": 0.11583011583011583,
+        "proporcion_modelo": 0.14948453608247422,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 6,
+        "cuerdas": [
+          21,
+          22,
+          23,
+          24
+        ],
+        "suma": 28,
+        "proporcion": 0.10810810810810811,
+        "proporcion_modelo": 0.12886597938144329,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 7,
+        "cuerdas": [
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "suma": 15,
+        "proporcion": 0.05791505791505792,
+        "proporcion_modelo": 0.12886597938144329,
+        "coincide": false
+      }
+    ]
+  },
+  {
+    "kh": "KH0131",
+    "quipu_id": "QU0128",
+    "provenance": "Ica",
+    "puntaje": 0.611,
+    "tramo": {
+      "inicio": 4,
+      "fin": 11,
+      "evaluados": 5
+    },
+    "pesos": {
+      "estructura": 0.5,
+      "patrones": 0.25,
+      "color": 0.25
+    },
+    "aportes": {
+      "estructura": 0.37085060884506205,
+      "patrones": 0.09576913123108774,
+      "color": 0.14430555555555555
+    },
+    "estructura": {
+      "proporcion": {
+        "peso": 0.55,
+        "similitud": 0.8011168384879725
+      },
+      "tamanos": {
+        "peso": 0.15,
+        "similitud": 0.6739130434782609
+      },
+      "cierres": {
+        "peso": 0.2,
+        "similitud": 1.0
+      },
+      "exactos": {
+        "peso": 0.1,
+        "similitud": 0.0
+      }
+    },
+    "grupos": [
+      {
+        "grupo_modelo": 1,
+        "cuerdas": [
+          4,
+          5
+        ],
+        "suma": 7,
+        "proporcion": 0.2916666666666667,
+        "proporcion_modelo": 0.20618556701030927,
+        "coincide": false
+      },
+      {
+        "grupo_modelo": 2,
+        "cuerdas": [
+          6
+        ],
+        "suma": 5,
+        "proporcion": 0.20833333333333334,
+        "proporcion_modelo": 0.18041237113402062,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 3,
+        "cuerdas": [
+          7,
+          8
+        ],
+        "suma": 7,
+        "proporcion": 0.2916666666666667,
+        "proporcion_modelo": 0.20618556701030927,
+        "coincide": false
+      },
+      {
+        "grupo_modelo": 4,
+        "cuerdas": [
+          9
+        ],
+        "suma": 3,
+        "proporcion": 0.125,
+        "proporcion_modelo": 0.14948453608247422,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 6,
+        "cuerdas": [
+          10
+        ],
+        "suma": 1,
+        "proporcion": 0.041666666666666664,
+        "proporcion_modelo": 0.12886597938144329,
+        "coincide": false
+      },
+      {
+        "grupo_modelo": 7,
+        "cuerdas": [
+          11
+        ],
+        "suma": 1,
+        "proporcion": 0.041666666666666664,
+        "proporcion_modelo": 0.12886597938144329,
+        "coincide": false
+      }
+    ]
+  },
+  {
+    "kh": "KH0408",
+    "quipu_id": "QU0392",
+    "provenance": "Ica Valley, near Callango",
+    "puntaje": 0.638,
+    "tramo": {
+      "inicio": 12,
+      "fin": 41,
+      "evaluados": 9,
+      "pruebas": [
+        {
+          "inicio": 1,
+          "fin": 31,
+          "disposicion": "modelo",
+          "intermedios": [],
+          "puntaje": 0.46292249865121365
+        },
+        {
+          "inicio": 1,
+          "fin": 31,
+          "disposicion": "contigua",
+          "intermedios": [],
+          "puntaje": 0.46292249865121365
+        },
+        {
+          "inicio": 1,
+          "fin": 36,
+          "disposicion": "modelo",
+          "intermedios": [
+            {
+              "inicio": 22,
+              "fin": 26
+            }
+          ],
+          "puntaje": 0.4627762405216281
+        },
+        {
+          "inicio": 1,
+          "fin": 41,
+          "disposicion": "modelo",
+          "intermedios": [
+            {
+              "inicio": 22,
+              "fin": 26
+            },
+            {
+              "inicio": 27,
+              "fin": 31
+            }
+          ],
+          "puntaje": 0.5163927024544841
+        },
+        {
+          "inicio": 7,
+          "fin": 36,
+          "disposicion": "modelo",
+          "intermedios": [],
+          "puntaje": 0.5763993248786274
+        },
+        {
+          "inicio": 7,
+          "fin": 36,
+          "disposicion": "contigua",
+          "intermedios": [],
+          "puntaje": 0.5588254210157532
+        },
+        {
+          "inicio": 7,
+          "fin": 41,
+          "disposicion": "modelo",
+          "intermedios": [
+            {
+              "inicio": 27,
+              "fin": 31
+            }
+          ],
+          "puntaje": 0.6293655221767857
+        },
+        {
+          "inicio": 12,
+          "fin": 41,
+          "disposicion": "modelo",
+          "intermedios": [],
+          "puntaje": 0.6384507458429638
+        },
+        {
+          "inicio": 12,
+          "fin": 41,
+          "disposicion": "contigua",
+          "intermedios": [],
+          "puntaje": 0.59027327897993
+        }
+      ]
+    },
+    "pesos": {
+      "estructura": 0.5,
+      "patrones": 0.25,
+      "color": 0.25
+    },
+    "aportes": {
+      "estructura": 0.3501148016355803,
+      "patrones": 0.15653038865182795,
+      "color": 0.13180555555555554
+    },
+    "estructura": {
+      "proporcion": {
+        "peso": 0.55,
+        "similitud": 0.907532084998948
+      },
+      "tamanos": {
+        "peso": 0.15,
+        "similitud": 0.6739130434782609
+      },
+      "cierres": {
+        "peso": 0.2,
+        "similitud": 0.5
+      },
+      "exactos": {
+        "peso": 0.1,
+        "similitud": 0.0
+      }
+    },
+    "grupos": [
+      {
+        "grupo_modelo": 1,
+        "cuerdas": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "suma": 28,
+        "proporcion": 0.19047619047619047,
+        "proporcion_modelo": 0.20618556701030927,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 2,
+        "cuerdas": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "suma": 32,
+        "proporcion": 0.21768707482993196,
+        "proporcion_modelo": 0.18041237113402062,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 3,
+        "cuerdas": [
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "suma": 21,
+        "proporcion": 0.14285714285714285,
+        "proporcion_modelo": 0.20618556701030927,
+        "coincide": false
+      },
+      {
+        "grupo_modelo": 4,
+        "cuerdas": [
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "suma": 20,
+        "proporcion": 0.1360544217687075,
+        "proporcion_modelo": 0.14948453608247422,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 6,
+        "cuerdas": [
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "suma": 23,
+        "proporcion": 0.1564625850340136,
+        "proporcion_modelo": 0.12886597938144329,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 7,
+        "cuerdas": [
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "suma": 23,
+        "proporcion": 0.1564625850340136,
+        "proporcion_modelo": 0.12886597938144329,
+        "coincide": true
+      }
+    ]
+  },
+  {
+    "kh": "KH0321",
+    "quipu_id": "QU0308",
+    "provenance": null,
+    "puntaje": 0.641,
+    "tramo": {
+      "inicio": 20,
+      "fin": 140,
+      "evaluados": 5
+    },
+    "pesos": {
+      "estructura": 0.5,
+      "patrones": 0.25,
+      "color": 0.25
+    },
+    "aportes": {
+      "estructura": 0.2760119831919431,
+      "patrones": 0.1817508179670848,
+      "color": 0.18319444444444444
+    },
+    "estructura": {
+      "proporcion": {
+        "peso": 0.55,
+        "similitud": 0.8331113770068833
+      },
+      "tamanos": {
+        "peso": 0.15,
+        "similitud": 0.6254180602006689
+      },
+      "cierres": {
+        "peso": 0.2,
+        "similitud": 0.0
+      },
+      "exactos": {
+        "peso": 0.1,
+        "similitud": 0.0
+      }
+    },
+    "grupos": [
+      {
+        "grupo_modelo": 1,
+        "cuerdas": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "suma": 5500,
+        "proporcion": 0.18078427505505704,
+        "proporcion_modelo": 0.20618556701030927,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 2,
+        "cuerdas": [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "suma": 2119,
+        "proporcion": 0.0696512506984847,
+        "proporcion_modelo": 0.18041237113402062,
+        "coincide": false
+      },
+      {
+        "grupo_modelo": 3,
+        "cuerdas": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93
+        ],
+        "suma": 5338,
+        "proporcion": 0.1754593564079808,
+        "proporcion_modelo": 0.20618556701030927,
+        "coincide": true
+      },
+      {
+        "grupo_modelo": 4,
+        "cuerdas": [
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112
+        ],
+        "suma": 6227,
+        "proporcion": 0.2046806692305164,
+        "proporcion_modelo": 0.14948453608247422,
+        "coincide": false
+      },
+      {
+        "grupo_modelo": 6,
+        "cuerdas": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65
+        ],
+        "suma": 6909,
+        "proporcion": 0.22709791933734347,
+        "proporcion_modelo": 0.12886597938144329,
+        "coincide": false
+      },
+      {
+        "grupo_modelo": 7,
+        "cuerdas": [
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140
+        ],
+        "suma": 4330,
+        "proporcion": 0.14232652927061762,
+        "proporcion_modelo": 0.12886597938144329,
+        "coincide": true
+      }
+    ]
+  }
+]

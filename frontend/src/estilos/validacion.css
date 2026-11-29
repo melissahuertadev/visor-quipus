@@ -1,0 +1,64 @@
+/* Portado de plataforma/validacion.html (con alcance .pg-validacion) */
+/* Página de lectura con gráficos: resumen arriba, detalle por sección. Tokens propios solo para la escala divergente. */
+.pg-validacion { --neg: #2f5f8a; }
+@media (prefers-color-scheme: dark) {
+.pg-validacion:not([data-theme="light"]) { --neg: #7fa8d1; } }
+.pg-validacion[data-theme="dark"] { --neg: #7fa8d1; }
+.pg-validacion .val-head { display: grid; gap: 12px; }
+.pg-validacion .toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 0; padding: 0; list-style: none; }
+.pg-validacion .toc a { display: inline-block; font: 600 12.5px var(--f-body); color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; background: var(--panel); }
+.pg-validacion .toc a:hover { background: var(--accent-soft); }
+.pg-validacion section.blk { display: grid; gap: 14px; scroll-margin-top: 72px; min-width: 0; }
+.pg-validacion section.blk > h2 { display: flex; gap: 10px; align-items: baseline; }
+.pg-validacion section.blk > h2 .num { font: 500 14px var(--f-mono); color: var(--accent); }
+.pg-validacion .respuesta { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; counter-reset: r; }
+.pg-validacion .respuesta li { counter-increment: r; display: grid; grid-template-columns: 30px 1fr; gap: 10px; font-size: 17px; line-height: 1.5; max-width: 80ch; }
+.pg-validacion .respuesta li::before { content: counter(r); font: 800 22px var(--f-display); color: var(--accent); line-height: 1.2; }
+.pg-validacion .respuesta b { font-weight: 600; }
+.pg-validacion .kpis { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+.pg-validacion .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px; min-width: 0; }
+.pg-validacion .kpi .v { font: 800 26px var(--f-display); font-variant-numeric: tabular-nums; line-height: 1.1; }
+.pg-validacion .kpi .v small { font: 500 14px var(--f-body); color: var(--muted); }
+.pg-validacion .kpi .l { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+.pg-validacion .two { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); }
+.pg-validacion .card h3 { margin-bottom: 8px; }
+.pg-validacion .card .cap { font-size: 13px; color: var(--muted); margin: 8px 0 0; max-width: 72ch; }
+.pg-validacion .chart { width: 100%; min-height: 60px; }
+.pg-validacion .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.pg-validacion .chart text { font-family: var(--f-body); fill: var(--muted); }
+.pg-validacion .chart .tick line { stroke: var(--line); }
+.pg-validacion .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--muted); margin: 0 0 6px; }
+.pg-validacion .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -2px; margin-right: 6px; }
+.pg-validacion .tbl table { min-width: 560px; }
+.pg-validacion .tbl.narrow table { min-width: 0; }
+.pg-validacion .tbl table.t10 { min-width: 470px; }
+.pg-validacion .t10 td, .pg-validacion .t10 th { padding: 6px 5px; }
+.pg-validacion td.c, .pg-validacion th.c { text-align: center; }
+.pg-validacion td.mk { text-align: center; white-space: nowrap; font-family: var(--f-mono); font-size: 12px; }
+.pg-validacion td.mk .s { display: block; font: 700 15px var(--f-body); line-height: 1.1; }
+.pg-validacion td.mk.si .s { color: var(--ok); }
+.pg-validacion td.mk.no .s { color: var(--warn); }
+.pg-validacion td.mk .vv { color: var(--muted); }
+.pg-validacion .matriz td.pd { min-width: 240px; font-size: 12.5px; }
+.pg-validacion .matriz a, .pg-validacion .t10 a { font-family: var(--f-mono); font-weight: 500; }
+.pg-validacion .ataques { margin: 0; padding-left: 18px; font-size: 13.5px; display: grid; gap: 4px; max-width: 80ch; }
+.pg-validacion .ataques b { font-weight: 600; }
+.pg-validacion .heat { border-collapse: separate; border-spacing: 3px; width: auto; min-width: 0; }
+.pg-validacion .heat th { white-space: normal; font-size: 12px; border: 0; padding: 4px 6px; vertical-align: bottom; max-width: 110px; }
+.pg-validacion .heat th[scope="row"] { text-align: right; vertical-align: middle; }
+.pg-validacion .heat td { border: 0; text-align: center; font: 500 13px var(--f-mono); font-variant-numeric: tabular-nums; width: 78px; height: 52px; border-radius: 6px; color: var(--ink); }
+.pg-validacion .heat td small { display: block; font: 400 10.5px var(--f-mono); color: var(--muted); }
+.pg-validacion .heat td.diag { background: var(--line); color: var(--muted); }
+.pg-validacion .nolist { margin: 0; padding-left: 18px; display: grid; gap: 8px; max-width: 80ch; }
+.pg-validacion .callout { border-left: 3px solid var(--accent); background: var(--panel); padding: 12px 16px; border-radius: 0 var(--r) var(--r) 0; max-width: 84ch; }
+.pg-validacion .callout p { margin: 0 0 6px; }
+.pg-validacion .callout p:last-child { margin: 0; }
+.pg-validacion .big-none { font: 800 clamp(30px, 5vw, 48px) var(--f-display); color: var(--accent); letter-spacing: -0.01em; }
+.pg-validacion .err { color: var(--warn); font-weight: 600; }
+.pg-validacion .metodos td:first-child { white-space: nowrap; font-weight: 600; }
+.pg-validacion .dash { color: var(--muted); }
+@media (max-width: 520px) {
+.pg-validacion .respuesta li { font-size: 15.5px; grid-template-columns: 22px 1fr; }
+.pg-validacion .heat td { width: 58px; height: 46px; font-size: 12px; }
+}
+

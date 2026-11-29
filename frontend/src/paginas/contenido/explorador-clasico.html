@@ -1,0 +1,56 @@
+<!-- Portado de plataforma/explorador-clasico.html -->
+<div class="pagebar">
+  <h1>Explorador clásico</h1>
+  <p>Cada registro del corpus Open Quipu frente al modelo de Huánuco 1549 (QU1001)</p>
+  <div class="acts">
+    <button class="btn primary" id="tour-btn" type="button">Recorrido guiado</button>
+    <a class="btn" href="/sala">Volver a la sala</a> <a class="btn" href="/validacion">¿Es casualidad? →</a>
+  </div>
+</div>
+
+<main class="explorer">
+  <aside class="list" aria-label="Registros">
+    <div class="filters">
+      <input id="q" type="search" placeholder="Buscar KH, QU o procedencia" aria-label="Buscar registro">
+      <select id="filtro" aria-label="Filtrar registros">
+        <option value="validados">Validados contra mezcla (p &lt; 0,05)</option>
+        <option value="evaluados">Evaluados con la firma</option>
+        <option value="todos">Todos los registros</option>
+      </select>
+    </div>
+    <ul id="records" aria-label="Lista de registros"></ul>
+  </aside>
+
+  <section class="stage" aria-label="Visor del registro">
+    <div class="stage-bar">
+      <span class="title" id="stage-title">Cargando…</span>
+      <div class="seg" role="group" aria-label="Comparación con Huánuco">
+        <button type="button" data-mode="none" aria-pressed="false">Solo registro</button>
+        <button type="button" data-mode="stack" aria-pressed="true">Apilado</button>
+        <button type="button" data-mode="side" aria-pressed="false">Lado a lado</button>
+      </div>
+      <label class="tg"><input type="checkbox" id="hl" checked> Grupos del modelo</label>
+      <label class="tg"><input type="checkbox" id="annos" checked> Anotaciones</label>
+      <label class="tg"><input type="checkbox" id="exact"> Color exacto</label>
+      <label class="tg"><input type="checkbox" id="schem-tg"> Vista esquemática</label>
+    </div>
+    <div class="viewport" id="viewport">
+      <div id="scene"></div>
+      <div id="divider" hidden></div>
+      <span class="vp-tag" id="tag-a" hidden></span>
+      <span class="vp-tag" id="tag-b" hidden></span>
+      <div id="hotspots"></div>
+      <div id="schem" tabindex="0" role="img" hidden></div>
+      <div id="tip" hidden></div>
+      <div class="legend" id="legend"></div>
+      <div class="hint" id="hint">Arrastra para girar · rueda o <kbd>+</kbd> <kbd>−</kbd> para acercar · <kbd>←</kbd> <kbd>→</kbd> recorren las cuerdas<br><span class="disclaimer">Reconstrucción esquemática desde datos, no un escaneo</span></div>
+      <aside id="article" role="dialog" aria-labelledby="article-h" hidden></aside>
+    </div>
+    <div id="strip" aria-label="Cuerdas de la ventana frente a los grupos del modelo"></div>
+    <p id="live" class="sr" aria-live="polite" aria-atomic="true"></p>
+  </section>
+
+  <aside class="detail" id="detail" aria-label="Ficha del registro"></aside>
+</main>
+
+<div id="tour" hidden role="dialog" aria-labelledby="tour-h"></div>

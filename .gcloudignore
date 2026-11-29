@@ -1,0 +1,10 @@
+# gcloud run deploy --source sube lo que no está aquí. Sin este archivo usa .gitignore y deja fuera
+# plataforma/datos/quipus_visor.json (se genera al desplegar), y el visor da HTTP 404.
+.git
+.gitignore
+analysis/data/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/.venv/
+backend/.pytest_cache/

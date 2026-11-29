@@ -1,0 +1,16 @@
+/* Ajustes a mano sobre los estilos generados (estilos-originales.css y como-funciona.css se regeneran). */
+
+/* El encabezado del sitio flota encima (position: absolute): la barra de secciones de la charla va debajo y queda pegada al hacer scroll. */
+.pg-huanuco .walkthrough-header { margin-top: 76px; position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+
+/* Con Inter, las etiquetas de 15px se pisan entre cuerdas vecinas (columnas de 46 unidades). */
+.pg-huanuco .reconstruction-scroll svg { font-size: 12px; font-family: var(--f-mono); }
+
+/* Títulos con la tipografía del sitio. */
+.pg-huanuco h2, .pg-huanuco h3 { font-family: var(--f-display); }
+
+/* En móvil la barra de secciones va en una sola fila con scroll lateral. */
+@media (max-width: 650px) {
+  .pg-huanuco .walkthrough-header { padding-block: 10px; }
+  .pg-huanuco .walkthrough-header nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; white-space: nowrap; max-width: 100%; }
+}

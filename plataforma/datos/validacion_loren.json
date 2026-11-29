@@ -1,0 +1,1409 @@
+{
+ "meta": {
+  "script": "adapters/loren/validar_loren.mjs",
+  "version": "2026-11-28",
+  "semilla_modelos": 1549,
+  "mezclas": 100,
+  "min_mezclas": 20,
+  "modelos_permutados": 179,
+  "hilos": 2,
+  "segundos": 119.8,
+  "cpus_maquina": 4,
+  "registros": 588,
+  "evaluables": {
+   "original": 581,
+   "filtrado": 577
+  },
+  "registros_con_cuerdas_quitadas_por_el_filtro": 142,
+  "nota_orientacion": "Rangos y correlaciones con mayor = mejor; el método global (costo) va con el signo cambiado."
+ },
+ "mezclas": {
+  "global_original": {
+   "con_p": 576,
+   "sin_p": 5,
+   "p_menor_005": 28,
+   "esperado_por_azar": 29,
+   "q_menor_010": 0,
+   "q_menor_005": 0,
+   "p_minimo_posible": 0.0099,
+   "fraccion_mezclas_empatadas": 0.0913,
+   "top10": [
+    {
+     "kh": "KH0272",
+     "puesto": 1,
+     "puntaje": 0.4436,
+     "cuerdas": 33,
+     "p_mezcla": 0.4851,
+     "q_bh": 1,
+     "p_esp": 0.2458
+    },
+    {
+     "kh": "KH0490",
+     "puesto": 2,
+     "puntaje": 0.4469,
+     "cuerdas": 16,
+     "p_mezcla": 0.9505,
+     "q_bh": 1,
+     "p_esp": 0.9665
+    },
+    {
+     "kh": "KH0314",
+     "puesto": 3,
+     "puntaje": 0.4548,
+     "cuerdas": 12,
+     "p_mezcla": 0.7426,
+     "q_bh": 1,
+     "p_esp": 0.3408
+    },
+    {
+     "kh": "KH0116",
+     "puesto": 4,
+     "puntaje": 0.4613,
+     "cuerdas": 18,
+     "p_mezcla": 0.1386,
+     "q_bh": 1,
+     "p_esp": 0.1341
+    },
+    {
+     "kh": "KH0119",
+     "puesto": 5,
+     "puntaje": 0.4751,
+     "cuerdas": 12,
+     "p_mezcla": 0.9703,
+     "q_bh": 1,
+     "p_esp": 0.7207
+    },
+    {
+     "kh": "KH0564",
+     "puesto": 6,
+     "puntaje": 0.4752,
+     "cuerdas": 15,
+     "p_mezcla": 0.8416,
+     "q_bh": 1,
+     "p_esp": 0.9721
+    },
+    {
+     "kh": "KH0132",
+     "puesto": 7,
+     "puntaje": 0.4799,
+     "cuerdas": 15,
+     "p_mezcla": 0.604,
+     "q_bh": 1,
+     "p_esp": 0.5307
+    },
+    {
+     "kh": "KH0173",
+     "puesto": 8,
+     "puntaje": 0.5018,
+     "cuerdas": 18,
+     "p_mezcla": 0.9109,
+     "q_bh": 1,
+     "p_esp": 0.9553
+    },
+    {
+     "kh": "KH0074",
+     "puesto": 9,
+     "puntaje": 0.5106,
+     "cuerdas": 9,
+     "p_mezcla": 0.2475,
+     "q_bh": 1,
+     "p_esp": 0.1564
+    },
+    {
+     "kh": "KH0365",
+     "puesto": 10,
+     "puntaje": 0.5111,
+     "cuerdas": 8,
+     "p_mezcla": 0.5446,
+     "q_bh": 1,
+     "p_esp": 0.067
+    }
+   ]
+  },
+  "atributos_original": {
+   "con_p": 576,
+   "sin_p": 5,
+   "p_menor_005": 0,
+   "esperado_por_azar": 29,
+   "q_menor_010": 0,
+   "q_menor_005": 0,
+   "p_minimo_posible": 0.0099,
+   "fraccion_mezclas_empatadas": 0.9924,
+   "top10": [
+    {
+     "kh": "KH0166",
+     "puesto": 1,
+     "puntaje": 0.7925,
+     "cuerdas": 27,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 0.324
+    },
+    {
+     "kh": "KH0534",
+     "puesto": 2,
+     "puntaje": 0.7857,
+     "cuerdas": 30,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 0.1117
+    },
+    {
+     "kh": "KH0256",
+     "puesto": 3,
+     "puntaje": 0.76,
+     "cuerdas": 24,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 0.0726
+    },
+    {
+     "kh": "KH0154",
+     "puesto": 4,
+     "puntaje": 0.7541,
+     "cuerdas": 35,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 1
+    },
+    {
+     "kh": "KH0463",
+     "puesto": 5,
+     "puntaje": 0.7419,
+     "cuerdas": 36,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 0.6313
+    },
+    {
+     "kh": "KH0351",
+     "puesto": 6,
+     "puntaje": 0.7273,
+     "cuerdas": 29,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 1
+    },
+    {
+     "kh": "KH0385",
+     "puesto": 7,
+     "puntaje": 0.7241,
+     "cuerdas": 32,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 0.6927
+    },
+    {
+     "kh": "KH0040",
+     "puesto": 8,
+     "puntaje": 0.7234,
+     "cuerdas": 21,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 1
+    },
+    {
+     "kh": "KH0292",
+     "puesto": 9,
+     "puntaje": 0.72,
+     "cuerdas": 24,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 1
+    },
+    {
+     "kh": "KH0565",
+     "puesto": 9,
+     "puntaje": 0.72,
+     "cuerdas": 24,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 1
+    }
+   ]
+  },
+  "posicional_original": {
+   "con_p": 576,
+   "sin_p": 5,
+   "p_menor_005": 55,
+   "esperado_por_azar": 29,
+   "q_menor_010": 0,
+   "q_menor_005": 0,
+   "p_minimo_posible": 0.0099,
+   "fraccion_mezclas_empatadas": 0.027,
+   "top10": [
+    {
+     "kh": "KH0454",
+     "puesto": 1,
+     "puntaje": 0.4063,
+     "cuerdas": 32,
+     "p_mezcla": 0.5743,
+     "q_bh": 1,
+     "p_esp": 1
+    },
+    {
+     "kh": "KH0550",
+     "puesto": 2,
+     "puntaje": 0.3687,
+     "cuerdas": 28,
+     "p_mezcla": 0.0594,
+     "q_bh": 0.5519,
+     "p_esp": 0.0391
+    },
+    {
+     "kh": "KH0307",
+     "puesto": 3,
+     "puntaje": 0.3462,
+     "cuerdas": 26,
+     "p_mezcla": 0.1485,
+     "q_bh": 0.8225,
+     "p_esp": 1
+    },
+    {
+     "kh": "KH0075",
+     "puesto": 4,
+     "puntaje": 0.3357,
+     "cuerdas": 24,
+     "p_mezcla": 0.2079,
+     "q_bh": 0.8554,
+     "p_esp": 0.067
+    },
+    {
+     "kh": "KH0551",
+     "puesto": 5,
+     "puntaje": 0.3313,
+     "cuerdas": 22,
+     "p_mezcla": 0.0099,
+     "q_bh": 0.2716,
+     "p_esp": 0.9944
+    },
+    {
+     "kh": "KH0157",
+     "puesto": 6,
+     "puntaje": 0.3291,
+     "cuerdas": 20,
+     "p_mezcla": 0.3366,
+     "q_bh": 0.9463,
+     "p_esp": 0.6704
+    },
+    {
+     "kh": "KH0051",
+     "puesto": 7,
+     "puntaje": 0.3236,
+     "cuerdas": 27,
+     "p_mezcla": 0.2079,
+     "q_bh": 0.8554,
+     "p_esp": 0.8827
+    },
+    {
+     "kh": "KH0032",
+     "puesto": 8,
+     "puntaje": 0.3177,
+     "cuerdas": 22,
+     "p_mezcla": 0.3861,
+     "q_bh": 0.9578,
+     "p_esp": 0.9274
+    },
+    {
+     "kh": "KH0116",
+     "puesto": 9,
+     "puntaje": 0.3096,
+     "cuerdas": 18,
+     "p_mezcla": 0.1683,
+     "q_bh": 0.8335,
+     "p_esp": 0.7318
+    },
+    {
+     "kh": "KH0479",
+     "puesto": 10,
+     "puntaje": 0.308,
+     "cuerdas": 28,
+     "p_mezcla": 0.2376,
+     "q_bh": 0.8694,
+     "p_esp": 0.0279
+    }
+   ]
+  },
+  "global_filtrado": {
+   "con_p": 571,
+   "sin_p": 6,
+   "p_menor_005": 25,
+   "esperado_por_azar": 29,
+   "q_menor_010": 0,
+   "q_menor_005": 0,
+   "p_minimo_posible": 0.0099,
+   "fraccion_mezclas_empatadas": 0.0905,
+   "top10": [
+    {
+     "kh": "KH0272",
+     "puesto": 1,
+     "puntaje": 0.4436,
+     "cuerdas": 33,
+     "p_mezcla": 0.505,
+     "q_bh": 1,
+     "p_esp": 0.2458
+    },
+    {
+     "kh": "KH0490",
+     "puesto": 2,
+     "puntaje": 0.4469,
+     "cuerdas": 16,
+     "p_mezcla": 0.9505,
+     "q_bh": 1,
+     "p_esp": 0.9665
+    },
+    {
+     "kh": "KH0314",
+     "puesto": 3,
+     "puntaje": 0.4548,
+     "cuerdas": 12,
+     "p_mezcla": 0.7426,
+     "q_bh": 1,
+     "p_esp": 0.3408
+    },
+    {
+     "kh": "KH0116",
+     "puesto": 4,
+     "puntaje": 0.4613,
+     "cuerdas": 18,
+     "p_mezcla": 0.0594,
+     "q_bh": 1,
+     "p_esp": 0.1341
+    },
+    {
+     "kh": "KH0119",
+     "puesto": 5,
+     "puntaje": 0.4751,
+     "cuerdas": 12,
+     "p_mezcla": 0.9406,
+     "q_bh": 1,
+     "p_esp": 0.7207
+    },
+    {
+     "kh": "KH0564",
+     "puesto": 6,
+     "puntaje": 0.4752,
+     "cuerdas": 15,
+     "p_mezcla": 0.901,
+     "q_bh": 1,
+     "p_esp": 0.9721
+    },
+    {
+     "kh": "KH0132",
+     "puesto": 7,
+     "puntaje": 0.4799,
+     "cuerdas": 15,
+     "p_mezcla": 0.6733,
+     "q_bh": 1,
+     "p_esp": 0.5307
+    },
+    {
+     "kh": "KH0250",
+     "puesto": 8,
+     "puntaje": 0.4892,
+     "cuerdas": 20,
+     "p_mezcla": 0.3861,
+     "q_bh": 1,
+     "p_esp": 0.4916
+    },
+    {
+     "kh": "KH0173",
+     "puesto": 9,
+     "puntaje": 0.5018,
+     "cuerdas": 18,
+     "p_mezcla": 0.9307,
+     "q_bh": 1,
+     "p_esp": 0.9553
+    },
+    {
+     "kh": "KH0074",
+     "puesto": 10,
+     "puntaje": 0.5106,
+     "cuerdas": 9,
+     "p_mezcla": 0.3168,
+     "q_bh": 1,
+     "p_esp": 0.1564
+    }
+   ]
+  },
+  "atributos_filtrado": {
+   "con_p": 571,
+   "sin_p": 6,
+   "p_menor_005": 0,
+   "esperado_por_azar": 29,
+   "q_menor_010": 0,
+   "q_menor_005": 0,
+   "p_minimo_posible": 0.0099,
+   "fraccion_mezclas_empatadas": 0.9919,
+   "top10": [
+    {
+     "kh": "KH0166",
+     "puesto": 1,
+     "puntaje": 0.7925,
+     "cuerdas": 27,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 0.324
+    },
+    {
+     "kh": "KH0256",
+     "puesto": 2,
+     "puntaje": 0.7917,
+     "cuerdas": 22,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 0.0726
+    },
+    {
+     "kh": "KH0534",
+     "puesto": 3,
+     "puntaje": 0.7857,
+     "cuerdas": 30,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 0.1117
+    },
+    {
+     "kh": "KH0154",
+     "puesto": 4,
+     "puntaje": 0.7541,
+     "cuerdas": 35,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 1
+    },
+    {
+     "kh": "KH0463",
+     "puesto": 5,
+     "puntaje": 0.7419,
+     "cuerdas": 36,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 0.6313
+    },
+    {
+     "kh": "KH0351",
+     "puesto": 6,
+     "puntaje": 0.7407,
+     "cuerdas": 28,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 1
+    },
+    {
+     "kh": "KH0250",
+     "puesto": 7,
+     "puntaje": 0.7391,
+     "cuerdas": 20,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 1
+    },
+    {
+     "kh": "KH0385",
+     "puesto": 8,
+     "puntaje": 0.7241,
+     "cuerdas": 32,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 0.6927
+    },
+    {
+     "kh": "KH0040",
+     "puesto": 9,
+     "puntaje": 0.7234,
+     "cuerdas": 21,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 1
+    },
+    {
+     "kh": "KH0292",
+     "puesto": 10,
+     "puntaje": 0.72,
+     "cuerdas": 24,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 1
+    },
+    {
+     "kh": "KH0405",
+     "puesto": 10,
+     "puntaje": 0.72,
+     "cuerdas": 24,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 0.7542
+    },
+    {
+     "kh": "KH0565",
+     "puesto": 10,
+     "puntaje": 0.72,
+     "cuerdas": 24,
+     "p_mezcla": 1,
+     "q_bh": 1,
+     "p_esp": 1
+    }
+   ]
+  },
+  "posicional_filtrado": {
+   "con_p": 571,
+   "sin_p": 6,
+   "p_menor_005": 56,
+   "esperado_por_azar": 29,
+   "q_menor_010": 0,
+   "q_menor_005": 0,
+   "p_minimo_posible": 0.0099,
+   "fraccion_mezclas_empatadas": 0.0237,
+   "top10": [
+    {
+     "kh": "KH0454",
+     "puesto": 1,
+     "puntaje": 0.4063,
+     "cuerdas": 32,
+     "p_mezcla": 0.6238,
+     "q_bh": 1,
+     "p_esp": 1
+    },
+    {
+     "kh": "KH0550",
+     "puesto": 2,
+     "puntaje": 0.3687,
+     "cuerdas": 28,
+     "p_mezcla": 0.0495,
+     "q_bh": 0.5048,
+     "p_esp": 0.0391
+    },
+    {
+     "kh": "KH0307",
+     "puesto": 3,
+     "puntaje": 0.3462,
+     "cuerdas": 26,
+     "p_mezcla": 0.2079,
+     "q_bh": 0.8347,
+     "p_esp": 1
+    },
+    {
+     "kh": "KH0249",
+     "puesto": 4,
+     "puntaje": 0.3392,
+     "cuerdas": 22,
+     "p_mezcla": 0.0891,
+     "q_bh": 0.6523,
+     "p_esp": 0.9609
+    },
+    {
+     "kh": "KH0075",
+     "puesto": 5,
+     "puntaje": 0.3357,
+     "cuerdas": 24,
+     "p_mezcla": 0.2178,
+     "q_bh": 0.8347,
+     "p_esp": 0.067
+    },
+    {
+     "kh": "KH0551",
+     "puesto": 6,
+     "puntaje": 0.3313,
+     "cuerdas": 22,
+     "p_mezcla": 0.0297,
+     "q_bh": 0.3944,
+     "p_esp": 0.9944
+    },
+    {
+     "kh": "KH0157",
+     "puesto": 7,
+     "puntaje": 0.3291,
+     "cuerdas": 20,
+     "p_mezcla": 0.198,
+     "q_bh": 0.8347,
+     "p_esp": 0.6704
+    },
+    {
+     "kh": "KH0051",
+     "puesto": 8,
+     "puntaje": 0.3236,
+     "cuerdas": 27,
+     "p_mezcla": 0.1683,
+     "q_bh": 0.8214,
+     "p_esp": 0.8827
+    },
+    {
+     "kh": "KH0032",
+     "puesto": 9,
+     "puntaje": 0.3177,
+     "cuerdas": 21,
+     "p_mezcla": 0.3861,
+     "q_bh": 0.9504,
+     "p_esp": 0.9274
+    },
+    {
+     "kh": "KH0116",
+     "puesto": 10,
+     "puntaje": 0.3096,
+     "cuerdas": 18,
+     "p_mezcla": 0.1782,
+     "q_bh": 0.8273,
+     "p_esp": 0.7318
+    }
+   ]
+  }
+ },
+ "especificidad": {
+  "global_original": {
+   "n": 20,
+   "p_esp_menor_005": 2,
+   "supera_mediana": 8,
+   "mediana_p_esp": 0.5754,
+   "registros": {
+    "KH0272": {
+     "p_esp": 0.2458,
+     "mediana_permutadas": 0.4443,
+     "supera_mediana": true
+    },
+    "KH0490": {
+     "p_esp": 0.9665,
+     "mediana_permutadas": 0.4303,
+     "supera_mediana": false
+    },
+    "KH0314": {
+     "p_esp": 0.3408,
+     "mediana_permutadas": 0.4562,
+     "supera_mediana": true
+    },
+    "KH0116": {
+     "p_esp": 0.1341,
+     "mediana_permutadas": 0.4735,
+     "supera_mediana": true
+    },
+    "KH0119": {
+     "p_esp": 0.7207,
+     "mediana_permutadas": 0.4694,
+     "supera_mediana": false
+    },
+    "KH0564": {
+     "p_esp": 0.9721,
+     "mediana_permutadas": 0.466,
+     "supera_mediana": false
+    },
+    "KH0132": {
+     "p_esp": 0.5307,
+     "mediana_permutadas": 0.4793,
+     "supera_mediana": false
+    },
+    "KH0173": {
+     "p_esp": 0.9553,
+     "mediana_permutadas": 0.4951,
+     "supera_mediana": false
+    },
+    "KH0074": {
+     "p_esp": 0.1564,
+     "mediana_permutadas": 0.5157,
+     "supera_mediana": true
+    },
+    "KH0365": {
+     "p_esp": 0.067,
+     "mediana_permutadas": 0.523,
+     "supera_mediana": true
+    },
+    "KH0298": {
+     "p_esp": 0.2011,
+     "mediana_permutadas": 0.5212,
+     "supera_mediana": true
+    },
+    "KH0053": {
+     "p_esp": 0.8715,
+     "mediana_permutadas": 0.5054,
+     "supera_mediana": false
+    },
+    "KH0064": {
+     "p_esp": 0.5754,
+     "mediana_permutadas": 0.5148,
+     "supera_mediana": false
+    },
+    "KH0198": {
+     "p_esp": 0.0335,
+     "mediana_permutadas": 0.5433,
+     "supera_mediana": true
+    },
+    "KH0536": {
+     "p_esp": 0.8715,
+     "mediana_permutadas": 0.5069,
+     "supera_mediana": false
+    },
+    "KH0157": {
+     "p_esp": 0.5419,
+     "mediana_permutadas": 0.5243,
+     "supera_mediana": false
+    },
+    "KH0083": {
+     "p_esp": 0.9888,
+     "mediana_permutadas": 0.5166,
+     "supera_mediana": false
+    },
+    "KH0103": {
+     "p_esp": 0,
+     "mediana_permutadas": 0.5542,
+     "supera_mediana": true
+    },
+    "KH0345": {
+     "p_esp": 0.9944,
+     "mediana_permutadas": 0.526,
+     "supera_mediana": false
+    },
+    "KH0454": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.5281,
+     "supera_mediana": false
+    }
+   }
+  },
+  "atributos_original": {
+   "n": 21,
+   "p_esp_menor_005": 0,
+   "supera_mediana": 4,
+   "mediana_p_esp": 0.9553,
+   "registros": {
+    "KH0166": {
+     "p_esp": 0.324,
+     "mediana_permutadas": 0.7547,
+     "supera_mediana": true
+    },
+    "KH0534": {
+     "p_esp": 0.1117,
+     "mediana_permutadas": 0.75,
+     "supera_mediana": true
+    },
+    "KH0256": {
+     "p_esp": 0.0726,
+     "mediana_permutadas": 0.68,
+     "supera_mediana": true
+    },
+    "KH0154": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.7541,
+     "supera_mediana": false
+    },
+    "KH0463": {
+     "p_esp": 0.6313,
+     "mediana_permutadas": 0.7419,
+     "supera_mediana": false
+    },
+    "KH0351": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.7273,
+     "supera_mediana": false
+    },
+    "KH0385": {
+     "p_esp": 0.6927,
+     "mediana_permutadas": 0.7241,
+     "supera_mediana": false
+    },
+    "KH0040": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.7234,
+     "supera_mediana": false
+    },
+    "KH0292": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.72,
+     "supera_mediana": false
+    },
+    "KH0565": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.72,
+     "supera_mediana": false
+    },
+    "KH0091": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.717,
+     "supera_mediana": false
+    },
+    "KH0032": {
+     "p_esp": 0.9497,
+     "mediana_permutadas": 0.75,
+     "supera_mediana": false
+    },
+    "KH0299": {
+     "p_esp": 0.1844,
+     "mediana_permutadas": 0.6667,
+     "supera_mediana": true
+    },
+    "KH0274": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.7059,
+     "supera_mediana": false
+    },
+    "KH0479": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.7037,
+     "supera_mediana": false
+    },
+    "KH0250": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.6939,
+     "supera_mediana": false
+    },
+    "KH0474": {
+     "p_esp": 0.7486,
+     "mediana_permutadas": 0.6875,
+     "supera_mediana": false
+    },
+    "KH0377": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.6809,
+     "supera_mediana": false
+    },
+    "KH0395": {
+     "p_esp": 0.8101,
+     "mediana_permutadas": 0.6786,
+     "supera_mediana": false
+    },
+    "KH0405": {
+     "p_esp": 0.7486,
+     "mediana_permutadas": 0.6786,
+     "supera_mediana": false
+    },
+    "KH0473": {
+     "p_esp": 0.9553,
+     "mediana_permutadas": 0.7143,
+     "supera_mediana": false
+    }
+   }
+  },
+  "posicional_original": {
+   "n": 20,
+   "p_esp_menor_005": 4,
+   "supera_mediana": 8,
+   "mediana_p_esp": 0.7207,
+   "registros": {
+    "KH0454": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.4063,
+     "supera_mediana": false
+    },
+    "KH0550": {
+     "p_esp": 0.0391,
+     "mediana_permutadas": 0.3435,
+     "supera_mediana": true
+    },
+    "KH0307": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.3462,
+     "supera_mediana": false
+    },
+    "KH0075": {
+     "p_esp": 0.067,
+     "mediana_permutadas": 0.3213,
+     "supera_mediana": true
+    },
+    "KH0551": {
+     "p_esp": 0.9944,
+     "mediana_permutadas": 0.3356,
+     "supera_mediana": false
+    },
+    "KH0157": {
+     "p_esp": 0.6704,
+     "mediana_permutadas": 0.3329,
+     "supera_mediana": false
+    },
+    "KH0051": {
+     "p_esp": 0.8827,
+     "mediana_permutadas": 0.341,
+     "supera_mediana": false
+    },
+    "KH0032": {
+     "p_esp": 0.9274,
+     "mediana_permutadas": 0.3363,
+     "supera_mediana": false
+    },
+    "KH0116": {
+     "p_esp": 0.7318,
+     "mediana_permutadas": 0.3164,
+     "supera_mediana": false
+    },
+    "KH0479": {
+     "p_esp": 0.0279,
+     "mediana_permutadas": 0.2884,
+     "supera_mediana": true
+    },
+    "KH0298": {
+     "p_esp": 0.3352,
+     "mediana_permutadas": 0.2956,
+     "supera_mediana": true
+    },
+    "KH0124": {
+     "p_esp": 0.7207,
+     "mediana_permutadas": 0.297,
+     "supera_mediana": false
+    },
+    "KH0197": {
+     "p_esp": 0.8883,
+     "mediana_permutadas": 0.3093,
+     "supera_mediana": false
+    },
+    "KH0064": {
+     "p_esp": 0.0391,
+     "mediana_permutadas": 0.2824,
+     "supera_mediana": true
+    },
+    "KH0250": {
+     "p_esp": 0.6145,
+     "mediana_permutadas": 0.2771,
+     "supera_mediana": false
+    },
+    "KH0166": {
+     "p_esp": 0.1955,
+     "mediana_permutadas": 0.2586,
+     "supera_mediana": true
+    },
+    "KH0490": {
+     "p_esp": 0.9777,
+     "mediana_permutadas": 0.2904,
+     "supera_mediana": false
+    },
+    "KH0102": {
+     "p_esp": 0.9665,
+     "mediana_permutadas": 0.2827,
+     "supera_mediana": false
+    },
+    "KH0299": {
+     "p_esp": 0.067,
+     "mediana_permutadas": 0.2329,
+     "supera_mediana": true
+    },
+    "KH0274": {
+     "p_esp": 0.0447,
+     "mediana_permutadas": 0.2456,
+     "supera_mediana": true
+    }
+   }
+  },
+  "global_filtrado": {
+   "n": 20,
+   "p_esp_menor_005": 2,
+   "supera_mediana": 9,
+   "mediana_p_esp": 0.5419,
+   "registros": {
+    "KH0272": {
+     "p_esp": 0.2458,
+     "mediana_permutadas": 0.4443,
+     "supera_mediana": true
+    },
+    "KH0490": {
+     "p_esp": 0.9665,
+     "mediana_permutadas": 0.4303,
+     "supera_mediana": false
+    },
+    "KH0314": {
+     "p_esp": 0.3408,
+     "mediana_permutadas": 0.4562,
+     "supera_mediana": true
+    },
+    "KH0116": {
+     "p_esp": 0.1341,
+     "mediana_permutadas": 0.4735,
+     "supera_mediana": true
+    },
+    "KH0119": {
+     "p_esp": 0.7207,
+     "mediana_permutadas": 0.4694,
+     "supera_mediana": false
+    },
+    "KH0564": {
+     "p_esp": 0.9721,
+     "mediana_permutadas": 0.466,
+     "supera_mediana": false
+    },
+    "KH0132": {
+     "p_esp": 0.5307,
+     "mediana_permutadas": 0.4793,
+     "supera_mediana": false
+    },
+    "KH0250": {
+     "p_esp": 0.4916,
+     "mediana_permutadas": 0.4894,
+     "supera_mediana": true
+    },
+    "KH0173": {
+     "p_esp": 0.9553,
+     "mediana_permutadas": 0.4951,
+     "supera_mediana": false
+    },
+    "KH0074": {
+     "p_esp": 0.1564,
+     "mediana_permutadas": 0.5157,
+     "supera_mediana": true
+    },
+    "KH0365": {
+     "p_esp": 0.067,
+     "mediana_permutadas": 0.523,
+     "supera_mediana": true
+    },
+    "KH0298": {
+     "p_esp": 0.2011,
+     "mediana_permutadas": 0.5212,
+     "supera_mediana": true
+    },
+    "KH0053": {
+     "p_esp": 0.8715,
+     "mediana_permutadas": 0.5054,
+     "supera_mediana": false
+    },
+    "KH0064": {
+     "p_esp": 0.5754,
+     "mediana_permutadas": 0.5148,
+     "supera_mediana": false
+    },
+    "KH0198": {
+     "p_esp": 0.0335,
+     "mediana_permutadas": 0.5433,
+     "supera_mediana": true
+    },
+    "KH0536": {
+     "p_esp": 0.8715,
+     "mediana_permutadas": 0.5069,
+     "supera_mediana": false
+    },
+    "KH0369": {
+     "p_esp": 0.6369,
+     "mediana_permutadas": 0.5203,
+     "supera_mediana": false
+    },
+    "KH0157": {
+     "p_esp": 0.5419,
+     "mediana_permutadas": 0.5243,
+     "supera_mediana": false
+    },
+    "KH0083": {
+     "p_esp": 0.9888,
+     "mediana_permutadas": 0.5166,
+     "supera_mediana": false
+    },
+    "KH0103": {
+     "p_esp": 0,
+     "mediana_permutadas": 0.5542,
+     "supera_mediana": true
+    }
+   }
+  },
+  "atributos_filtrado": {
+   "n": 20,
+   "p_esp_menor_005": 0,
+   "supera_mediana": 4,
+   "mediana_p_esp": 1,
+   "registros": {
+    "KH0166": {
+     "p_esp": 0.324,
+     "mediana_permutadas": 0.7547,
+     "supera_mediana": true
+    },
+    "KH0256": {
+     "p_esp": 0.0726,
+     "mediana_permutadas": 0.7083,
+     "supera_mediana": true
+    },
+    "KH0534": {
+     "p_esp": 0.1117,
+     "mediana_permutadas": 0.75,
+     "supera_mediana": true
+    },
+    "KH0154": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.7541,
+     "supera_mediana": false
+    },
+    "KH0463": {
+     "p_esp": 0.6313,
+     "mediana_permutadas": 0.7419,
+     "supera_mediana": false
+    },
+    "KH0351": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.7407,
+     "supera_mediana": false
+    },
+    "KH0250": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.7391,
+     "supera_mediana": false
+    },
+    "KH0385": {
+     "p_esp": 0.6927,
+     "mediana_permutadas": 0.7241,
+     "supera_mediana": false
+    },
+    "KH0040": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.7234,
+     "supera_mediana": false
+    },
+    "KH0292": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.72,
+     "supera_mediana": false
+    },
+    "KH0405": {
+     "p_esp": 0.7542,
+     "mediana_permutadas": 0.72,
+     "supera_mediana": false
+    },
+    "KH0565": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.72,
+     "supera_mediana": false
+    },
+    "KH0091": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.717,
+     "supera_mediana": false
+    },
+    "KH0254": {
+     "p_esp": 0.9665,
+     "mediana_permutadas": 0.7547,
+     "supera_mediana": false
+    },
+    "KH0299": {
+     "p_esp": 0.1844,
+     "mediana_permutadas": 0.6667,
+     "supera_mediana": true
+    },
+    "KH0274": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.7059,
+     "supera_mediana": false
+    },
+    "KH0479": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.7037,
+     "supera_mediana": false
+    },
+    "KH0377": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.6957,
+     "supera_mediana": false
+    },
+    "KH0473": {
+     "p_esp": 0.9274,
+     "mediana_permutadas": 0.6923,
+     "supera_mediana": false
+    },
+    "KH0474": {
+     "p_esp": 0.7486,
+     "mediana_permutadas": 0.6875,
+     "supera_mediana": false
+    }
+   }
+  },
+  "posicional_filtrado": {
+   "n": 20,
+   "p_esp_menor_005": 3,
+   "supera_mediana": 8,
+   "mediana_p_esp": 0.7318,
+   "registros": {
+    "KH0454": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.4063,
+     "supera_mediana": false
+    },
+    "KH0550": {
+     "p_esp": 0.0391,
+     "mediana_permutadas": 0.3435,
+     "supera_mediana": true
+    },
+    "KH0307": {
+     "p_esp": 1,
+     "mediana_permutadas": 0.3462,
+     "supera_mediana": false
+    },
+    "KH0249": {
+     "p_esp": 0.9609,
+     "mediana_permutadas": 0.3611,
+     "supera_mediana": false
+    },
+    "KH0075": {
+     "p_esp": 0.067,
+     "mediana_permutadas": 0.3213,
+     "supera_mediana": true
+    },
+    "KH0551": {
+     "p_esp": 0.9944,
+     "mediana_permutadas": 0.3356,
+     "supera_mediana": false
+    },
+    "KH0157": {
+     "p_esp": 0.6704,
+     "mediana_permutadas": 0.3329,
+     "supera_mediana": false
+    },
+    "KH0051": {
+     "p_esp": 0.8827,
+     "mediana_permutadas": 0.341,
+     "supera_mediana": false
+    },
+    "KH0032": {
+     "p_esp": 0.9274,
+     "mediana_permutadas": 0.3363,
+     "supera_mediana": false
+    },
+    "KH0116": {
+     "p_esp": 0.7318,
+     "mediana_permutadas": 0.3164,
+     "supera_mediana": false
+    },
+    "KH0250": {
+     "p_esp": 0.0838,
+     "mediana_permutadas": 0.2967,
+     "supera_mediana": true
+    },
+    "KH0479": {
+     "p_esp": 0.0279,
+     "mediana_permutadas": 0.2884,
+     "supera_mediana": true
+    },
+    "KH0298": {
+     "p_esp": 0.3352,
+     "mediana_permutadas": 0.2956,
+     "supera_mediana": true
+    },
+    "KH0124": {
+     "p_esp": 0.7207,
+     "mediana_permutadas": 0.297,
+     "supera_mediana": false
+    },
+    "KH0197": {
+     "p_esp": 0.8883,
+     "mediana_permutadas": 0.3093,
+     "supera_mediana": false
+    },
+    "KH0064": {
+     "p_esp": 0.0391,
+     "mediana_permutadas": 0.2824,
+     "supera_mediana": true
+    },
+    "KH0166": {
+     "p_esp": 0.1955,
+     "mediana_permutadas": 0.2586,
+     "supera_mediana": true
+    },
+    "KH0490": {
+     "p_esp": 0.9777,
+     "mediana_permutadas": 0.2904,
+     "supera_mediana": false
+    },
+    "KH0102": {
+     "p_esp": 0.9665,
+     "mediana_permutadas": 0.2827,
+     "supera_mediana": false
+    },
+    "KH0299": {
+     "p_esp": 0.067,
+     "mediana_permutadas": 0.2329,
+     "supera_mediana": true
+    }
+   }
+  }
+ },
+ "efecto_filtro": {
+  "global": {
+   "top10_original": [
+    "KH0272",
+    "KH0490",
+    "KH0314",
+    "KH0116",
+    "KH0119",
+    "KH0564",
+    "KH0132",
+    "KH0173",
+    "KH0074",
+    "KH0365"
+   ],
+   "top10_filtrado": [
+    "KH0272",
+    "KH0490",
+    "KH0314",
+    "KH0116",
+    "KH0119",
+    "KH0564",
+    "KH0132",
+    "KH0250",
+    "KH0173",
+    "KH0074"
+   ],
+   "salen": [
+    "KH0365"
+   ],
+   "entran": [
+    "KH0250"
+   ],
+   "rho_original_filtrado": 0.9947
+  },
+  "atributos": {
+   "top10_original": [
+    "KH0166",
+    "KH0534",
+    "KH0256",
+    "KH0154",
+    "KH0463",
+    "KH0351",
+    "KH0385",
+    "KH0040",
+    "KH0292",
+    "KH0565"
+   ],
+   "top10_filtrado": [
+    "KH0166",
+    "KH0256",
+    "KH0534",
+    "KH0154",
+    "KH0463",
+    "KH0351",
+    "KH0250",
+    "KH0385",
+    "KH0040",
+    "KH0292",
+    "KH0405",
+    "KH0565"
+   ],
+   "salen": [],
+   "entran": [
+    "KH0250",
+    "KH0405"
+   ],
+   "rho_original_filtrado": 0.9973
+  },
+  "posicional": {
+   "top10_original": [
+    "KH0454",
+    "KH0550",
+    "KH0307",
+    "KH0075",
+    "KH0551",
+    "KH0157",
+    "KH0051",
+    "KH0032",
+    "KH0116",
+    "KH0479"
+   ],
+   "top10_filtrado": [
+    "KH0454",
+    "KH0550",
+    "KH0307",
+    "KH0249",
+    "KH0075",
+    "KH0551",
+    "KH0157",
+    "KH0051",
+    "KH0032",
+    "KH0116"
+   ],
+   "salen": [
+    "KH0479"
+   ],
+   "entran": [
+    "KH0249"
+   ],
+   "rho_original_filtrado": 0.9948
+  }
+ }
+}

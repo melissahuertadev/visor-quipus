@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sala de quipus</title>
+<link rel="icon" href="assets/marca/favicon.svg" type="image/svg+xml">
+<meta name="description" content="Una sala de museo con los quipus del corpus Open Quipu más parecidos al de Huánuco de 1549, reconstruidos en 3D desde sus datos físicos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/estilo.css">
+<link rel="stylesheet" href="assets/museo.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body data-pagina="explorador" data-sin-pie="1" class="inmersivo" data-vista="sala">
+<script src="assets/comun.js"></script>
+
+<div id="stage"></div>
+<canvas id="grafo" hidden aria-label="Grafo del corpus: cada nodo es un quipu o una procedencia"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<div id="tip" hidden></div>
+<div id="fade" aria-hidden="true"></div>
+
+<div id="loader" role="status">
+  <div class="loader-in">
+    <svg viewBox="0 0 120 40" width="120" height="40" aria-hidden="true"><path class="lp" d="M4 8 H116"/><path class="lc" d="M20 8 V34 M38 8 V30 M56 8 V36 M74 8 V28 M92 8 V33"/></svg>
+    <p id="loader-msg">Abriendo la sala…</p>
+    <div class="lbar"><i id="loader-bar"></i></div>
+  </div>
+</div>
+
+<button type="button" class="pill back" id="back" hidden><span aria-hidden="true">←</span> Sala</button>
+
+<div class="room" id="room">
+  <p class="room-s" id="room-s">Buscador de Huánuco</p>
+  <h1 class="room-t" id="room-t">Sala de quipus</h1>
+</div>
+
+<!-- Cartela de la pieza -->
+<section class="cartela" id="cartela" aria-live="polite" hidden></section>
+
+<!-- Saber más -->
+<aside class="cajon" id="cajon" aria-label="Saber más sobre la pieza" hidden></aside>
+
+<!-- Buscador (solo en «Todo el corpus») -->
+<aside class="finder" id="finder" aria-label="Buscar en el corpus" hidden>
+  <input id="q" type="search" placeholder="Buscar KH, QU o lugar" aria-label="Buscar registro" autocomplete="off">
+  <div class="chips" role="group" aria-label="Filtrar registros">
+    <button type="button" class="pill sm" data-f="validados" aria-pressed="true">Superan sus mezclas</button>
+    <button type="button" class="pill sm" data-f="evaluados" aria-pressed="false">Evaluados</button>
+    <button type="button" class="pill sm" data-f="todos" aria-pressed="false">Todos</button>
+  </div>
+  <ul id="records" aria-label="Registros"></ul>
+</aside>
+
+<nav class="dots" id="dots" aria-label="Piezas de la sala"></nav>
+<p class="hint" id="hint" role="status" hidden></p>
+
+<!-- Controles -->
+<nav class="dock" aria-label="Controles">
+  <button type="button" class="round only-quipu" id="tg-compare" aria-pressed="false" title="Comparar con Huánuco" aria-label="Comparar con Huánuco">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 6v6M11 6v8M15 6v5M4 16h16M8 16v4M14 16v3"/></svg></button>
+  <button type="button" class="round only-quipu" id="tg-groups" aria-pressed="false" title="Grupos del modelo" aria-label="Grupos del modelo">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8c3-3 5-3 8 0M13 8c3-3 5-3 8 0"/><circle cx="7" cy="15" r="2"/><circle cx="17" cy="15" r="2"/></svg></button>
+  <button type="button" class="round" id="tg-motion" aria-pressed="true" title="Movimiento" aria-label="Movimiento">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c3-4 6 4 9 0s6 4 9 0"/></svg></button>
+  <button type="button" class="pill solid" id="tour-btn">Visita guiada</button>
+  <button type="button" class="round" id="tg-corpus" title="Todo el corpus" aria-label="Todo el corpus">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><circle cx="5" cy="7" r="1"/><circle cx="19" cy="6" r="1"/><circle cx="18" cy="17" r="1"/><circle cx="6" cy="18" r="1"/><circle cx="12" cy="12" r="7" fill="none"/></svg></button>
+  <button type="button" class="round" id="info" aria-expanded="false" aria-controls="info-pop" title="Leyenda y ajustes" aria-label="Leyenda y ajustes">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+</nav>
+<div class="info-pop" id="info-pop" hidden>
+  <div id="info-legend"></div>
+  <p class="c-eye">Calidad</p>
+  <div class="chips" id="calidad" role="group" aria-label="Calidad">
+    <button type="button" class="pill sm" data-q="alto">Alta</button>
+    <button type="button" class="pill sm" data-q="medio">Media</button>
+    <button type="button" class="pill sm" data-q="bajo">Ligera</button>
+  </div>
+  <p class="note"><kbd>←</kbd> <kbd>→</kbd> recorrer · <kbd>Enter</kbd> acercarse · <kbd>Esc</kbd> volver · <a href="explorador-clasico.html">Vista clásica ↗</a></p>
+</div>
+
+<div id="tour" class="tour" hidden role="dialog" aria-labelledby="tour-h"></div>
+<p id="live" class="sr" aria-live="polite" aria-atomic="true"></p>
+<noscript><p class="nojs">La sala necesita JavaScript y WebGL. La <a href="explorador-clasico.html">vista clásica</a> y las páginas de lectura muestran los mismos resultados.</p></noscript>
+
+<script type="module" src="assets/museo/main.js"></script>
+</body>
+</html>

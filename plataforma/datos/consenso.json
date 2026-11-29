@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "script": "adapters/loren/validar_loren.mjs",
+  "version": "2026-11-28",
+  "semilla_modelos": 1549,
+  "mezclas": 100,
+  "min_mezclas": 20,
+  "modelos_permutados": 179,
+  "hilos": 2,
+  "segundos": 119.8,
+  "cpus_maquina": 4,
+  "registros": 588,
+  "evaluables": {
+   "original": 581,
+   "filtrado": 577
+  },
+  "registros_con_cuerdas_quitadas_por_el_filtro": 142,
+  "nota_orientacion": "Rangos y correlaciones con mayor = mejor; el método global (costo) va con el signo cambiado."
+ },
+ "regla": "top 10 (puesto de competencia, empates incluidos) en al menos 3 de: loren_global_filtrado, loren_atributos_filtrado, v2, v3",
+ "consenso": [],
+ "en_dos_familias": [
+  {
+   "kh": "KH0250",
+   "registro": "QU0243#1",
+   "familias_top10": [
+    "loren_global_filtrado",
+    "loren_atributos_filtrado"
+   ]
+  }
+ ]
+}

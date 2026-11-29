@@ -1,0 +1,162 @@
+<!-- Portado de plataforma/validacion.html -->
+<main class="page" id="principal">
+  <div class="val-head">
+    <h1>¿Es casualidad?</h1>
+    <p class="lead">Buscamos en el corpus Open Quipu khipus parecidos al modelo de Huánuco 1549 (QU1001). Esta página muestra las pruebas que hicimos para saber si esas coincidencias se deben al azar, con todos los resultados, también los que no salieron.</p>
+    <ul class="toc" aria-label="En esta página">
+      <li><a href="#respuesta">Respuesta corta</a></li>
+      <li><a href="#firma-v2">Firma v2</a></li>
+      <li><a href="#matriz">Matriz de ataques</a></li>
+      <li><a href="#v3">v3 y v3.1</a></li>
+      <li><a href="#cuerda-a-cuerda">Cuerda a cuerda</a></li>
+      <li><a href="#consenso">Consenso</a></li>
+      <li><a href="#limites">Qué no afirmamos</a></li>
+    </ul>
+    <p id="estado" class="note" role="status">Cargando los datos…</p>
+  </div>
+
+  <!-- 1 · Respuesta corta -->
+  <section class="blk" id="respuesta" aria-labelledby="h-resp">
+    <h2 id="h-resp"><span class="num">1</span>Respuesta corta</h2>
+    <ol class="respuesta">
+      <li><span><b>Hay estructura más allá del azar.</b> Con el umbral del 5.º puesto, el corpus da <span data-k="t5_reales">…</span> coincidencias; sus mezclas dan <span data-k="t5_media">…</span> de media (p <span data-k="t5_p">…</span>, <span data-k="reps">…</span> mezclas). Contando solo las mezclas que se pueden puntuar, 9 frente a 4,3 (p 0,008): el exceso se mantiene, más chico.</span></li>
+      <li><span><b>No es propia de Huánuco.</b> <span data-k="n_ctrl">…</span> modelos falsos, con las mismas sumas en otro orden, dan un exceso parecido: Huánuco queda <span data-k="h_puesto">…</span> de <span data-k="n_ctrl1">…</span>.</span></li>
+      <li><span><b>Cuatro familias de métodos independientes no coinciden en ningún khipu.</b> Ninguno queda en el top 10 de al menos 3 de las 4; <span data-k="dos_fam">…</span>.</span></li>
+    </ol>
+  </section>
+
+  <!-- 2 · Firma v2 -->
+  <section class="blk" id="firma-v2" aria-labelledby="h-v2">
+    <h2 id="h-v2"><span class="num">2</span>Firma v2: el corpus frente a sus mezclas</h2>
+    <div class="prose">
+      <p>La firma v2 mide el parecido de cada registro con QU1001 (estructura, patrones y color). Para saber cuánto parecido daría el azar, mezclamos los valores dentro de cada registro y volvemos a contar. Si el corpus real no tuviera nada especial, contaría lo mismo que sus mezclas.</p>
+    </div>
+    <div class="kpis" id="v2-kpis"></div>
+    <div class="two">
+      <figure class="card" style="margin:0">
+        <h3>Coincidencias por encima del umbral del 5.º puesto</h3>
+        <div class="legend"><span><i style="background:color-mix(in srgb, var(--muted) 55%, transparent)"></i>Mezclas (cuántas dieron cada conteo)</span><span><i style="background:var(--accent)"></i>Corpus real</span></div>
+        <div class="chart" id="ch-hist" role="img" aria-label="Histograma de las mezclas"></div>
+        <figcaption class="cap" id="cap-hist"></figcaption>
+      </figure>
+      <figure class="card" style="margin:0">
+        <h3>Control: 20 modelos falsos y Huánuco</h3>
+        <div class="legend"><span><i style="background:color-mix(in srgb, var(--muted) 55%, transparent)"></i>Modelo falso (sumas de los 6 grupos en otro orden)</span><span><i style="background:var(--accent)"></i>Huánuco (QU1001)</span></div>
+        <div class="chart" id="ch-ctrl" role="img" aria-label="Exceso de coincidencias de cada modelo"></div>
+        <figcaption class="cap" id="cap-ctrl"></figcaption>
+      </figure>
+    </div>
+    <div class="card">
+      <h3>Umbrales fijos</h3>
+      <div class="tbl"><table id="tb-umbrales"></table></div>
+      <p class="cap">p = (1 + mezclas con un conteo igual o mayor que el real) / (1 + mezclas). Con <span data-k="reps2">…</span> mezclas, el p más bajo posible es <span data-k="pmin">…</span>.</p>
+      <p class="cap"><b>Corrección.</b> Esta tabla cuenta como «no alcanza» las mezclas que no se pueden puntuar (el 35 % en los registros evaluables), y eso infla el exceso. Contando solo las mezclas evaluables (misma regla que el p por registro): umbral del 5.º puesto, 9 frente a 4,3 (p 0,008); 0,55, 75 frente a 62,2 (p 0,0002); 0,60, 40 frente a 30,7 (p 0,005); 0,65, 12 frente a 7,7 (p 0,044); 0,70, 1 frente a 1,4 (p 0,88). Detalle en <code>results/umbral_condicionado.md</code>. El control negativo usa la misma convención para Huánuco y para los modelos falsos, así que el puesto 12.º de 21 no cambia.</p>
+    </div>
+  </section>
+
+  <!-- 3 · Matriz -->
+  <section class="blk" id="matriz" aria-labelledby="h-mat">
+    <h2 id="h-mat"><span class="num">3</span>Matriz de ataques</h2>
+    <div class="prose">
+      <p>Tomamos los <span data-k="m_n">…</span> candidatos de v2 y a cada uno le aplicamos <span data-k="m_t">…</span> ataques que podrían tumbarlo. <b data-k="m_res">…</b> Cada fila dice su punto débil.</p>
+      <p><b>Top 5 condicional, después de la revisión arqueológica:</b> KH0494, KH0480, KH0131, KH0408 y KH0321. <b>KH0008 queda como curiosidad de color</b>: no tiene procedencia (posible mercado de antigüedades), sus grupos no vienen del espaciado, sus cuerdas superiores repiten sumas al estilo de una contabilidad jerárquica y lo sostiene solo el color. Entra el 6.º por robustez, KH0321, que supera 4 de 8 ataques y no es específico de Huánuco.</p>
+    </div>
+    <ul class="ataques" id="lista-ataques"></ul>
+    <div class="card">
+      <div class="tbl"><table class="matriz" id="tb-matriz"></table></div>
+      <p class="cap" id="cap-matriz"></p>
+    </div>
+  </section>
+
+  <!-- 4 · v3 y v3.1 -->
+  <section class="blk" id="v3" aria-labelledby="h-v3">
+    <h2 id="h-v3"><span class="num">4</span>v3 preregistrada y v3.1 corregida</h2>
+    <div class="callout" id="v3-intro"></div>
+    <div class="card">
+      <h3>Los 5 criterios preregistrados</h3>
+      <div class="tbl"><table id="tb-criterios"></table></div>
+      <p class="cap">Si un criterio no se cumple, se informa como resultado (preregistro).</p>
+    </div>
+    <div class="two">
+      <div class="card">
+        <h3>Nulo sintético</h3>
+        <div class="tbl narrow"><table id="tb-nulo"></table></div>
+        <p class="cap" id="cap-nulo"></p>
+      </div>
+      <figure class="card" style="margin:0">
+        <h3>Huánucos plantados recuperados, por fracción de vacíos</h3>
+        <div class="legend"><span><i style="background:color-mix(in srgb, var(--muted) 55%, transparent)"></i>v3</span><span><i style="background:var(--accent)"></i>v3.1</span><span><i style="background:none;border-top:2px dashed var(--ink);height:0;border-radius:0"></i>Umbral preregistrado</span></div>
+        <div class="chart" id="ch-plant" role="img" aria-label="Porcentaje de plantados recuperados"></div>
+        <figcaption class="cap" id="cap-plant"></figcaption>
+      </figure>
+    </div>
+    <div class="two">
+      <div class="card"><h3>Top 10 · v3 (preregistrada)</h3><div class="tbl"><table class="t10" id="tb-t10-v3"></table></div></div>
+      <div class="card"><h3>Top 10 · v3.1 (corregida)</h3><div class="tbl"><table class="t10" id="tb-t10-v31"></table></div></div>
+    </div>
+    <p class="note">p: mezclas dentro del registro (200, con parada secuencial). q: corrección de Benjamini-Hochberg sobre todos los registros con p. p_esp: fracción de las 179 variantes con las sumas permutadas que dan un LR igual o mayor. % universos: en cuántos de los 288 universos del multiverso el registro queda en el top 10. «—»: el registro no tiene p (menos de 20 mezclas evaluables).</p>
+  </section>
+
+  <!-- 5 · cuerda a cuerda -->
+  <section class="blk" id="cuerda-a-cuerda" aria-labelledby="h-lor">
+    <h2 id="h-lor"><span class="num">5</span>Comparación cuerda a cuerda</h2>
+    <div class="callout">
+    </div>
+    <div class="card">
+      <h3>Qué mide cada método</h3>
+      <div class="tbl"><table class="metodos">
+        <thead><tr><th>Método</th><th>Qué hace</th><th>Puntaje</th></tr></thead>
+        <tbody>
+          <tr><td>Global</td><td>Alinea en orden las 26 colgantes del modelo con las del registro (Needleman-Wunsch); un hueco cuesta 0,65.</td><td>Costo total / largo mayor. <b>Menor es mejor.</b></td></tr>
+          <tr><td>Atributos</td><td>Empareja cuerdas una a una, de la pareja más barata a la más cara, sin mirar el orden; acepta parejas con costo ≤ 0,65.</td><td>Cobertura bilateral. Mayor es mejor.</td></tr>
+          <tr><td>Posicional</td><td>Compara la cuerda i del modelo con la cuerda i del registro.</td><td>1 − costo medio por posición. Mayor es mejor.</td></tr>
+        </tbody>
+      </table></div>
+      <p class="cap">Costo de una pareja de cuerdas: 1 si el color es distinto; |a − b| / máx(|a|, |b|, 1) por el valor; un vacío no cuenta como cero. Los métodos comparan valores absolutos (400 con 400), no proporciones.</p>
+    </div>
+    <div class="card">
+      <h3>Mezclas y modelos permutados (variante filtrada)</h3>
+      <div class="tbl"><table id="tb-loren"></table></div>
+      <p class="cap" id="cap-loren"></p>
+    </div>
+    <div class="two">
+      <figure class="card" style="margin:0">
+        <h3>Efecto del largo</h3>
+        <div class="chart" id="ch-largo" role="img" aria-label="Correlación de cada método con la distancia a 26 cuerdas"></div>
+        <figcaption class="cap" id="cap-largo"></figcaption>
+      </figure>
+      <div class="card">
+        <h3>Efecto de quitar las cuerdas que no son colgantes</h3>
+        <div class="tbl narrow"><table id="tb-filtro"></table></div>
+        <p class="cap" id="cap-filtro"></p>
+      </div>
+    </div>
+    <div class="grid" id="loren-top"></div>
+  </section>
+
+  <!-- 6 · Consenso -->
+  <section class="blk" id="consenso" aria-labelledby="h-con">
+    <h2 id="h-con"><span class="num">6</span>Consenso entre familias</h2>
+    <div class="two">
+      <div class="card">
+        <h3>Regla</h3>
+        <p style="margin:0 0 10px">Un khipu es de consenso si queda en el top 10 (empates incluidos) de al menos 3 de estas 4 familias: alineamiento global, por atributos (ambas filtradas), firma v2 y firma v3.</p>
+        <h3>Resultado</h3>
+        <p class="big-none" id="con-res" style="margin:0">…</p>
+        <p style="margin:6px 0 0" id="con-dos"></p>
+      </div>
+      <div class="card">
+        <h3>Correlación entre métodos (Spearman)</h3>
+        <div class="tbl narrow"><table class="heat" id="tb-heat"></table></div>
+        <p class="cap" id="cap-heat"></p>
+      </div>
+    </div>
+    <div class="callout" id="con-nota"></div>
+  </section>
+
+  <!-- 7 · Límites -->
+  <section class="blk" id="limites" aria-labelledby="h-lim">
+    <h2 id="h-lim"><span class="num">7</span>Qué no afirmamos</h2>
+    <ul class="nolist" id="lista-limites"></ul>
+  </section>
+</main>

@@ -1,0 +1,26 @@
+/* Marca «Buscador de Huánuco» · tintes andinos para fondos sólidos (láminas, portadas).
+   No reemplaza a estilo.css: solo agrega tokens con prefijo --m-. */
+:root {
+  --m-indigo: #1d3557;      /* añil */
+  --m-cochinilla: #a3163b;  /* cochinilla, el acento de la plataforma */
+  --m-algodon: #efeee8;     /* algodón sin teñir */
+  --m-negro: #111111;
+  --m-blanco: #ffffff;
+  /* texto sobre cada fondo */
+  --m-sobre-indigo: #ffffff;
+  --m-sobre-cochinilla: #ffffff;
+  --m-sobre-algodon: #111111;
+  --m-sobre-negro: #ffffff;
+  /* texto secundario sobre cada fondo */
+  --m-tenue-indigo: rgb(255 255 255 / 0.66);
+  --m-tenue-cochinilla: rgb(255 255 255 / 0.72);
+  --m-tenue-algodon: rgb(17 17 17 / 0.58);
+  --m-tenue-negro: rgb(255 255 255 / 0.6);
+  --m-f-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --m-f-serif: "Instrument Serif", Georgia, serif;
+}
+.m-indigo { background: var(--m-indigo); color: var(--m-sobre-indigo); --m-tenue: var(--m-tenue-indigo); }
+.m-cochinilla { background: var(--m-cochinilla); color: var(--m-sobre-cochinilla); --m-tenue: var(--m-tenue-cochinilla); }
+.m-algodon { background: var(--m-algodon); color: var(--m-sobre-algodon); --m-tenue: var(--m-tenue-algodon); }
+.m-negro { background: var(--m-negro); color: var(--m-sobre-negro); --m-tenue: var(--m-tenue-negro); }
+.m-emblema { display: block; width: 100%; height: auto; overflow: visible; }

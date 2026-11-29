@@ -18,7 +18,7 @@ Para quien viene de la arqueología pero no ha trabajado con quipus. Va de lo ma
 
 **Cuerda superior (top cord).** Sale de la principal **hacia arriba**, en sentido contrario a las colgantes. Muchas veces vale la **suma** de un grupo de colgantes. Código **T** en los datos. En el reto las sacamos de la firma porque repetían sumas y la inflaban (hallazgo F2).
 
-**Grupo (cluster).** Conjunto de colgantes contiguas separadas de las demás por un espacio vacío en la cuerda principal. Es la unidad de organización: en Huánuco cada grupo es una categoría de servicios. En los datos: `okr_group_id`.
+**Grupo (cluster).** Conjunto de colgantes contiguas separadas de las demás por un espacio vacío en la cuerda principal. Es la unidad de organización y de suma. En la ficha de Huánuco hay 7 grupos, y dentro de ellos el autor del modelo distingue 12 categorías de servicio (por ejemplo, el grupo 3 reúne a extractores y tejedores). En los datos: `okr_group_id`.
 
 **Espaciado.** Distancia en centímetros entre grupos (`group_spacing_cm`). En la ficha de Huánuco es ilustrativo: el testimonio de 1549 no da medidas.
 
@@ -74,15 +74,17 @@ Para quien viene de la arqueología pero no ha trabajado con quipus. Va de lo ma
 
 **Visita.** Inspección colonial de una provincia para contar población y tributo. Las respuestas se tomaban a menudo de los quipus locales.
 
-**Visita de Huánuco (1549).** La hicieron Juan de Mori y Hernando Alonso Malpartida. Los chupaychu declararon, cuerda por cuerda, los servicios que daban al Inca. La transcribió Marie Helmer (1955–56). No confundir con la visita de Íñigo Ortiz de Zúñiga (1562), que es casa por casa.
+**Visita de Huánuco (1549).** La hicieron Juan de Mori y Hernando Alonso Malpartida. Los señores chupaychu declararon, ante escribano e intérprete, los servicios que daban al Inca; el testimonio tiene 23 entradas. Que cada entrada corresponda a una cuerda es la lectura del autor del modelo. La transcribió Marie Helmer (1955–56). No confundir con la visita de Íñigo Ortiz de Zúñiga (1562), que es casa por casa.
 
 **Chupaychu (chupachos).** Grupo étnico de la provincia inca de Huánuco, en la sierra central del Perú.
 
-**Mit'a.** Turnos de trabajo rotativos que las comunidades debían al Estado inca. El quipu de Huánuco sería un registro de cómo se repartía esa mano de obra.
+**Mit'a.** Trabajo debido al Estado inca. El testimonio de Huánuco habla de contingentes fijos («a la continua»; «si se moría alguno daban otro»), no de turnos rotativos, así que conviene usar el término con cautela.
 
-**Waranqa.** Agrupación nominal de mil unidades domésticas en la administración inca. Huánuco tenía cuatro. La idea de que el total del modelo debía dar 4.000 viene de ahí, pero ese total no está en el testimonio.
+**Waranqa.** Agrupación nominal de mil unidades domésticas (hogares, no trabajadores) en la administración inca. Los chupaychu tenían cuatro. La idea de un total de 4.000 viene de ahí: el testimonio no lo da, pero la reconstrucción lo usa (el oro, «3 de cada 100», se fija en 120, que es el 3 % de 4.000).
 
-**Yanacona, mitmaq (mitimaes).** Yanacona: servidor permanente, sacado de su comunidad. Mitmaq: colono trasladado por el Estado a otra región. Ambos aparecen en el registro de Huánuco.
+**Yanacona, mitmaq (mitimaes).** Yanacona: servidor permanente, sacado de su comunidad. Mitmaq: colono trasladado por el Estado a otra región. En el testimonio de Huánuco solo los 150 «para yanaconas de Guaynacaba» se nombran así; las guardias del cuerpo de Topa Inca y de Chachapoyas y Quito se rotulan «yanaconas» y «mitmas» en la lectura del autor del modelo.
+
+**Género (del modelo).** Término de las bases del reto: la clase hipotética de quipus que se parecerían al de Huánuco en su organización. No es un género documentado por la arqueología; es lo que se pone a prueba.
 
 **Cumbi.** Tejido fino, de prestigio, producido para el Estado. En Huánuco hay 400 personas «para hacer cumbi».
 
@@ -122,9 +124,9 @@ Para quien viene de la arqueología pero no ha trabajado con quipus. Va de lo ma
 
 **Ventana.** El tramo de grupos contiguos del quipu donde la firma encaja mejor.
 
-**Categoría.** Cada grupo del modelo con su servicio: albañiles y agricultores, yanaconas y mitmas, extractores y tejedores, etc. Una categoría «coincide» si la proporción de su grupo queda a ±5 puntos de la del modelo.
+**Categoría.** En la firma, cada uno de los 6 grupos del modelo que se suman, con su rótulo (albañiles y agricultores, yanaconas y mitmas, extractores y tejedores…); los rótulos y la división estatal/local son del autor del modelo. Un grupo «coincide» si su proporción queda a ±5 puntos de la del modelo. El protocolo distingue además 12 categorías dentro de los grupos, que la firma no compara.
 
-**Registro evaluable.** Ficha que tiene al menos una ventana completa: 6 grupos o más, sin valores vacíos en los grupos que se suman. Solo 103 de 584 lo son.
+**Registro evaluable.** Ficha que tiene al menos una ventana completa: 6 grupos o más, sin valores vacíos en los grupos que se suman. En la firma v2, solo 103 de 584 lo son; en v3, 242, y en v3.1, 328, porque la alineación flexible y la imputación de vacíos dejan entrar más registros.
 
 **Candidato condicional.** Quipu que supera varias pruebas pero no todas. Lo presentamos con su punto débil a la vista.
 

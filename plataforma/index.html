@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Buscador de Huánuco</title>
+<link rel="icon" href="assets/marca/favicon.svg" type="image/svg+xml">
+<meta name="description" content="¿Hay en el corpus Open Quipu quipus del género del quipu de Huánuco de 1549? Explorador 3D, validación y método.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilo.css">
+<style>
+  body { overflow-x: hidden; }
+  .hero { position: relative; min-height: 100svh; display: grid; place-items: center; text-align: center; padding: 120px 24px 80px; perspective: 1400px; overflow: hidden; }
+  .hero-in { position: relative; z-index: 2; display: grid; justify-items: center; gap: 18px; max-width: 900px; }
+  .hero h1 { font-size: clamp(42px, 8.4vw, 118px); }
+  .hero .sub { margin: 0; font: italic 400 clamp(19px, 1.9vw, 25px)/1.3 var(--f-serif); color: #cfc9c0; max-width: 34ch; }
+  .hero .pill.solid { margin-top: 8px; padding: 12px 22px; }
+  .float { position: absolute; z-index: 1; width: clamp(130px, 17vw, 250px); aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 30px 60px rgba(0,0,0,.6);
+    transform: translate3d(var(--x, 0), var(--y, 0), 0) rotateY(var(--ry, 0deg)) rotateX(var(--rx, 0deg)); transition: transform .9s cubic-bezier(.2,.7,.2,1); opacity: .9; }
+  .float:nth-of-type(1) { left: 6%; top: 18%; --ry: 22deg; }
+  .float:nth-of-type(2) { left: 41%; top: 6%; width: clamp(110px, 12vw, 180px); --rx: -8deg; }
+  .float:nth-of-type(3) { right: 7%; top: 16%; --ry: -24deg; }
+  .float:nth-of-type(4) { left: 9%; bottom: 8%; --ry: 18deg; --rx: 8deg; }
+  .float:nth-of-type(5) { left: 43%; bottom: 3%; width: clamp(120px, 13vw, 200px); --rx: 10deg; }
+  .float:nth-of-type(6) { right: 6%; bottom: 10%; --ry: -20deg; }
+  .wrap { max-width: 1320px; margin: 0 auto; padding: 0 max(24px, env(safe-area-inset-left, 0px)); }
+  section.blk { padding: 110px 0; border-top: 1px solid var(--line); }
+  .blk-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 44px; }
+  .blk-head p { margin: 8px 0 0; max-width: 40ch; color: var(--muted); font: italic 400 19px/1.3 var(--f-serif); }
+  .frases { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+  .frases li { display: grid; grid-template-columns: 70px 1fr; gap: 20px; padding: 28px 0; border-top: 1px solid var(--line); font: 700 clamp(20px, 2.6vw, 34px)/1.18 var(--f-display); letter-spacing: -0.02em; }
+  .frases li:last-child { border-bottom: 1px solid var(--line); }
+  .frases li i { font: italic 300 18px var(--f-serif); color: var(--muted); text-transform: none; padding-top: 6px; }
+  .piezas { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px; }
+  .pieza { text-decoration: none; color: var(--ink); display: grid; gap: 10px; }
+  .pieza img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #070605; transition: transform .6s ease, filter .6s ease; filter: brightness(.92); }
+  .pieza:hover img { transform: scale(1.03); filter: brightness(1.05); }
+  .pieza b { font: 700 20px var(--f-display); letter-spacing: -0.02em; }
+  .pieza i { font: italic 300 15px var(--f-serif); color: var(--muted); }
+  .rutas { list-style: none; margin: 0; padding: 0; }
+  .rutas a { display: grid; grid-template-columns: 70px 1fr auto; gap: 20px; align-items: baseline; padding: 24px 0; border-top: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+  .rutas li:last-child a { border-bottom: 1px solid var(--line); }
+  .rutas a strong { font: 700 clamp(22px, 3vw, 40px) var(--f-display); transition: transform .25s; letter-spacing: -0.02em; }
+  .rutas a span { display: block; font: italic 300 15px var(--f-serif); color: var(--muted); margin-top: 4px; }
+  .rutas a em { font-style: normal; font: 300 26px var(--f-display); color: var(--muted); transition: transform .25s, color .25s; }
+  .rutas a:hover strong { transform: translateX(8px); } .rutas a:hover em { transform: translate(4px, -4px); color: var(--ink); }
+  .rutas i, .frases .n { font: italic 300 15px var(--f-serif); color: var(--muted); }
+  .figure { padding: 0; overflow: hidden; }
+  .svgwrap { overflow-x: auto; padding: 8px; }
+  .svgwrap svg { display: block; width: 100%; min-width: 760px; height: auto; }
+  .loading { padding: 40px 16px; color: var(--muted); font-size: 13px; }
+  .timeline { list-style: none; padding: 0; margin: 0; display: grid; }
+  .timeline li { display: grid; grid-template-columns: 92px 1fr; gap: 14px; padding: 14px 0; border-top: 1px solid var(--line); }
+  .timeline .tag { font: italic 300 15px var(--f-serif); color: var(--muted); }
+  .timeline strong { font: 700 16px var(--f-display); display: block; margin-bottom: 4px; letter-spacing: -0.02em; }
+  .timeline p { margin: 0; color: var(--muted); }
+  @media (max-width: 700px) {
+    .float:nth-of-type(2), .float:nth-of-type(5) { display: none; }
+    .float { width: 34vw; opacity: .55; }
+    .frases li, .rutas a { grid-template-columns: 1fr; gap: 6px; }
+    .rutas a em { display: none; }
+    .timeline li { grid-template-columns: 1fr; gap: 2px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .float { transition: none; } }
+</style>
+</head>
+<body data-pagina="inicio">
+
+<main>
+  <section class="hero" id="hero">
+    <img class="float" src="assets/img/piezas/kh0494.jpg" alt="" data-d="1.2">
+    <img class="float" src="assets/img/piezas/qu1001.jpg" alt="" data-d="0.6">
+    <img class="float" src="assets/img/piezas/kh0008.jpg" alt="" data-d="1">
+    <img class="float" src="assets/img/piezas/kh0480.jpg" alt="" data-d="0.8">
+    <img class="float" src="assets/img/piezas/kh0131.jpg" alt="" data-d="0.5">
+    <img class="float" src="assets/img/piezas/kh0408.jpg" alt="" data-d="1.1">
+    <div class="hero-in">
+      <i class="meta-i">Hackatón Global del Quipu 2026 · Binary Warmis</i>
+      <h1>El quipu de Huánuco</h1>
+      <p class="sub">¿Hay en el corpus quipus del género del que se leyó en 1549?</p>
+      <a class="pill solid" href="explorador.html">Entrar a la sala <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section class="blk"><div class="wrap">
+    <div class="blk-head"><div><h2>La respuesta</h2><p>Hay estructuras compatibles, pero ninguna resiste todas las pruebas.</p></div>
+      <a class="pill" href="validacion.html">Ver las pruebas <span aria-hidden="true">↗</span></a></div>
+    <ol class="frases">
+      <li><i>01</i><span>Hay estructura en el corpus, pero no es propia de Huánuco.</span></li>
+      <li><i>02</i><span>Cuatro métodos independientes no coinciden en ningún quipu.</span></li>
+      <li><i>03</i><span>Lo que parece propio de Huánuco depende de colores que el testimonio de 1549 no registra.</span></li>
+    </ol>
+  </div></section>
+
+  <section class="blk"><div class="wrap">
+    <div class="blk-head"><div><h2>Las piezas</h2><p>La de referencia y los cuatro candidatos condicionales, reconstruidos desde sus datos.</p></div>
+      <a class="pill" href="explorador.html">Recorrer la sala <span aria-hidden="true">↗</span></a></div>
+    <div class="piezas">
+      <a class="pieza" href="explorador.html#QU1001"><img src="assets/img/piezas/qu1001.jpg" alt="Reconstrucción 3D de QU1001" loading="lazy"><b>Huánuco 1549</b><i>Pieza de referencia — reconstrucción moderna</i></a>
+      <a class="pieza" href="explorador.html#KH0494"><img src="assets/img/piezas/kh0494.jpg" alt="Reconstrucción 3D de KH0494" loading="lazy"><b>KH0494</b><i>Incahuasi — el candidato más firme</i></a>
+      <a class="pieza" href="explorador.html#KH0008"><img src="assets/img/piezas/kh0008.jpg" alt="Reconstrucción 3D de KH0008" loading="lazy"><b>KH0008</b><i>Sin procedencia — se parece por el color</i></a>
+      <a class="pieza" href="explorador.html#KH0480"><img src="assets/img/piezas/kh0480.jpg" alt="Reconstrucción 3D de KH0480" loading="lazy"><b>KH0480</b><i>Pachacamac — resiste el color grueso</i></a>
+      <a class="pieza" href="explorador.html#KH0131"><img src="assets/img/piezas/kh0131.jpg" alt="Reconstrucción 3D de KH0131" loading="lazy"><b>KH0131</b><i>Ica — pequeño, 11 colgantes</i></a>
+    </div>
+  </div></section>
+
+  <section class="blk"><div class="wrap">
+    <div class="blk-head"><div><h2>El modelo</h2><p>QU1001: 26 colgantes en 7 grupos. Estatal (800 + 700) + 500 = 2.000; local (800 + 580) + 500 = 1.880.</p></div></div>
+    <div class="card figure"><div class="svgwrap" id="qu1001"><p class="loading">Dibujando QU1001…</p></div></div>
+    <details class="vitrina"><summary>Cómo leer el dibujo <small>nudos, grupos y colores</small></summary><div class="vbody prose">
+      <p>Los puntos son nudos simples (arriba centenas, al medio decenas) y la barra de abajo es un nudo largo de unidades. Debajo de cada cuerda va su valor. Los grupos 1, 2 y 6 forman el bloque estatal; 3, 4 y 7, el local; el grupo 5 queda fuera de las sumas.</p>
+      <p>Los colores son elecciones de la reconstrucción de Alejo Rojas: el testimonio de 1549 no registra colores, y el espaciado es ilustrativo.</p>
+    </div></details>
+  </div></section>
+
+  <section class="blk"><div class="wrap">
+    <div class="blk-head"><div><h2>Recorrer el trabajo</h2></div></div>
+    <ol class="rutas">
+      <li><a href="explorador.html"><i>01</i><div><strong>Sala de quipus</strong><span>Las piezas en 3D, cuerda por cuerda</span></div><em>↗</em></a></li>
+      <li><a href="validacion.html"><i>02</i><div><strong>¿Es casualidad?</strong><span>Mezclas, modelos falsos y ataques</span></div><em>↗</em></a></li>
+      <li><a href="metodo.html"><i>03</i><div><strong>Método y datos</strong><span>El modelo, las firmas y sus límites</span></div><em>↗</em></a></li>
+      <li><a href="procedencia.html"><i>04</i><div><strong>Procedencia y ética</strong><span>De dónde viene cada pieza y quién la guarda</span></div><em>↗</em></a></li>
+      <li><a href="glosario.html"><i>05</i><div><strong>Glosario</strong><span>Cuerdas, nudos, p, q, en palabras simples</span></div><em>↗</em></a></li>
+    </ol>
+    <details class="vitrina"><summary>Qué hicimos <small>v2 · v3 · v3.1 · cuerda a cuerda · consenso</small></summary><div class="vbody">
+    <ol class="timeline">
+      <li><span class="tag">v2</span><div><strong>Firma con pesos y loop de 9 iteraciones</strong><p>Una firma de dos bloques (estructura 0,50, patrones 0,25, color 0,25). Del 27 al 28 de noviembre, 9 iteraciones con unos 30 subagentes dejaron 30 hallazgos con su script. Quedan cuatro candidatos condicionales (KH0494, KH0008, KH0480, KH0131) y ninguno resiste los 8 ataques.</p></div></li>
+      <li><span class="tag">v3</span><div><strong>Firma preregistrada</strong><p>Escribimos el modelo y cinco criterios de éxito antes de correr: modelo de fondo, 24 variantes documentales, alineación flexible y razón de verosimilitud. No cumplió ninguno de los cinco criterios, y así lo informamos.</p></div></li>
+      <li><span class="tag">v3.1</span><div><strong>Corrección declarada después del preregistro</strong><p>Corregimos el color y agregamos divisiones de grupos. La cobertura sube a 328 registros y el top 5 ya no depende del color; estabilidad, sensibilidad y especificidad siguen sin cumplirse.</p></div></li>
+      <li><span class="tag">Cuerdas</span><div><strong>Tres métodos de comparación cuerda a cuerda</strong><p>Alineación global, comparación posicional y emparejamiento por atributos, con su código sin cambios y nuestra validación. Ningún registro sobrevive a la corrección por comparaciones múltiples.</p></div></li>
+      <li><span class="tag">Consenso</span><div><strong>Cuatro familias, ningún quipu en común</strong><p>Pedimos estar entre los diez primeros de al menos 3 de 4 familias (alineamiento global, por atributos, v2 y v3). Ningún registro lo cumple; tres quedan en dos familias.</p></div></li>
+    </ol></div></details>
+  </div></section>
+</main>
+
+<script>
+// Las piezas del hero se inclinan un poco con el puntero (nada con movimiento reducido).
+(function () {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const hero = document.getElementById("hero"), fl = [...hero.querySelectorAll(".float")];
+  hero.addEventListener("pointermove", (e) => {
+    const x = e.clientX / innerWidth - 0.5, y = e.clientY / innerHeight - 0.5;
+    fl.forEach((f) => { const d = Number(f.dataset.d) || 1; f.style.setProperty("--x", `${-x * 26 * d}px`); f.style.setProperty("--y", `${-y * 20 * d}px`); });
+  });
+})();
+</script>
+<script>
+(function () {
+  const host = document.getElementById("qu1001");
+  const NS = "http://www.w3.org/2000/svg";
+  const BLOCK = { 1: "estatal", 2: "estatal", 6: "estatal", 3: "local", 4: "local", 7: "local", 5: "otros" };
+  const SUM = { 1: 800, 2: 700, 3: 800, 4: 580, 5: 148, 6: 500, 7: 500 };
+  const el = (tag, attrs, parent) => {
+    const n = document.createElementNS(NS, tag);
+    for (const k in attrs) n.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(n);
+    return n;
+  };
+  const rgb = (colors, code) => {
+    const c = colors[code];
+    if (!c) return "#999";
+    return "rgb(" + c.map(x => Math.round(x * 255)).join(",") + ")";
+  };
+  const fmt = n => n.toLocaleString("es-PE").replace(/,/g, ".");
+
+  function cord(g, colors, codes, x, y1, y2, w) {
+    el("line", { x1: x, y1, x2: x, y2, stroke: "var(--ink)", "stroke-opacity": 0.45, "stroke-width": w + 2, "stroke-linecap": "round" }, g);
+    el("line", { x1: x, y1, x2: x, y2, stroke: rgb(colors, codes[0]), "stroke-width": w, "stroke-linecap": "round" }, g);
+    if (codes.length > 1) {
+      el("line", { x1: x, y1, x2: x, y2, stroke: rgb(colors, codes[1]), "stroke-width": w, "stroke-dasharray": "3 4" }, g);
+    }
+  }
+  function knots(g, v, x, yTop) {
+    // centenas en yTop, decenas en yTop+52, unidades (nudo largo) en yTop+104
+    const h = Math.floor(v / 100) % 10, t = Math.floor(v / 10) % 10, u = v % 10;
+    const dots = (n, y0) => { for (let i = 0; i < n; i++) el("circle", { cx: x, cy: y0 + i * 6.2, r: 2.6, fill: "var(--ink)", stroke: "var(--panel)", "stroke-width": 0.8 }, g); };
+    dots(h, yTop);
+    dots(t, yTop + 52);
+    if (u) el("rect", { x: x - 3, y: yTop + 106, width: 6, height: 4 + u * 3, rx: 3, fill: "var(--ink)", stroke: "var(--panel)", "stroke-width": 0.8 }, g);
+  }
+
+  function draw(rec, colors) {
+    const cords = rec.cords;
+    const step = 28, gap = 32, left = 40, mainY = 46, cordLen = 196;
+    let x = left, prevG = null;
+    const pos = [];
+    for (const c of cords) {
+      if (prevG !== null && c.g !== prevG) x += gap;
+      pos.push(x); prevG = c.g; x += step;
+    }
+    const W = x - step + left, H = mainY + cordLen + 32 + 70;
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Dibujo de QU1001: 26 colgantes en 7 grupos con sus valores y colores" });
+    el("title", {}, svg).textContent = "QU1001, reconstrucción del quipu de Huánuco de 1549";
+
+    // cuerda principal
+    el("line", { x1: 14, y1: mainY, x2: W - 14, y2: mainY, stroke: "var(--ink)", "stroke-width": 5, "stroke-linecap": "round" }, svg);
+
+    const gc = el("g", {}, svg);
+    cords.forEach((c, i) => {
+      const px = pos[i];
+      cord(gc, colors, c.c, px, mainY + 2, mainY + cordLen, 4.2);
+      // subsidiarias
+      (c.s || []).forEach((s, j) => {
+        const sy = mainY + 70 + j * 10, ex = px + 12, ey = sy + 64;
+        el("line", { x1: px, y1: sy, x2: ex, y2: ey, stroke: "var(--ink)", "stroke-opacity": 0.45, "stroke-width": 4, "stroke-linecap": "round" }, gc);
+        el("line", { x1: px, y1: sy, x2: ex, y2: ey, stroke: rgb(colors, s.c[0]), "stroke-width": 2.6, "stroke-linecap": "round" }, gc);
+        el("circle", { cx: px + 1.5, cy: sy + 2, r: 2.2, fill: "var(--ink)" }, gc);
+        if (s.v != null) {
+          const t = el("text", { x: ex + 3, y: ey + 11, "font-size": 10, "font-family": "var(--f-mono)", fill: "var(--muted)", "text-anchor": "middle" }, gc);
+          t.textContent = s.v;
+        }
+      });
+      if (c.v != null) knots(gc, c.v, px, mainY + 22);
+      const lab = el("text", { x: px, y: mainY + cordLen + 18, "font-size": 11, "font-family": "var(--f-mono)", fill: c.v == null ? "var(--muted)" : "var(--ink)", "text-anchor": "middle" }, gc);
+      lab.textContent = c.v == null ? "–" : c.v;
+    });
+
+    // grupos
+    const groups = [];
+    cords.forEach((c, i) => {
+      const last = groups[groups.length - 1];
+      if (last && last.g === c.g) last.x2 = pos[i]; else groups.push({ g: c.g, x1: pos[i], x2: pos[i] });
+    });
+    const by = mainY + cordLen + 32;
+    groups.forEach(gr => {
+      const b = BLOCK[gr.g];
+      const col = b === "estatal" ? "var(--accent)" : b === "local" ? "var(--ink)" : "var(--muted)";
+      const x1 = gr.x1 - 9, x2 = gr.x2 + 9, mid = (x1 + x2) / 2;
+      el("path", { d: `M${x1} ${by} v6 H${x2} v-6`, fill: "none", stroke: col, "stroke-width": 1.6, "stroke-dasharray": b === "otros" ? "3 3" : "none" }, svg);
+      const t1 = el("text", { x: mid, y: by + 22, "font-size": 12, "font-weight": 700, "font-family": "var(--f-display)", fill: col, "text-anchor": "middle" }, svg);
+      t1.textContent = b === "otros" ? `(G${gr.g})` : `G${gr.g}`;
+      const t15 = el("text", { x: mid, y: by + 36, "font-size": 11.5, "font-family": "var(--f-mono)", fill: col, "text-anchor": "middle" }, svg);
+      t15.textContent = fmt(SUM[gr.g]);
+      const t2 = el("text", { x: mid, y: by + 50, "font-size": 10.5, "font-family": "var(--f-body)", fill: "var(--muted)", "text-anchor": "middle" }, svg);
+      t2.textContent = b === "otros" ? "fuera de las sumas" : b;
+      // número de grupo arriba de la principal
+      const t0 = el("text", { x: mid, y: mainY - 14, "font-size": 10.5, "font-family": "var(--f-mono)", fill: "var(--muted)", "text-anchor": "middle" }, svg);
+      t0.textContent = gr.g === 5 ? "grupo 5" : "grupo " + gr.g;
+    });
+    host.replaceChildren(svg);
+  }
+
+  fetch("datos/quipus_visor.json")
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => {
+      const rec = d.records.find(r => r.k === "QU1001");
+      if (!rec) throw new Error("sin QU1001");
+      draw(rec, d.colors);
+    })
+    .catch(() => { host.innerHTML = '<p class="loading">No se pudo leer datos/quipus_visor.json. Abre la página desde un servidor (por ejemplo, python3 -m http.server).</p>'; });
+})();
+</script>
+<script src="assets/comun.js"></script>
+</body>
+</html>
+
