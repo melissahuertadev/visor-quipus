@@ -54,6 +54,8 @@ Las bases proponen tres productos, uno por nivel. Construimos los tres:
 
 - **Video:** https://youtu.be/DaD4LkGnLZI
 - **Demo:** https://buscador-huanuco-345224281492.us-central1.run.app
+Usuario: visitante
+Contraseña quipuhack2026**
 - **Pitch de 3 minutos:** `/exposicion?ruta=pitch`. Versión completa con notas del orador: `/exposicion` (tecla N).
 - **Método y límites:** página Método de la demo y `docs/ANALISIS.md`. Reproducción: `README.md`.
 - **Uso de IA:** Claude Code (Anthropic), declarado en el README y en Método.
